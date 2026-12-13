@@ -1,0 +1,676 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  41%|████      | 42/103 [00:00<00:00, 412.00it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 888.43it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1096.38it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+[19:06:01] within within_pooled s3407: train 100006 val 16571 tests [('within_pooled', 40746), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_mendeley_spaphish', 1361), ('ext_modern_phish_vs_modern_legit', 19532), ('ext_modern_all', 20258)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.7s  within_pooled F1 0.975  ext_hf_drorrabin F1 0.445  ext_hf_jmmrcp_ib F1 0.911  ext_mendeley_spa F1 0.698  ext_modern_phish F1 0.505  ext_modern_all F1 0.686
+   logreg                 fit    24.0s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.281  ext_hf_jmmrcp_ib F1 0.951  ext_mendeley_spa F1 0.698  ext_modern_phish F1 0.567  ext_modern_all F1 0.712
+   linsvm                 fit    29.4s  within_pooled F1 0.986  ext_hf_drorrabin F1 0.257  ext_hf_jmmrcp_ib F1 0.955  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.598  ext_modern_all F1 0.729
+   tfidf_word             fit   100.9s  within_pooled F1 0.983  ext_hf_drorrabin F1 0.352  ext_hf_jmmrcp_ib F1 0.944  ext_mendeley_spa F1 0.697  ext_modern_phish F1 0.596  ext_modern_all F1 0.722
+   gbm                    fit    20.1s  within_pooled F1 0.983  ext_hf_drorrabin F1 0.467  ext_hf_jmmrcp_ib F1 0.923  ext_mendeley_spa F1 0.703  ext_modern_phish F1 0.649  ext_modern_all F1 0.763
+   rf                     fit   215.6s  within_pooled F1 0.975  ext_hf_drorrabin F1 0.426  ext_hf_jmmrcp_ib F1 0.923  ext_mendeley_spa F1 0.726  ext_modern_phish F1 0.734  ext_modern_all F1 0.819
+   mlp                    fit    90.1s  within_pooled F1 0.984  ext_hf_drorrabin F1 0.380  ext_hf_jmmrcp_ib F1 0.865  ext_mendeley_spa F1 0.698  ext_modern_phish F1 0.617  ext_modern_all F1 0.739
+   emb_lr                 fit     1.5s  within_pooled F1 0.953  ext_hf_drorrabin F1 0.629  ext_hf_jmmrcp_ib F1 0.902  ext_mendeley_spa F1 0.639  ext_modern_phish F1 0.557  ext_modern_all F1 0.636
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 20/100 [00:00<00:00, 174.01it/s]
+Loading weights:  38%|███▊      | 38/100 [00:00<00:00, 152.11it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 343.84it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.0791807298079273, 'val_logloss': 0.041776104693951266, 'val_acc': 0.9866031018043571}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014504759468151461, 'val_logloss': 0.058559570790150776, 'val_acc': 0.986059984309939} (early stop)
+   transformer            fit  2852.1s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.595  ext_hf_jmmrcp_ib F1 0.924  ext_mendeley_spa F1 0.705  ext_modern_phish F1 0.451  ext_modern_all F1 0.650
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  1889.7s  within_pooled F1 0.988  ext_hf_drorrabin F1 0.316  ext_hf_jmmrcp_ib F1 0.949  ext_mendeley_spa F1 0.697  ext_modern_phish F1 0.614  ext_modern_all F1 0.739
+   PACEX2                 fit   878.2s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.686  ext_hf_jmmrcp_ib F1 0.961  ext_mendeley_spa F1 0.700  ext_modern_phish F1 0.626  ext_modern_all F1 0.754
+   PACEX2_ID              fit   502.6s  within_pooled F1 0.991  ext_hf_drorrabin F1 0.503  ext_hf_jmmrcp_ib F1 0.959  ext_mendeley_spa F1 0.703  ext_modern_phish F1 0.552  ext_modern_all F1 0.706
+   PACEX2_plus_CAP        fit   785.2s  within_pooled F1 0.986  ext_hf_drorrabin F1 0.780  ext_hf_jmmrcp_ib F1 0.953  ext_mendeley_spa F1 0.702  ext_modern_phish F1 0.598  ext_modern_all F1 0.737
+   PACEX2_wo_CBR          fit   768.1s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.615  ext_hf_jmmrcp_ib F1 0.957  ext_mendeley_spa F1 0.705  ext_modern_phish F1 0.583  ext_modern_all F1 0.730
+   PACEX2_wo_SCV          fit   833.6s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.667  ext_hf_jmmrcp_ib F1 0.959  ext_mendeley_spa F1 0.700  ext_modern_phish F1 0.624  ext_modern_all F1 0.753
+   PACEX2_wo_EMB          fit   881.1s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.531  ext_hf_jmmrcp_ib F1 0.957  ext_mendeley_spa F1 0.697  ext_modern_phish F1 0.623  ext_modern_all F1 0.751
+   PACEX2_loco_stack      fit   694.5s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.516  ext_hf_jmmrcp_ib F1 0.951  ext_mendeley_spa F1 0.707  ext_modern_phish F1 0.596  ext_modern_all F1 0.735
+   PACEX2_random_stack    fit   574.3s  within_pooled F1 0.990  ext_hf_drorrabin F1 0.582  ext_hf_jmmrcp_ib F1 0.955  ext_mendeley_spa F1 0.698  ext_modern_phish F1 0.602  ext_modern_all F1 0.734
+   PACEX2_novelty_maha    fit   763.3s  within_pooled F1 0.990  ext_hf_drorrabin F1 0.672  ext_hf_jmmrcp_ib F1 0.951  ext_mendeley_spa F1 0.701  ext_modern_phish F1 0.604  ext_modern_all F1 0.738
+   PACEX2_mean_fusion     fit   388.2s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.609  ext_hf_jmmrcp_ib F1 0.958  ext_mendeley_spa F1 0.704  ext_modern_phish F1 0.686  ext_modern_all F1 0.791
+[00:22:57] within within_pooled s777: train 100000 val 17601 tests [('within_pooled', 40746), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_mendeley_spaphish', 1361), ('ext_modern_phish_vs_modern_legit', 19532), ('ext_modern_all', 20258)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.9s  within_pooled F1 0.976  ext_hf_drorrabin F1 0.272  ext_hf_jmmrcp_ib F1 0.907  ext_mendeley_spa F1 0.699  ext_modern_phish F1 0.583  ext_modern_all F1 0.729
+   logreg                 fit    24.0s  within_pooled F1 0.986  ext_hf_drorrabin F1 0.139  ext_hf_jmmrcp_ib F1 0.945  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.591  ext_modern_all F1 0.726
+   linsvm                 fit    31.0s  within_pooled F1 0.986  ext_hf_drorrabin F1 0.126  ext_hf_jmmrcp_ib F1 0.951  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.577  ext_modern_all F1 0.722
+   tfidf_word             fit    97.7s  within_pooled F1 0.982  ext_hf_drorrabin F1 0.138  ext_hf_jmmrcp_ib F1 0.940  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.611  ext_modern_all F1 0.730
+   gbm                    fit    21.9s  within_pooled F1 0.983  ext_hf_drorrabin F1 0.270  ext_hf_jmmrcp_ib F1 0.929  ext_mendeley_spa F1 0.705  ext_modern_phish F1 0.659  ext_modern_all F1 0.771
+   rf                     fit   220.8s  within_pooled F1 0.975  ext_hf_drorrabin F1 0.291  ext_hf_jmmrcp_ib F1 0.918  ext_mendeley_spa F1 0.743  ext_modern_phish F1 0.761  ext_modern_all F1 0.833
+   mlp                    fit   108.0s  within_pooled F1 0.984  ext_hf_drorrabin F1 0.522  ext_hf_jmmrcp_ib F1 0.907  ext_mendeley_spa F1 0.711  ext_modern_phish F1 0.566  ext_modern_all F1 0.711
+   emb_lr                 fit     1.3s  within_pooled F1 0.955  ext_hf_drorrabin F1 0.638  ext_hf_jmmrcp_ib F1 0.907  ext_mendeley_spa F1 0.681  ext_modern_phish F1 0.585  ext_modern_all F1 0.678
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 12/100 [00:00<00:00, 110.15it/s]
+Loading weights:  28%|██▊       | 28/100 [00:00<00:00, 122.50it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 340.33it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08039261181158945, 'val_logloss': 0.07300798830553924, 'val_acc': 0.9738651212999262}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.01488741342779249, 'val_logloss': 0.06367678742875375, 'val_acc': 0.9831827737060395}
+   transformer            fit  2981.9s  within_pooled F1 0.988  ext_hf_drorrabin F1 0.029  ext_hf_jmmrcp_ib F1 0.897  ext_mendeley_spa F1 0.709  ext_modern_phish F1 0.496  ext_modern_all F1 0.676
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  1788.0s  within_pooled F1 0.985  ext_hf_drorrabin F1 0.209  ext_hf_jmmrcp_ib F1 0.941  ext_mendeley_spa F1 0.728  ext_modern_phish F1 0.443  ext_modern_all F1 0.650
+   PACEX2                 fit   797.3s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.431  ext_hf_jmmrcp_ib F1 0.963  ext_mendeley_spa F1 0.702  ext_modern_phish F1 0.627  ext_modern_all F1 0.757
+   PACEX2_ID              fit   501.6s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.274  ext_hf_jmmrcp_ib F1 0.953  ext_mendeley_spa F1 0.703  ext_modern_phish F1 0.523  ext_modern_all F1 0.689
+[03:30:18] within within_pooled s1234: train 100000 val 17143 tests [('within_pooled', 40746), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_mendeley_spaphish', 1361), ('ext_modern_phish_vs_modern_legit', 19532), ('ext_modern_all', 20258)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.5s  within_pooled F1 0.979  ext_hf_drorrabin F1 0.563  ext_hf_jmmrcp_ib F1 0.916  ext_mendeley_spa F1 0.697  ext_modern_phish F1 0.498  ext_modern_all F1 0.683
+   logreg                 fit    20.3s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.231  ext_hf_jmmrcp_ib F1 0.953  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.607  ext_modern_all F1 0.734
+   linsvm                 fit    26.8s  within_pooled F1 0.986  ext_hf_drorrabin F1 0.332  ext_hf_jmmrcp_ib F1 0.961  ext_mendeley_spa F1 0.695  ext_modern_phish F1 0.606  ext_modern_all F1 0.732
+   tfidf_word             fit    88.3s  within_pooled F1 0.984  ext_hf_drorrabin F1 0.353  ext_hf_jmmrcp_ib F1 0.946  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.619  ext_modern_all F1 0.734
+   gbm                    fit    20.0s  within_pooled F1 0.984  ext_hf_drorrabin F1 0.473  ext_hf_jmmrcp_ib F1 0.943  ext_mendeley_spa F1 0.699  ext_modern_phish F1 0.618  ext_modern_all F1 0.744
+   rf                     fit   213.0s  within_pooled F1 0.978  ext_hf_drorrabin F1 0.532  ext_hf_jmmrcp_ib F1 0.944  ext_mendeley_spa F1 0.702  ext_modern_phish F1 0.685  ext_modern_all F1 0.780
+   mlp                    fit   100.8s  within_pooled F1 0.983  ext_hf_drorrabin F1 0.672  ext_hf_jmmrcp_ib F1 0.923  ext_mendeley_spa F1 0.696  ext_modern_phish F1 0.601  ext_modern_all F1 0.726
+   emb_lr                 fit     1.6s  within_pooled F1 0.956  ext_hf_drorrabin F1 0.626  ext_hf_jmmrcp_ib F1 0.923  ext_mendeley_spa F1 0.677  ext_modern_phish F1 0.585  ext_modern_all F1 0.676
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  17%|█▋        | 17/100 [00:00<00:00, 138.29it/s]
+Loading weights:  42%|████▏     | 42/100 [00:00<00:00, 195.25it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 363.84it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07833368375886697, 'val_logloss': 0.04106524248327993, 'val_acc': 0.9875751035408038}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.01382960776662454, 'val_logloss': 0.048671196038970126, 'val_acc': 0.988041766318614} (early stop)
+   transformer            fit  2771.4s  within_pooled F1 0.987  ext_hf_drorrabin F1 0.640  ext_hf_jmmrcp_ib F1 0.864  ext_mendeley_spa F1 0.702  ext_modern_phish F1 0.509  ext_modern_all F1 0.671
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  1718.3s  within_pooled F1 0.985  ext_hf_drorrabin F1 0.317  ext_hf_jmmrcp_ib F1 0.956  ext_mendeley_spa F1 0.697  ext_modern_phish F1 0.614  ext_modern_all F1 0.733
+   PACEX2                 fit   769.0s  within_pooled F1 0.989  ext_hf_drorrabin F1 0.577  ext_hf_jmmrcp_ib F1 0.971  ext_mendeley_spa F1 0.698  ext_modern_phish F1 0.624  ext_modern_all F1 0.753
+   PACEX2_ID              fit   510.1s  within_pooled F1 0.991  ext_hf_drorrabin F1 0.476  ext_hf_jmmrcp_ib F1 0.965  ext_mendeley_spa F1 0.700  ext_modern_phish F1 0.589  ext_modern_all F1 0.727
+[06:28:13] fused fused s3407: train 115593 val 18380 tests [('zenodo_locked_test', 40746), ('modern_mendeley_spaphish', 758), ('modern_phish_vs_modern_legit', 2347), ('modern_all', 2830)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.9s  zenodo_locked_te F1 0.974  modern_mendeley_ F1 0.848  modern_phish_vs_ F1 0.843  modern_all F1 0.903
+   logreg                 fit    31.7s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.915  modern_phish_vs_ F1 0.966  modern_all F1 0.957
+   linsvm                 fit    33.9s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.924  modern_phish_vs_ F1 0.948  modern_all F1 0.958
+   tfidf_word             fit   108.8s  zenodo_locked_te F1 0.983  modern_mendeley_ F1 0.911  modern_phish_vs_ F1 0.954  modern_all F1 0.956
+   gbm                    fit    22.7s  zenodo_locked_te F1 0.983  modern_mendeley_ F1 0.902  modern_phish_vs_ F1 0.954  modern_all F1 0.954
+   rf                     fit   255.7s  zenodo_locked_te F1 0.975  modern_mendeley_ F1 0.875  modern_phish_vs_ F1 0.959  modern_all F1 0.940
+   mlp                    fit   159.2s  zenodo_locked_te F1 0.984  modern_mendeley_ F1 0.895  modern_phish_vs_ F1 0.914  modern_all F1 0.950
+   emb_lr                 fit     1.9s  zenodo_locked_te F1 0.954  modern_mendeley_ F1 0.705  modern_phish_vs_ F1 0.768  modern_all F1 0.791
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  19%|█▉        | 19/100 [00:00<00:00, 179.35it/s]
+Loading weights:  37%|███▋      | 37/100 [00:00<00:00, 133.15it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 317.64it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07505113211898047, 'val_logloss': 0.06203034930375797, 'val_acc': 0.9820457018498367}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013895180621360035, 'val_logloss': 0.05083666204678886, 'val_acc': 0.9873775843307944}
+   transformer            fit  3244.6s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.895  modern_phish_vs_ F1 0.982  modern_all F1 0.953
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  2084.9s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.921  modern_phish_vs_ F1 0.947  modern_all F1 0.960
+   PACEX2                 fit   965.7s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.930  modern_phish_vs_ F1 0.969  modern_all F1 0.966
+   PACEX2_ID              fit   609.7s  zenodo_locked_te F1 0.991  modern_mendeley_ F1 0.928  modern_phish_vs_ F1 0.974  modern_all F1 0.966
+   PACEX2_plus_CAP        fit   909.7s  zenodo_locked_te F1 0.985  modern_mendeley_ F1 0.911  modern_phish_vs_ F1 0.945  modern_all F1 0.958
+   PACEX2_wo_CBR          fit   937.0s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.921  modern_phish_vs_ F1 0.971  modern_all F1 0.962
+   PACEX2_wo_SCV          fit   903.0s  zenodo_locked_te F1 0.988  modern_mendeley_ F1 0.930  modern_phish_vs_ F1 0.970  modern_all F1 0.965
+   PACEX2_wo_EMB          fit   953.4s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.932  modern_phish_vs_ F1 0.968  modern_all F1 0.967
+   PACEX2_loco_stack      fit   788.0s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.924  modern_phish_vs_ F1 0.970  modern_all F1 0.964
+   PACEX2_random_stack    fit   635.5s  zenodo_locked_te F1 0.991  modern_mendeley_ F1 0.932  modern_phish_vs_ F1 0.971  modern_all F1 0.966
+   PACEX2_novelty_maha    fit   801.8s  zenodo_locked_te F1 0.990  modern_mendeley_ F1 0.923  modern_phish_vs_ F1 0.971  modern_all F1 0.963
+   PACEX2_mean_fusion     fit   411.1s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.914  modern_phish_vs_ F1 0.969  modern_all F1 0.959
+[11:34:22] fused fused s777: train 115516 val 19481 tests [('zenodo_locked_test', 40746), ('modern_mendeley_spaphish', 758), ('modern_phish_vs_modern_legit', 2341), ('modern_all', 2830)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.8s  zenodo_locked_te F1 0.976  modern_mendeley_ F1 0.842  modern_phish_vs_ F1 0.842  modern_all F1 0.904
+   logreg                 fit    30.2s  zenodo_locked_te F1 0.986  modern_mendeley_ F1 0.912  modern_phish_vs_ F1 0.963  modern_all F1 0.954
+   linsvm                 fit    34.7s  zenodo_locked_te F1 0.986  modern_mendeley_ F1 0.934  modern_phish_vs_ F1 0.963  modern_all F1 0.962
+   tfidf_word             fit   106.2s  zenodo_locked_te F1 0.982  modern_mendeley_ F1 0.910  modern_phish_vs_ F1 0.958  modern_all F1 0.954
+   gbm                    fit    25.1s  zenodo_locked_te F1 0.982  modern_mendeley_ F1 0.888  modern_phish_vs_ F1 0.953  modern_all F1 0.946
+   rf                     fit   256.7s  zenodo_locked_te F1 0.972  modern_mendeley_ F1 0.866  modern_phish_vs_ F1 0.953  modern_all F1 0.935
+   mlp                    fit   112.1s  zenodo_locked_te F1 0.984  modern_mendeley_ F1 0.896  modern_phish_vs_ F1 0.944  modern_all F1 0.946
+   emb_lr                 fit     1.4s  zenodo_locked_te F1 0.956  modern_mendeley_ F1 0.749  modern_phish_vs_ F1 0.778  modern_all F1 0.818
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 12/100 [00:00<00:00, 116.57it/s]
+Loading weights:  25%|██▌       | 25/100 [00:00<00:00, 104.91it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 333.52it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07395779653114043, 'val_logloss': 0.0563831237422455, 'val_acc': 0.9823417689030337}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014474056772592062, 'val_logloss': 0.06443162343249133, 'val_acc': 0.9833170781787383} (early stop)
+   transformer            fit  3326.7s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.863  modern_phish_vs_ F1 0.976  modern_all F1 0.937
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  2086.3s  zenodo_locked_te F1 0.985  modern_mendeley_ F1 0.914  modern_phish_vs_ F1 0.931  modern_all F1 0.957
+   PACEX2                 fit   940.7s  zenodo_locked_te F1 0.988  modern_mendeley_ F1 0.927  modern_phish_vs_ F1 0.975  modern_all F1 0.965
+   PACEX2_ID              fit   605.4s  zenodo_locked_te F1 0.990  modern_mendeley_ F1 0.932  modern_phish_vs_ F1 0.979  modern_all F1 0.967
+[14:37:24] fused fused s1234: train 115599 val 18949 tests [('zenodo_locked_test', 40746), ('modern_mendeley_spaphish', 749), ('modern_phish_vs_modern_legit', 2346), ('modern_all', 2821)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.9s  zenodo_locked_te F1 0.977  modern_mendeley_ F1 0.851  modern_phish_vs_ F1 0.849  modern_all F1 0.904
+   logreg                 fit    24.5s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.904  modern_phish_vs_ F1 0.965  modern_all F1 0.953
+   linsvm                 fit    29.7s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.919  modern_phish_vs_ F1 0.964  modern_all F1 0.958
+   tfidf_word             fit    98.3s  zenodo_locked_te F1 0.984  modern_mendeley_ F1 0.908  modern_phish_vs_ F1 0.943  modern_all F1 0.954
+   gbm                    fit    23.0s  zenodo_locked_te F1 0.984  modern_mendeley_ F1 0.891  modern_phish_vs_ F1 0.957  modern_all F1 0.949
+   rf                     fit   249.0s  zenodo_locked_te F1 0.976  modern_mendeley_ F1 0.893  modern_phish_vs_ F1 0.961  modern_all F1 0.951
+   mlp                    fit   123.9s  zenodo_locked_te F1 0.985  modern_mendeley_ F1 0.887  modern_phish_vs_ F1 0.943  modern_all F1 0.946
+   emb_lr                 fit     1.9s  zenodo_locked_te F1 0.956  modern_mendeley_ F1 0.717  modern_phish_vs_ F1 0.785  modern_all F1 0.803
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 14/100 [00:00<00:00, 128.52it/s]
+Loading weights:  27%|██▋       | 27/100 [00:00<00:00, 125.14it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 386.32it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07534250119007896, 'val_logloss': 0.05832945287070982, 'val_acc': 0.9845902158425247}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014522184689018676, 'val_logloss': 0.0413966087481736, 'val_acc': 0.9889176209826376}
+   transformer            fit  3235.8s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.892  modern_phish_vs_ F1 0.965  modern_all F1 0.950
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  1935.6s  zenodo_locked_te F1 0.987  modern_mendeley_ F1 0.908  modern_phish_vs_ F1 0.927  modern_all F1 0.955
+   PACEX2                 fit   901.3s  zenodo_locked_te F1 0.989  modern_mendeley_ F1 0.916  modern_phish_vs_ F1 0.970  modern_all F1 0.960
+   PACEX2_ID              fit   545.8s  zenodo_locked_te F1 0.991  modern_mendeley_ F1 0.912  modern_phish_vs_ F1 0.976  modern_all F1 0.960
+[17:51:34] loco loco__CEAS_08 s42: train 100000 val 15333 tests [('loco__CEAS_08', 36006)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Mon, 23 Sep 2002 09:00:57 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Wed, 24 Jul 2002 09:08:11 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   mnb                    fit     1.6s  loco__CEAS_08 F1 0.924
+   logreg                 fit    20.6s  loco__CEAS_08 F1 0.916
+   linsvm                 fit    29.4s  loco__CEAS_08 F1 0.918
+   tfidf_word             fit    90.2s  loco__CEAS_08 F1 0.908
+   gbm                    fit    20.6s  loco__CEAS_08 F1 0.925
+   rf                     fit   219.2s  loco__CEAS_08 F1 0.921
+   mlp                    fit   178.1s  loco__CEAS_08 F1 0.916
+   emb_lr                 fit     1.7s  loco__CEAS_08 F1 0.907
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 16/100 [00:00<00:00, 158.51it/s]
+Loading weights:  32%|███▏      | 32/100 [00:00<00:00, 155.78it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 334.64it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07864947081210558, 'val_logloss': 0.035393181865841214, 'val_acc': 0.9887823648340182}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013981289472838398, 'val_logloss': 0.04492499811293263, 'val_acc': 0.9883258331702863} (early stop)
+   transformer            fit  2942.1s  loco__CEAS_08 F1 0.933
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Mon, 23 Sep 2002 09:00:57 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Wed, 24 Jul 2002 09:08:11 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Mon, 23 Sep 2002 09:00:57 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\src\features\multiview.py:109: FutureWarning: Parsed string "Wed, 24 Jul 2002 09:08:11 EDT" included an un-recognized timezone "EDT". Dropping unrecognized timezones is deprecated; in a future version this will raise. Instead pass the string without the timezone, then use .tz_localize to convert to a recognized timezone.
+  date = pd.to_datetime(df["date"], errors="coerce", utc=True) if "date" in df else pd.Series([pd.NaT] * n, index=df.index)
+   PACEX_full             fit  1697.9s  loco__CEAS_08 F1 0.917
+   PACEX2                 fit   763.4s  loco__CEAS_08 F1 0.925
+   PACEX2_ID              fit   477.6s  loco__CEAS_08 F1 0.921
+   PACEX2_plus_CAP        fit   745.8s  loco__CEAS_08 F1 0.959
+   PACEX2_wo_CBR          fit   715.7s  loco__CEAS_08 F1 0.926
+   PACEX2_wo_SCV          fit   711.3s  loco__CEAS_08 F1 0.919
+   PACEX2_wo_EMB          fit   760.8s  loco__CEAS_08 F1 0.922
+   PACEX2_loco_stack      fit   633.5s  loco__CEAS_08 F1 0.926
+   PACEX2_random_stack    fit   509.6s  loco__CEAS_08 F1 0.922
+   PACEX2_novelty_maha    fit   652.0s  loco__CEAS_08 F1 0.927
+   PACEX2_mean_fusion     fit   348.6s  loco__CEAS_08 F1 0.926
+[21:59:34] loco loco__Enron s42: train 100000 val 13084 tests [('loco__Enron', 29423)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.6s  loco__Enron F1 0.959
+   logreg                 fit    24.2s  loco__Enron F1 0.975
+   linsvm                 fit    28.0s  loco__Enron F1 0.974
+   tfidf_word             fit    92.9s  loco__Enron F1 0.969
+   gbm                    fit    20.3s  loco__Enron F1 0.964
+   rf                     fit   217.0s  loco__Enron F1 0.951
+   mlp                    fit   123.2s  loco__Enron F1 0.958
+   emb_lr                 fit     1.3s  loco__Enron F1 0.936
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 14/100 [00:00<00:00, 138.69it/s]
+Loading weights:  32%|███▏      | 32/100 [00:00<00:00, 152.25it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 326.98it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07841777939651161, 'val_logloss': 0.07079564866011659, 'val_acc': 0.9808926933659431}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014479506468391046, 'val_logloss': 0.06999137953999984, 'val_acc': 0.9808926933659431}
+   transformer            fit  2761.0s  loco__Enron F1 0.980
+   PACEX_full             fit  1662.7s  loco__Enron F1 0.971
+   PACEX2                 fit   767.0s  loco__Enron F1 0.975
+   PACEX2_ID              fit   463.8s  loco__Enron F1 0.966
+   PACEX2_plus_CAP        fit   707.1s  loco__Enron F1 0.968
+   PACEX2_wo_CBR          fit   704.1s  loco__Enron F1 0.971
+   PACEX2_wo_SCV          fit   708.4s  loco__Enron F1 0.977
+   PACEX2_wo_EMB          fit   754.6s  loco__Enron F1 0.974
+   PACEX2_loco_stack      fit   648.3s  loco__Enron F1 0.966
+   PACEX2_random_stack    fit   503.4s  loco__Enron F1 0.967
+   PACEX2_novelty_maha    fit   649.0s  loco__Enron F1 0.974
+   PACEX2_mean_fusion     fit   323.5s  loco__Enron F1 0.972
+[01:56:44] loco loco__Ling s42: train 100002 val 18242 tests [('loco__Ling', 2859)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.8s  loco__Ling F1 0.847
+   logreg                 fit    22.3s  loco__Ling F1 0.791
+   linsvm                 fit    29.6s  loco__Ling F1 0.781
+   tfidf_word             fit    86.8s  loco__Ling F1 0.860
+   gbm                    fit    19.0s  loco__Ling F1 0.728
+   rf                     fit   221.0s  loco__Ling F1 0.754
+   mlp                    fit   161.0s  loco__Ling F1 0.682
+   emb_lr                 fit     1.2s  loco__Ling F1 0.710
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  19%|█▉        | 19/100 [00:00<00:00, 177.67it/s]
+Loading weights:  37%|███▋      | 37/100 [00:00<00:00, 127.88it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 343.84it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08174102386453078, 'val_logloss': 0.03822159385796091, 'val_acc': 0.9868435478565947}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014655016231732734, 'val_logloss': 0.040119913543847543, 'val_acc': 0.9895844753864708} (early stop)
+   transformer            fit  2753.9s  loco__Ling F1 0.891
+   PACEX_full             fit  1813.9s  loco__Ling F1 0.799
+   PACEX2                 fit   817.6s  loco__Ling F1 0.917
+   PACEX2_ID              fit   483.8s  loco__Ling F1 0.873
+   PACEX2_plus_CAP        fit   705.8s  loco__Ling F1 0.916
+   PACEX2_wo_CBR          fit   729.2s  loco__Ling F1 0.913
+   PACEX2_wo_SCV          fit   769.1s  loco__Ling F1 0.893
+   PACEX2_wo_EMB          fit   809.4s  loco__Ling F1 0.903
+   PACEX2_loco_stack      fit   653.4s  loco__Ling F1 0.878
+   PACEX2_random_stack    fit   556.0s  loco__Ling F1 0.887
+   PACEX2_novelty_maha    fit   695.4s  loco__Ling F1 0.889
+   PACEX2_mean_fusion     fit   371.8s  loco__Ling F1 0.912
+[05:41:10] loco loco__SpamAssasin s42: train 101136 val 16356 tests [('loco__SpamAssasin', 5769)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.7s  loco__SpamAssasi F1 0.855
+   logreg                 fit    21.9s  loco__SpamAssasi F1 0.840
+   linsvm                 fit    26.6s  loco__SpamAssasi F1 0.854
+   tfidf_word             fit    89.4s  loco__SpamAssasi F1 0.828
+   gbm                    fit    19.0s  loco__SpamAssasi F1 0.783
+   rf                     fit   215.2s  loco__SpamAssasi F1 0.760
+   mlp                    fit   146.0s  loco__SpamAssasi F1 0.795
+   emb_lr                 fit     1.2s  loco__SpamAssasi F1 0.768
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 16/100 [00:00<00:00, 146.87it/s]
+Loading weights:  34%|███▍      | 34/100 [00:00<00:00, 163.86it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 323.81it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.0758751204278532, 'val_logloss': 0.04999602718168907, 'val_acc': 0.9867326974810467}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.01255077730712372, 'val_logloss': 0.04846636023818219, 'val_acc': 0.9863047199804353}
+   transformer            fit  2707.4s  loco__SpamAssasi F1 0.879
+   PACEX_full             fit  1644.4s  loco__SpamAssasi F1 0.765
+   PACEX2                 fit   782.0s  loco__SpamAssasi F1 0.850
+   PACEX2_ID              fit   485.8s  loco__SpamAssasi F1 0.829
+   PACEX2_plus_CAP        fit   694.0s  loco__SpamAssasi F1 0.867
+   PACEX2_wo_CBR          fit   722.4s  loco__SpamAssasi F1 0.848
+   PACEX2_wo_SCV          fit   731.3s  loco__SpamAssasi F1 0.875
+   PACEX2_wo_EMB          fit   771.2s  loco__SpamAssasi F1 0.844
+   PACEX2_loco_stack      fit   643.7s  loco__SpamAssasi F1 0.844
+   PACEX2_random_stack    fit   533.6s  loco__SpamAssasi F1 0.828
+   PACEX2_novelty_maha    fit   657.5s  loco__SpamAssasi F1 0.844
+   PACEX2_mean_fusion     fit   352.7s  loco__SpamAssasi F1 0.819
+[09:19:47] loco loco__TREC_05 s42: train 100000 val 12161 tests [('loco__TREC_05', 54918)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.6s  loco__TREC_05 F1 0.948
+   logreg                 fit    27.6s  loco__TREC_05 F1 0.944
+   linsvm                 fit    27.0s  loco__TREC_05 F1 0.940
+   tfidf_word             fit    87.2s  loco__TREC_05 F1 0.925
+   gbm                    fit    19.3s  loco__TREC_05 F1 0.923
+   rf                     fit   210.7s  loco__TREC_05 F1 0.884
+   mlp                    fit    80.7s  loco__TREC_05 F1 0.918
+   emb_lr                 fit     1.9s  loco__TREC_05 F1 0.883
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  22%|██▏       | 22/100 [00:00<00:00, 209.64it/s]
+Loading weights:  43%|████▎     | 43/100 [00:00<00:00, 144.24it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 342.66it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07161125369323418, 'val_logloss': 0.035668855570778236, 'val_acc': 0.9892278595510238}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.012068373803086578, 'val_logloss': 0.03239846096340406, 'val_acc': 0.99120138146534}
+   transformer            fit  2633.1s  loco__TREC_05 F1 0.927
+   PACEX_full             fit  1700.2s  loco__TREC_05 F1 0.945
+   PACEX2                 fit   752.9s  loco__TREC_05 F1 0.947
+   PACEX2_ID              fit   466.0s  loco__TREC_05 F1 0.939
+   PACEX2_plus_CAP        fit   687.2s  loco__TREC_05 F1 0.947
+   PACEX2_wo_CBR          fit   711.8s  loco__TREC_05 F1 0.944
+   PACEX2_wo_SCV          fit   706.1s  loco__TREC_05 F1 0.944
+   PACEX2_wo_EMB          fit   748.6s  loco__TREC_05 F1 0.947
+   PACEX2_loco_stack      fit   613.1s  loco__TREC_05 F1 0.933
+   PACEX2_random_stack    fit   480.5s  loco__TREC_05 F1 0.942
+   PACEX2_novelty_maha    fit   638.1s  loco__TREC_05 F1 0.942
+   PACEX2_mean_fusion     fit   315.6s  loco__TREC_05 F1 0.942
+[13:38:08] loco loco__TREC_06 s42: train 100001 val 16285 tests [('loco__TREC_06', 16332)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.5s  loco__TREC_06 F1 0.943
+   logreg                 fit    36.3s  loco__TREC_06 F1 0.922
+   linsvm                 fit    26.5s  loco__TREC_06 F1 0.914
+   tfidf_word             fit    87.3s  loco__TREC_06 F1 0.904
+   gbm                    fit    18.9s  loco__TREC_06 F1 0.881
+   rf                     fit   216.0s  loco__TREC_06 F1 0.881
+   mlp                    fit   163.3s  loco__TREC_06 F1 0.840
+   emb_lr                 fit     2.4s  loco__TREC_06 F1 0.824
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  20%|██        | 20/100 [00:00<00:00, 192.42it/s]
+Loading weights:  40%|████      | 40/100 [00:00<00:00, 135.11it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 340.33it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07745230557063729, 'val_logloss': 0.040439163408592035, 'val_acc': 0.986183604544059}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.012528331848119127, 'val_logloss': 0.040607019042988225, 'val_acc': 0.9906048510899601} (early stop)
+   transformer            fit  2669.5s  loco__TREC_06 F1 0.956
+   PACEX_full             fit  1681.9s  loco__TREC_06 F1 0.918
+   PACEX2                 fit   764.8s  loco__TREC_06 F1 0.945
+   PACEX2_ID              fit   486.3s  loco__TREC_06 F1 0.916
+   PACEX2_plus_CAP        fit   702.7s  loco__TREC_06 F1 0.938
+   PACEX2_wo_CBR          fit   712.6s  loco__TREC_06 F1 0.945
+   PACEX2_wo_SCV          fit   708.9s  loco__TREC_06 F1 0.943
+   PACEX2_wo_EMB          fit   753.8s  loco__TREC_06 F1 0.940
+   PACEX2_loco_stack      fit   663.8s  loco__TREC_06 F1 0.929
+   PACEX2_random_stack    fit   510.5s  loco__TREC_06 F1 0.923
+   PACEX2_novelty_maha    fit   645.1s  loco__TREC_06 F1 0.940
+   PACEX2_mean_fusion     fit   342.3s  loco__TREC_06 F1 0.928
+[17:25:28] loco loco__TREC_07 s42: train 100000 val 12996 tests [('loco__TREC_07', 53312)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.5s  loco__TREC_07 F1 0.925
+   logreg                 fit    18.0s  loco__TREC_07 F1 0.931
+   linsvm                 fit    26.3s  loco__TREC_07 F1 0.927
+   tfidf_word             fit    86.1s  loco__TREC_07 F1 0.925
+   gbm                    fit    19.5s  loco__TREC_07 F1 0.939
+   rf                     fit   220.9s  loco__TREC_07 F1 0.913
+   mlp                    fit   180.3s  loco__TREC_07 F1 0.924
+   emb_lr                 fit     1.7s  loco__TREC_07 F1 0.924
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 13/100 [00:00<00:00, 104.06it/s]
+Loading weights:  27%|██▋       | 27/100 [00:00<00:00, 121.33it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 357.35it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07764381569894963, 'val_logloss': 0.070445731836194, 'val_acc': 0.9778393351800554}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014029292388232424, 'val_logloss': 0.05911907824196293, 'val_acc': 0.9853801169590644}
+   transformer            fit  2698.1s  loco__TREC_07 F1 0.954
+   PACEX_full             fit  1540.6s  loco__TREC_07 F1 0.936
+   PACEX2                 fit   721.9s  loco__TREC_07 F1 0.933
+   PACEX2_ID              fit   430.2s  loco__TREC_07 F1 0.936
+   PACEX2_plus_CAP        fit   683.5s  loco__TREC_07 F1 0.943
+   PACEX2_wo_CBR          fit   653.7s  loco__TREC_07 F1 0.933
+   PACEX2_wo_SCV          fit   662.2s  loco__TREC_07 F1 0.931
+   PACEX2_wo_EMB          fit   706.7s  loco__TREC_07 F1 0.929
+   PACEX2_loco_stack      fit   597.1s  loco__TREC_07 F1 0.938
+   PACEX2_random_stack    fit   474.0s  loco__TREC_07 F1 0.936
+   PACEX2_novelty_maha    fit   602.5s  loco__TREC_07 F1 0.935
+   PACEX2_mean_fusion     fit   311.4s  loco__TREC_07 F1 0.945
+[21:44:30] temporal temporal s42: train 99463 val 12697 tests [('temporal', 33359)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     1.7s  temporal F1 0.916
+   logreg                 fit    36.7s  temporal F1 0.919
+   linsvm                 fit    28.3s  temporal F1 0.917
+   tfidf_word             fit    93.6s  temporal F1 0.917
+   gbm                    fit    20.3s  temporal F1 0.923
+   rf                     fit   214.8s  temporal F1 0.911
+   mlp                    fit   118.8s  temporal F1 0.919
+   emb_lr                 fit     1.2s  temporal F1 0.890
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  16%|█▌        | 16/100 [00:00<00:00, 149.62it/s]
+Loading weights:  31%|███       | 31/100 [00:00<00:00, 127.94it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 334.64it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07637530642850675, 'val_logloss': 0.06611434660005286, 'val_acc': 0.975742301331023}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013184457939053493, 'val_logloss': 0.05398779482404416, 'val_acc': 0.9870835630463889}
+   transformer            fit  2906.0s  temporal F1 0.927
+   PACEX_full             fit  1766.5s  temporal F1 0.915
+   PACEX2                 fit   769.3s  temporal F1 0.931
+   PACEX2_ID              fit   491.4s  temporal F1 0.926
+[00:15:18] campaign_holdout campaign_holdout s42: train 100000 val 14555 tests [('campaign_holdout', 34946)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     1.6s  campaign_holdout F1 0.954
+   logreg                 fit    40.7s  campaign_holdout F1 0.942
+   linsvm                 fit    28.6s  campaign_holdout F1 0.943
+   tfidf_word             fit    89.8s  campaign_holdout F1 0.944
+   gbm                    fit    20.0s  campaign_holdout F1 0.936
+   rf                     fit   213.8s  campaign_holdout F1 0.928
+   mlp                    fit   175.7s  campaign_holdout F1 0.929
+   emb_lr                 fit     1.8s  campaign_holdout F1 0.926
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 13/100 [00:00<00:00, 120.44it/s]
+Loading weights:  26%|██▌       | 26/100 [00:00<00:00, 99.34it/s] 
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 314.65it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07883838335746433, 'val_logloss': 0.08041231936106624, 'val_acc': 0.9804878048780488}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014917009179531596, 'val_logloss': 0.05756977254249326, 'val_acc': 0.9867399519065613}
+   transformer            fit  2833.2s  campaign_holdout F1 0.954
+   PACEX_full             fit  1741.0s  campaign_holdout F1 0.939
+   PACEX2                 fit   778.7s  campaign_holdout F1 0.948
+   PACEX2_ID              fit   516.4s  campaign_holdout F1 0.947
+complete

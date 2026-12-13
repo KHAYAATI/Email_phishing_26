@@ -1,0 +1,6 @@
+model,novelty_kind,external_set,auroc_in_vs_ext
+PACEX2,knn,ext_hf_drorrabin,0.5402047150004157
+PACEX2,knn,ext_hf_jmmrcp_ibm,0.8336516260699003
+PACEX2,knn,ext_mendeley_spaphish,0.8161552566313492
+PACEX2,knn,ext_modern_all,0.941135907074593
+PACEX2,knn,ext_modern_phish_vs_modern_legit,0.9447570631046567

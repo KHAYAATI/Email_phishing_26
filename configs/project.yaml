@@ -1,0 +1,260 @@
+project:
+  name: PHISHGUARD-X
+  method: PACE-X
+  seeds:
+  - 42
+  - 123
+  - 2024
+  - 3407
+  - 777
+  n_jobs: -1
+  device: cpu
+  task: malicious_any
+  smoke: false
+paths:
+  raw: data/raw
+  processed: data/processed
+  external: data/external
+  manifests: data/manifests
+  checkpoints: checkpoints
+  predictions: predictions
+  tables: results/tables
+  figures: results/figures
+  reports: results/reports
+  logs: logs
+  experiments: experiments
+acquisition:
+  zenodo_record: '8339691'
+  zenodo_api: https://zenodo.org/api/records/{record}
+  huggingface_repo: it4lia/PhishingEmailCuratedDatasets_Cleaned
+  download_huggingface: false
+  timeout_s: 120
+  external: []
+sources:
+- name: zenodo_champa
+  kind: zenodo
+  record: '8339691'
+  url: https://zenodo.org/records/8339691
+  local_dir: C:/Users/<VOUS>/Desktop/Phishing Email/Datasets
+  md5:
+    CEAS_08.csv: 1f0d59191eec892a709995d48cd8decb
+    Enron.csv: 10489e0fdcc8af6fe62135c689367d40
+    Ling.csv: eac6399dc0c7ae455aebb64423dadc8b
+    Nazario.csv: 4022d055bb7cf8602f30f768f652e91e
+    Nazario_5.csv: 45db8330ea4aabbf72f5199949ae03e5
+    Nigerian_5.csv: edfbbb89c40e7447f47867bcc82e72f9
+    Nigerian_Fraud.csv: 65fd47ae7cb4ae762e4be42b11905d63
+    SpamAssasin.csv: d921e0b2333bfaa058bd38193e6b3fbd
+    TREC_05.csv: ef4023fa9e64247212487b77a4c7d98e
+    TREC_06.csv: b840dc9477f86c098a71a0dfd25c928e
+    TREC_07.csv: e5a5ae0de1580965191cb32806dc0dae
+  licence: CC BY 4.0
+  role: development
+  per_file_semantics:
+    Nazario: phishing
+    Nazario_5: phishing
+    Nigerian_Fraud: advance_fee_fraud
+    Nigerian_5: advance_fee_fraud
+    CEAS_08: spam
+    Enron: spam
+    Ling: spam
+    SpamAssasin: spam
+    TREC_05: spam
+    TREC_06: spam
+    TREC_07: spam
+- name: hf_puyang_seven
+  kind: huggingface
+  repo: puyang2025/seven-phishing-email-datasets
+  url: https://huggingface.co/datasets/puyang2025/seven-phishing-email-datasets
+  licence: 'other (card: check each original source)'
+  role: derived_mirror
+  label_semantics: malicious_mixed
+  source_id_column: dataset_name
+- name: hf_jmmrcp_ibm
+  kind: huggingface
+  repo: jmmrcp/phishing-IBM
+  url: https://huggingface.co/datasets/jmmrcp/phishing-IBM
+  licence: NOT STATED
+  role: external_test_unknown_provenance
+  label_semantics: spam
+  columns:
+    body: features
+    label: target
+- name: hf_drorrabin
+  kind: huggingface
+  repo: drorrabin/phishing_emails-data
+  url: https://huggingface.co/datasets/drorrabin/phishing_emails-data
+  licence: 'NOT STATED (card: originates from Kaggle subhajournal/phishingemails)'
+  role: external_test_complementary
+  label_semantics: phishing
+  columns:
+    body: text
+    label: email_type
+  strip_prefix: Is the following email safe or phishing??
+- name: kaggle_greco_human_llm
+  kind: kaggle
+  ref: francescogreco97/human-llm-generated-phishing-legitimate-emails
+  url: https://www.kaggle.com/datasets/francescogreco97/human-llm-generated-phishing-legitimate-emails
+  licence: VERIFY on Kaggle page
+  paper: Greco et al., ITASEC 2024, CEUR-WS Vol-3731 paper 41
+  role: external_test_llm
+  label_semantics: phishing
+  origin_column_candidates:
+  - origin
+  - source
+  - generated_by
+  - type
+  - llm
+  - is_llm
+  - author
+- name: mendeley_spaphish
+  kind: mendeley
+  doi: 10.17632/hz2d6gz7pc.5
+  url: https://data.mendeley.com/datasets/hz2d6gz7pc/5
+  licence: CC BY 4.0
+  role: external_test_multilingual
+  label_semantics: phishing
+  language: es
+audit_policy:
+  drop_exact_duplicates_in_development: true
+  drop_label_conflict_groups: true
+  purge_external_overlap:
+  - h_norm
+  - near_dup_cluster
+  - direct_link
+  tasks:
+    phishing_strict:
+    - phishing
+    malicious_any:
+    - phishing
+    - advance_fee_fraud
+    - spam
+    - malicious_mixed
+provenance:
+  derived_from:
+    Nazario_5:
+    - Nazario
+    Nigerian_5:
+    - Nigerian_Fraud
+  single_class_policy: train_only_and_flag
+preprocessing:
+  max_body_chars: 20000
+  strip_html: true
+  lowercase_for_hash: true
+  forbidden_model_columns:
+  - source
+  - uid
+  - sha256_raw
+  - label_str
+  - file
+  - row_id
+  - date_raw
+leakage:
+  minhash_num_perm: 128
+  minhash_bands: 32
+  shingle_k: 5
+  near_dup_jaccard: 0.8
+  campaign_jaccard: 0.5
+  campaign_domain_max_support: 50
+  max_bucket: 200
+  tfidf_cosine_check: 0.9
+  artifact_probe_max_per_source: 3000
+splits:
+  test_size: 0.2
+  val_size: 0.1
+  purge_mode: campaign
+  min_class_train: 20
+  group_by: campaign
+  locked_test_seed: 20261202
+features:
+  word_ngram:
+  - 1
+  - 2
+  char_ngram:
+  - 3
+  - 5
+  max_features_word: 100000
+  max_features_char: 200000
+  svd_dim: 256
+  max_chars: 5000
+  char_max_chars: 1200
+  cache_views: true
+  min_df: 2
+models:
+  baselines:
+  - mnb
+  - logreg
+  - linsvm
+  - rf
+  - gbm
+  - tfidf_word
+  - tfidf_char
+  - mlp
+  deep_baselines:
+  - cnn
+  - bilstm
+  - cnn_lstm
+  transformers:
+  - distilbert-base-uncased
+  transformer_max_len: 256
+  transformer_epochs: 2
+  transformer_batch: 16
+pacex:
+  cad:
+    hidden: 128
+    epochs: 30
+    lr: 0.003
+    batch: 256
+    lambda_adv: 0.5
+    adversary: conditional
+    lambda_cec: 0.5
+    weight_decay: 0.0001
+  rgef:
+    gate: reliability
+    epochs: 300
+    lr: 0.05
+    l2: 0.001
+  uasd:
+    target_risk: 0.01
+    ensemble_members: 5
+  daca:
+    min_labeled: 200
+    max_fpr_increase: 0.005
+    bootstrap: 1000
+    alpha: 0.05
+evaluation:
+  bootstrap: 1000
+  alpha: 0.05
+  protocols:
+  - within
+  - loco
+  - source_to_source
+  - temporal
+  - campaign_holdout
+  - adversarial
+  - prevalence
+  - ood
+  prevalence_grid:
+  - 0.01
+  - 0.05
+  - 0.1
+  - 0.25
+  - 0.5
+runtime:
+  max_train_rows: 100000
+  s2s_seeds:
+  - 42
+  ablation_seeds:
+  - 42
+  - 123
+  - 2024
+  ablation_protocols:
+  - within
+  loco_seeds:
+  - 42
+  - 123
+  - 2024
+  - 3407
+  - 777
+  run_deep: true
+  run_transformers: false

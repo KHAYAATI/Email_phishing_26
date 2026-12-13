@@ -1,0 +1,6 @@
+hypothesis,detail,supported
+"H1 PACEX2_ID F1 > best baseline, grouped split, all seeds",s777: vs DistilBERT (fine-tuned) dF1=+0.0008 p_holm=0.0830; s1234: vs DistilBERT (fine-tuned) dF1=+0.0038 p_holm=0.0000; s3407: vs Logistic regression dF1=+0.0036 p_holm=0.0000,False
+H2 PACEX2 worst-corpus LOCO F1 > every baseline,PACEX2 0.8503; best other transformer 0.8794,False
+H3 PACEX2 FPR on modern legitimate mail < linear baselines (FUSED),modern_all: PACEX2 0.018 vs best linear 0.020; modern_phish_vs_modern_legit: PACEX2 0.019 vs best linear 0.020,True
+H4 kNN-embedding novelty AUROC (in-distribution vs modern) > 0.70,ext_hf_drorrabin (knn): 0.540; ext_hf_jmmrcp_ibm (knn): 0.834; ext_mendeley_spaphish (knn): 0.816; ext_modern_all (knn): 0.941; ext_modern_phish_vs_modern_legit (knn): 0.945,False
+"H5 PACEX2 vs fine-tuned DistilBERT (two-sided, descriptive)","campaign_holdout: PACE-X v2.1 0.9483, PACE-X v2.1-ID 0.9471, DistilBERT (fine-tuned) 0.9539; fused: PACE-X v2.1 0.9619, PACE-X v2.1-ID 0.9637, DistilBERT (fine-tuned) 0.9481; loco: PACE-X v2.1 0.9274, PACE-X v2.1-ID 0.9113, DistilBERT (fine-tuned) 0.9314; temporal: PACE-X v2.1 0.9306, PACE-X v2.1-ID 0.9260, DistilBERT (fine-tuned) 0.9275; within: PACE-X v2.1 0.7663, PACE-X v2.1-ID 0.7218, DistilBERT (fine-tuned) 0.6934",n/a

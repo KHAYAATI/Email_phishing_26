@@ -1,0 +1,147 @@
+
+=== zenodo_champa
+ - Zenodo TREC_07.csv
+
+   TREC_07.csv:   1.0%
+   TREC_07.csv:   2.1%
+   TREC_07.csv:   3.1%
+   TREC_07.csv:   4.2%
+   TREC_07.csv:   5.2%
+   TREC_07.csv:   6.3%
+   TREC_07.csv:   7.3%
+   TREC_07.csv:   8.4%
+   TREC_07.csv:   9.4%
+   TREC_07.csv:  10.5%
+   TREC_07.csv:  11.5%
+   TREC_07.csv:  12.6%
+   TREC_07.csv:  13.6%
+   TREC_07.csv:  14.6%
+   TREC_07.csv:  15.7%
+   TREC_07.csv:  16.7%
+   TREC_07.csv:  17.8%
+   TREC_07.csv:  18.8%
+   TREC_07.csv:  19.9%
+   TREC_07.csv:  20.9%
+   TREC_07.csv:  22.0%
+   TREC_07.csv:  23.0%
+   TREC_07.csv:  24.1%
+   TREC_07.csv:  25.1%
+   TREC_07.csv:  26.1%
+   TREC_07.csv:  27.2%
+   TREC_07.csv:  28.2%
+   TREC_07.csv:  29.3%
+   TREC_07.csv:  30.3%
+   TREC_07.csv:  31.4%
+   TREC_07.csv:  32.4%
+   TREC_07.csv:  33.5%
+   TREC_07.csv:  34.5%
+   TREC_07.csv:  35.6%
+   TREC_07.csv:  36.6%
+   TREC_07.csv:  37.7%
+   TREC_07.csv:  38.7%
+   TREC_07.csv:  39.7%
+   TREC_07.csv:  40.8%
+   TREC_07.csv:  41.8%
+   TREC_07.csv:  42.9%
+   TREC_07.csv:  43.9%
+   TREC_07.csv:  45.0%
+   TREC_07.csv:  46.0%
+   TREC_07.csv:  47.1%
+   TREC_07.csv:  48.1%
+   TREC_07.csv:  49.2%
+   TREC_07.csv:  50.2%
+   TREC_07.csv:  51.3%
+   TREC_07.csv:  52.3%
+   TREC_07.csv:  53.3%
+   TREC_07.csv:  54.4%
+   TREC_07.csv:  55.4%
+   TREC_07.csv:  56.5%
+   TREC_07.csv:  57.5%
+   TREC_07.csv:  58.6%
+   TREC_07.csv:  59.6%
+   TREC_07.csv:  60.7%
+   TREC_07.csv:  61.7%
+   TREC_07.csv:  62.8%
+   TREC_07.csv:  63.8%
+   TREC_07.csv:  64.9%
+   TREC_07.csv:  65.9%
+   TREC_07.csv:  66.9%
+   TREC_07.csv:  68.0%
+   TREC_07.csv:  69.0%
+   TREC_07.csv:  70.1%
+   TREC_07.csv:  71.1%
+   TREC_07.csv:  72.2%
+   TREC_07.csv:  73.2%
+   TREC_07.csv:  74.3%
+   TREC_07.csv:  75.3%
+   TREC_07.csv:  76.4%
+   TREC_07.csv:  77.4%
+   TREC_07.csv:  78.4%
+   TREC_07.csv:  79.5%
+   TREC_07.csv:  80.5%
+   TREC_07.csv:  81.6%
+   TREC_07.csv:  82.6%
+   TREC_07.csv:  83.7%
+   TREC_07.csv:  84.7%
+   TREC_07.csv:  85.8%
+   TREC_07.csv:  86.8%
+   TREC_07.csv:  87.9%
+   TREC_07.csv:  88.9%
+   TREC_07.csv:  90.0%
+   TREC_07.csv:  91.0%
+   TREC_07.csv:  92.0%
+   TREC_07.csv:  93.1%
+   TREC_07.csv:  94.1%
+   TREC_07.csv:  95.2%
+   TREC_07.csv:  96.2%
+   TREC_07.csv:  97.3%
+   TREC_07.csv:  98.3%
+   TREC_07.csv:  99.4%
+   TREC_07.csv: 100.0%
+ - Zenodo Nigerian_Fraud.csv
+
+   Nigerian_Fraud.csv:  11.4%
+   Nigerian_Fraud.csv:  22.8%
+   Nigerian_Fraud.csv:  34.2%
+   Nigerian_Fraud.csv:  45.6%
+   Nigerian_Fraud.csv:  57.0%
+   Nigerian_Fraud.csv:  68.4%
+   Nigerian_Fraud.csv:  79.8%
+   Nigerian_Fraud.csv:  91.3%
+   Nigerian_Fraud.csv:  99.7%
+   !! MD5 mismatch for Nigerian_Fraud.csv: your copy differs from Zenodo
+   -> MD5 MISMATCH  (11 files)  
+
+=== hf_puyang_seven
+   -> OK  (3 files)  
+
+=== hf_jmmrcp_ibm
+   -> OK  (2 files)  
+
+=== hf_drorrabin
+   -> OK  (2 files)  
+
+=== kaggle_greco_human_llm
+   -> OK  (4 files)  
+
+=== mendeley_spaphish
+   -> OK  (121 files)  
+
+=== github_phishing_pot
+   -> OK  (20 files)  
+
+=== github_phishfuzzer
+   -> OK  (84 files)  
+
+Summary:
+  zenodo_champa              MD5 MISMATCH   11 files
+  hf_puyang_seven            OK             3 files
+  hf_jmmrcp_ibm              OK             2 files
+  hf_drorrabin               OK             2 files
+  kaggle_greco_human_llm     OK             4 files
+  mendeley_spaphish          OK             121 files
+  github_phishing_pot        OK             20 files
+  github_phishfuzzer         OK             84 files
+report -> D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\data\manifests\download_report.json
+Next: python run_all.py --phases C D   (provenance + complete leakage audit)
+      python tools/ingest_github.py   (parse + audit the GitHub sources against the development pool)

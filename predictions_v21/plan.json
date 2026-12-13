@@ -1,0 +1,3626 @@
+[
+{
+"fold": "campaign_holdout",
+"model": "PACEX2",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "PACEX2_ID",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "PACEX_full",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "emb_lr",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "gbm",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "linsvm",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "logreg",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "mlp",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "mnb",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "rf",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "tfidf_word",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "campaign_holdout",
+"model": "transformer",
+"protocol": "campaign_holdout",
+"seed": 42
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_drorrabin",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_hf_jmmrcp_ibm",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_mendeley_spaphish",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_all",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_all",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_all",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "ext_modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__CEAS_08",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Enron",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__Ling",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__SpamAssasin",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_05",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_06",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_ID",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_loco_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_mean_fusion",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_novelty_maha",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_plus_CAP",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_random_stack",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_wo_CBR",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_wo_EMB",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX2_wo_SCV",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "PACEX_full",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "emb_lr",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "gbm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "linsvm",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "logreg",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "mlp",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "mnb",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "rf",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "tfidf_word",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "loco__TREC_07",
+"model": "transformer",
+"protocol": "loco",
+"seed": 42
+},
+{
+"fold": "modern_all",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_loco_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_mean_fusion",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_novelty_maha",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_plus_CAP",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_random_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_wo_CBR",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_wo_EMB",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX2_wo_SCV",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "gbm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "gbm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "gbm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "logreg",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "logreg",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "logreg",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "mlp",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "mlp",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "mlp",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "mnb",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "mnb",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "mnb",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "rf",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "rf",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "rf",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_all",
+"model": "transformer",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_all",
+"model": "transformer",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_all",
+"model": "transformer",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_loco_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_mean_fusion",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_novelty_maha",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_plus_CAP",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_random_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_wo_CBR",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_wo_EMB",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX2_wo_SCV",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "gbm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "gbm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "gbm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "logreg",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "logreg",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "logreg",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mlp",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mlp",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mlp",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mnb",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mnb",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "mnb",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "rf",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "rf",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "rf",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "transformer",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "transformer",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_mendeley_spaphish",
+"model": "transformer",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_loco_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_mean_fusion",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_novelty_maha",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_plus_CAP",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_random_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_CBR",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_EMB",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX2_wo_SCV",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "gbm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "logreg",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mlp",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "mnb",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "rf",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "modern_phish_vs_modern_legit",
+"model": "transformer",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "temporal",
+"model": "PACEX2",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "PACEX2_ID",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "PACEX_full",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "emb_lr",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "gbm",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "linsvm",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "logreg",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "mlp",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "mnb",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "rf",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "tfidf_word",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "temporal",
+"model": "transformer",
+"protocol": "temporal",
+"seed": 42
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_ID",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_loco_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_mean_fusion",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_novelty_maha",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_plus_CAP",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_random_stack",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_wo_CBR",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_wo_EMB",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX2_wo_SCV",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "PACEX_full",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "emb_lr",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "gbm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "gbm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "gbm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "linsvm",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "linsvm",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "linsvm",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "logreg",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "logreg",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "logreg",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "mlp",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "mlp",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "mlp",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "mnb",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "mnb",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "mnb",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "rf",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "rf",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "rf",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "tfidf_word",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "within_pooled",
+"model": "transformer",
+"protocol": "within",
+"seed": 1234
+},
+{
+"fold": "within_pooled",
+"model": "transformer",
+"protocol": "within",
+"seed": 3407
+},
+{
+"fold": "within_pooled",
+"model": "transformer",
+"protocol": "within",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_ID",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_loco_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_mean_fusion",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_novelty_maha",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_plus_CAP",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_random_stack",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_wo_CBR",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_wo_EMB",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX2_wo_SCV",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "PACEX_full",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "emb_lr",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "gbm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "gbm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "gbm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "linsvm",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "logreg",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "logreg",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "logreg",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mlp",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mlp",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mlp",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mnb",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mnb",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "mnb",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "rf",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "rf",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "rf",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "tfidf_word",
+"protocol": "fused",
+"seed": 777
+},
+{
+"fold": "zenodo_locked_test",
+"model": "transformer",
+"protocol": "fused",
+"seed": 1234
+},
+{
+"fold": "zenodo_locked_test",
+"model": "transformer",
+"protocol": "fused",
+"seed": 3407
+},
+{
+"fold": "zenodo_locked_test",
+"model": "transformer",
+"protocol": "fused",
+"seed": 777
+}
+]

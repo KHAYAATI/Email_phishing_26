@@ -1,0 +1,7 @@
+level,groups,rows_in_groups,redundant_rows,label_conflict_groups,verified_links_campaign_threshold,near_dup_pairs,oversized_buckets_chunked,rows_in_near_dup_clusters,tfidf_char_cosine_mean,tfidf_cosine_agreement,n_campaign_ids,multi_email_campaigns,largest_campaign,campaigns_spanning_sources,campaigns_with_mixed_labels
+L1_exact_raw,196955.0,399091.0,202136.0,0.0,,,,,,,,,,,
+L1_exact_body,197565.0,400333.0,202768.0,0.0,,,,,,,,,,,
+L1_exact_urlset,34828.0,190120.0,155292.0,68.0,,,,,,,,,,,
+L2_normalised,193514.0,416517.0,223003.0,1.0,,,,,,,,,,,
+L3_near_duplicates,,,,,4754919.0,1685191.0,478.0,448935.0,0.9272878872609644,0.6785,,,,,
+L4_campaigns,,,,,,,,,,,112097.0,107167.0,38153.0,106211.0,122.0

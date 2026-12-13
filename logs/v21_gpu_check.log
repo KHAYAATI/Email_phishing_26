@@ -1,0 +1,26 @@
+torch 2.14.0+cu126 | CUDA build 12.6
+GPU Quadro P6000 | compute capability sm_61 | 24.0 GiB
+kernels in this build: ['sm_50', 'sm_60', 'sm_61', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+FP32 matmul: 5.9 TFLOP/s  (mixed precision OFF: Pascal has slow FP16, FP32 is used)
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1084.83it/s]
+cached: sentence-transformers/all-MiniLM-L6-v2
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights:  24%|██▍       | 24/100 [00:00<00:00, 201.80it/s]
+Loading weights:  45%|████▌     | 45/100 [00:00<00:00, 181.57it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 348.63it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cached: distilbert-base-uncased
+OK: ready for tools/run_v21_safe.py

@@ -1,0 +1,9 @@
+protocol,test,PACEX2_F1,transformer_F1,mean_F1,PACEX2_FPR,transformer_FPR,mean_FPR
+campaign_holdout,campaign_holdout,0.9483,0.9539,0.9557,0.041,0.0323,0.0316
+fused,modern_all,0.9637,0.9469,0.9567,0.0176,0.0166,0.0145
+fused,modern_mendeley_spaphish,0.9243,0.8833,0.9051,0.099,0.099,0.0856
+fused,modern_phish_vs_modern_legit,0.9712,0.9742,0.9778,0.0189,0.0166,0.0147
+fused,zenodo_locked_test,0.9886,0.988,0.9904,0.0118,0.012,0.01
+temporal,temporal,0.9306,0.9275,0.9306,0.0447,0.0485,0.0451
+loco,mean over corpora,0.9274,0.9314,0.9402,,,
+loco,worst corpus,0.8503,0.8794,0.8896,,,

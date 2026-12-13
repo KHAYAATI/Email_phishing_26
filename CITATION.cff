@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite this repository."
+title: "PHISHGUARD-X / PACE-X v2.1: leakage-audited cross-corpus phishing e-mail detection"
+authors:
+  - family-names: Khayati
+    given-names: Mohamed
+    orcid: "https://orcid.org/0009-0002-4465-0155"
+    affiliation: "Sultan Moulay Slimane University"
+  - family-names: Bensalih
+    given-names: Mohamed
+    affiliation: "Sultan Moulay Slimane University"
+  - family-names: Bourigue
+    given-names: Rachid
+    orcid: "https://orcid.org/0009-0002-0355-7114"
+    affiliation: "Sultan Moulay Slimane University"
+  - family-names: "Ait Omar"
+    given-names: Driss
+    orcid: "https://orcid.org/0000-0002-4096-8273"
+    affiliation: "Sultan Moulay Slimane University"
+  - family-names: Baslam
+    given-names: Mohamed
+    orcid: "https://orcid.org/0000-0003-4819-533X"
+    affiliation: "Sultan Moulay Slimane University"
+repository-code: "https://github.com/KHAYAATI/Email_phishing_26"
+date-released: "2026-12-13"

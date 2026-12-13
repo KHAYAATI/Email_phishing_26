@@ -1,0 +1,18 @@
+# data and large artefacts (rebuilt by download_all_datasets.py / run scripts)
+data/
+checkpoints/
+predictions/
+predictions_v21/*.pkl
+predictions_v21/**/*.pkl
+*.pkl
+*.npz
+# python / jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# credentials (never commit)
+.env
+kaggle.json
+*.token

@@ -1,0 +1,10 @@
+,grouped F1,LOCO mean F1,LOCO worst F1,FUSED modern FPR
+full PACE-X v2.1,0.9885,0.9274,0.8503,0.0181
++ CAP,0.9857,0.934,0.8671,0.0345
+w/o CBR,0.9891,0.9257,0.8478,0.0181
+w/o security cues,0.9872,0.926,0.8747,0.0187
+w/o embedding expert,0.989,0.9229,0.8444,0.0187
+LOCO-only gate,0.9889,0.9165,0.8443,0.0158
+random-OOF gate,0.9899,0.9148,0.8276,0.0181
+Mahalanobis novelty,0.9896,0.9215,0.8441,0.017
+mean fusion,0.9871,0.9205,0.8194,0.0181

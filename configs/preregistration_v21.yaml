@@ -1,0 +1,43 @@
+# PACE-X v2.1 confirmatory study -- pre-registration
+# Written before the confirmatory GPU run. tools/run_v21.py hashes this file (SHA-256, first 16 hex) into every result
+# row ("prereg" column). Any change after the run starts must be recorded in CHANGELOG with its reason.
+date_written: 2026-12-04
+status: frozen-before-confirmatory-run
+
+motivation: >
+  The v2.0 study selected the in-distribution configuration (v2-ID) after seeing results on seeds 42/123/2024,
+  ran only 2 of 3 FUSED seeds for it, did not run a fine-tuned Transformer, had 742 modern legitimate e-mails,
+  kept a CAP stage without benefit and used a novelty score that did not flag modern e-mails.
+  v2.1 fixes the configurations below in advance and evaluates them on new seeds.
+
+confirmatory_seeds: [3407, 777, 1234]       # never used in v1.x / v2.0
+single_seed_protocols: 3407                 # LOCO, temporal, campaign hold-out
+training_cap: 100000                        # identical sample for every model in a fold
+
+primary_models:
+  PACEX2:     {cap: false, cbr: true,  scv: true, experts: [nbsvm, lr_char, mnb, svm, cue_gbm, emb], stacking: ncs, novelty: knn_embedding}
+  PACEX2_ID:  {cap: false, cbr: false, scv: true, experts: [nbsvm, lr_char, mnb, svm, cue_gbm, emb], stacking: random, novelty: knn_embedding}
+ablations_of_PACEX2: [PACEX2_plus_CAP, PACEX2_wo_CBR, PACEX2_wo_SCV, PACEX2_wo_EMB, PACEX2_loco_stack,
+                      PACEX2_random_stack, PACEX2_novelty_maha, PACEX2_mean_fusion]
+ablation_runs: {within: first seed, fused: first seed, loco: all folds}
+
+baselines: [mnb, logreg, linsvm, tfidf_word, gbm, rf, mlp, emb_lr, PACEX_full (v1), transformer]
+transformer: {model: distilbert-base-uncased, epochs: 2, max_len: 256, batch: 32, lr: 3.0e-5, selection: validation log-loss}
+embedding: {model: sentence-transformers/all-MiniLM-L6-v2, max_len: 256, frozen: true}
+
+protocols:
+  within: grouped split by campaign family, 3 seeds, + out-of-era external tests (legacy training only)
+  fused: development train + modern sources split per source (chronological PhishingPot>=2026, ApacheLists>=2025,
+         SpaPhish>=2024; seed-group halves for PhishFuzzer human/LLM and Greco); tests on Zenodo locked test and each modern source
+  loco: leave one corpus out with purge
+  temporal: chronological split
+  campaign_holdout: unseen campaign families
+
+hypotheses:
+  H1: PACEX2_ID F1 > best non-PACE baseline on the grouped split (paired bootstrap, Holm, all 3 seeds)
+  H2: PACEX2 worst-corpus F1 in LOCO > every baseline's worst-corpus F1
+  H3: PACEX2 FPR on modern legitimate mail (FUSED) < linear baselines' FPR
+  H4: kNN-embedding novelty separates modern sets from the grouped test with AUROC > 0.70 (diagnostic)
+  H5: PACEX2 vs fine-tuned DistilBERT: reported both ways, no direction pre-specified
+decision_rule: a hypothesis is supported only if it holds on the confirmatory seeds; failures are reported as such.
+primary_metrics: [f1, roc_auc, pr_auc, fpr, recall, ece]
