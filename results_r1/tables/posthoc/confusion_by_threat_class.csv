@@ -1,0 +1,33 @@
+test_set,model,seed,true_class,n,flagged
+Locked test,PACE-X v2.1,3407,legitimate,18193,230
+Locked test,PACE-X v2.1,3407,spam,20929,20627
+Locked test,PACE-X v2.1,3407,phishing,256,248
+Locked test,PACE-X v2.1,3407,advance_fee_fraud,376,375
+Locked test,PACE-X v2.1,777,legitimate,18193,256
+Locked test,PACE-X v2.1,777,spam,20929,20679
+Locked test,PACE-X v2.1,777,phishing,256,250
+Locked test,PACE-X v2.1,777,advance_fee_fraud,376,376
+Locked test,PACE-X v2.1,1234,legitimate,18193,256
+Locked test,PACE-X v2.1,1234,spam,20929,20706
+Locked test,PACE-X v2.1,1234,phishing,256,245
+Locked test,PACE-X v2.1,1234,advance_fee_fraud,376,376
+Locked test,DistilBERT,3407,legitimate,18193,315
+Locked test,DistilBERT,3407,spam,20929,20764
+Locked test,DistilBERT,3407,phishing,256,247
+Locked test,DistilBERT,3407,advance_fee_fraud,376,374
+Locked test,DistilBERT,777,legitimate,18193,285
+Locked test,DistilBERT,777,spam,20929,20661
+Locked test,DistilBERT,777,phishing,256,250
+Locked test,DistilBERT,777,advance_fee_fraud,376,373
+Locked test,DistilBERT,1234,legitimate,18193,185
+Locked test,DistilBERT,1234,spam,20929,20698
+Locked test,DistilBERT,1234,phishing,256,248
+Locked test,DistilBERT,1234,advance_fee_fraud,376,374
+Temporal split,PACE-X v2.1,3407,legitimate,15219,669
+Temporal split,PACE-X v2.1,3407,spam,16947,15399
+Temporal split,PACE-X v2.1,3407,phishing,1545,1201
+Temporal split,PACE-X v2.1,3407,advance_fee_fraud,2,2
+Temporal split,DistilBERT,3407,legitimate,15219,415
+Temporal split,DistilBERT,3407,spam,16947,15363
+Temporal split,DistilBERT,3407,phishing,1545,843
+Temporal split,DistilBERT,3407,advance_fee_fraud,2,2

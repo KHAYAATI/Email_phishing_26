@@ -1,0 +1,16 @@
+source,model,n,fpr,recall
+ApacheLists,PACEX2,1492.0,0.0027,
+ApacheLists,PACEX2_ID,1492.0,0.0013,
+ApacheLists,linsvm,1492.0,0.0034,
+ApacheLists,logreg,1492.0,0.0036,
+ApacheLists,transformer,1492.0,0.0016,
+kaggle_greco_human_llm,PACEX2,580.0,,0.9983
+kaggle_greco_human_llm,PACEX2_ID,580.0,,0.9971
+kaggle_greco_human_llm,linsvm,580.0,,0.9833
+kaggle_greco_human_llm,logreg,580.0,,0.9897
+kaggle_greco_human_llm,transformer,580.0,,0.9977
+mendeley_spaphish,PACEX2,755.0,0.099,0.9074
+mendeley_spaphish,PACEX2_ID,755.0,0.088,0.9017
+mendeley_spaphish,linsvm,755.0,0.1281,0.9239
+mendeley_spaphish,logreg,755.0,0.1125,0.8887
+mendeley_spaphish,transformer,755.0,0.099,0.8359

@@ -1,0 +1,104 @@
+torch 2.14.1+cu130 | CUDA build 13.0
+GPU NVIDIA L4 | compute capability sm_89 | 22.0 GiB
+kernels in this build: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+kernels for sm_89: binary-compatible - test kernel launch OK
+FP32 matmul: 14.0 TFLOP/s  (mixed precision OFF: PACEX_FORCE_FP32=1)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5742.41it/s]
+cached: sentence-transformers/all-MiniLM-L6-v2
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5466.89it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cached: distilbert-base-uncased
+OK: ready for tools/run_v21_safe.py
+torch 2.14.1+cu130 | CUDA build 13.0
+GPU NVIDIA L4 | compute capability sm_89 | 22.0 GiB
+kernels in this build: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+kernels for sm_89: binary-compatible - test kernel launch OK
+FP32 matmul: 14.2 TFLOP/s  (mixed precision OFF: PACEX_FORCE_FP32=1)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5737.91it/s]
+cached: sentence-transformers/all-MiniLM-L6-v2
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6254.55it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cached: distilbert-base-uncased
+OK: ready for tools/run_v21_safe.py
+torch 2.14.1+cu130 | CUDA build 13.0
+GPU NVIDIA L4 | compute capability sm_89 | 22.0 GiB
+kernels in this build: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+kernels for sm_89: binary-compatible - test kernel launch OK
+FP32 matmul: 16.3 TFLOP/s  (mixed precision OFF: PACEX_FORCE_FP32=1)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5669.39it/s]
+cached: sentence-transformers/all-MiniLM-L6-v2
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5436.28it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cached: distilbert-base-uncased
+OK: ready for tools/run_v21_safe.py
+torch 2.14.1+cu130 | CUDA build 13.0
+GPU NVIDIA L4 | compute capability sm_89 | 22.0 GiB
+kernels in this build: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+kernels for sm_89: binary-compatible - test kernel launch OK
+FP32 matmul: 14.2 TFLOP/s  (mixed precision OFF: PACEX_FORCE_FP32=1)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6550.32it/s]
+cached: sentence-transformers/all-MiniLM-L6-v2
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4485.02it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+cached: distilbert-base-uncased
+OK: ready for tools/run_v21_safe.py

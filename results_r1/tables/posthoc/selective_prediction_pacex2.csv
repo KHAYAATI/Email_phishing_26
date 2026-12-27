@@ -1,0 +1,11 @@
+protocol,testset,model,n,coverage,error_all,error_accepted
+fused,modern_all,PACEX2,14048.0,0.9652,0.0327,0.0203
+fused,modern_all,PACEX2_ID,14048.0,0.9711,0.0335,0.0224
+fused,zenodo_locked_test,PACEX2,39754.0,0.9813,0.0148,0.0082
+fused,zenodo_locked_test,PACEX2_ID,39754.0,0.9838,0.012,0.0067
+within,ext_hf_drorrabin,PACEX2,8623.0,0.9189,0.2046,0.1875
+within,ext_hf_drorrabin,PACEX2_ID,8623.0,0.9264,0.2379,0.2132
+within,ext_modern_all,PACEX2,42950.0,0.9335,0.1108,0.0876
+within,ext_modern_all,PACEX2_ID,42950.0,0.9386,0.1184,0.0973
+within,within_pooled,PACEX2,39754.0,0.9827,0.0129,0.0067
+within,within_pooled,PACEX2_ID,39754.0,0.9871,0.0122,0.007

@@ -1,0 +1,39 @@
+{
+ "PhishFuzzer_LLM": {
+  "raw": 19800,
+  "dup_within_source": 0,
+  "overlap_zenodo": 12,
+  "dup_zenodo_exact": 0,
+  "seed_in_development": 11094,
+  "usable": 8706,
+  "usable_by_class": {
+   "spam": 6150,
+   "phishing": 1920,
+   "legitimate": 636
+  }
+ },
+ "PhishFuzzer_human": {
+  "raw": 3300,
+  "dup_within_source": 51,
+  "overlap_zenodo": 1804,
+  "dup_zenodo_exact": 671,
+  "seed_in_development": 0,
+  "usable": 1450,
+  "usable_by_class": {
+   "spam": 1025,
+   "phishing": 319,
+   "legitimate": 106
+  }
+ },
+ "PhishingPot": {
+  "raw": 12864,
+  "dup_within_source": 1230,
+  "overlap_zenodo": 7,
+  "dup_zenodo_exact": 7,
+  "seed_in_development": 0,
+  "usable": 11559,
+  "usable_by_class": {
+   "phishing": 11559
+  }
+ }
+}

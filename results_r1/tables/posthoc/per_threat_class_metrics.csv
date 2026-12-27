@@ -1,0 +1,649 @@
+protocol,test_set,threat_class,model,n_threat,n_legitimate,base_rate,roc_auc,pr_auc,recall_at_0.5,fpr_at_0.5,f1_at_0.5,recall_at_fpr_1pct,recall_at_fpr_0.1pct
+campaign_holdout,campaign_holdout,phishing,PACEX2_ID,165.0,21254.0,0.0077,0.9963,0.8624,0.9939,0.0494,0.2379,0.8788,0.7818
+campaign_holdout,campaign_holdout,advance_fee_fraud,PACEX2_ID,1489.0,21254.0,0.0655,0.9995,0.9953,0.9993,0.0494,0.739,0.9913,0.9718
+campaign_holdout,campaign_holdout,spam,PACEX2_ID,15119.0,21254.0,0.4157,0.9959,0.9947,0.9743,0.0494,0.9535,0.9185,0.8732
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,PACEX2_ID,,21254.0,,,,0.9892,0.0494,,,
+campaign_holdout,campaign_holdout,phishing,PACEX2,165.0,21254.0,0.0077,0.9981,0.9161,1.0,0.0507,0.2344,0.9455,0.8606
+campaign_holdout,campaign_holdout,advance_fee_fraud,PACEX2,1489.0,21254.0,0.0655,0.9996,0.9967,0.9987,0.0507,0.7336,0.9946,0.9792
+campaign_holdout,campaign_holdout,spam,PACEX2,15119.0,21254.0,0.4157,0.9965,0.9955,0.9794,0.0507,0.9552,0.9337,0.8903
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,PACEX2,,21254.0,,,,0.9927,0.0507,,,
+campaign_holdout,campaign_holdout,phishing,PACEX_full,165.0,21254.0,0.0077,0.996,0.8098,0.9818,0.0502,0.2324,0.897,0.6606
+campaign_holdout,campaign_holdout,advance_fee_fraud,PACEX_full,1489.0,21254.0,0.0655,0.9991,0.989,0.998,0.0502,0.7353,0.9859,0.91
+campaign_holdout,campaign_holdout,spam,PACEX_full,15119.0,21254.0,0.4157,0.9964,0.9953,0.9719,0.0502,0.9517,0.9499,0.862
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,PACEX_full,,21254.0,,,,0.9839,0.0502,,,
+campaign_holdout,campaign_holdout,phishing,emb_lr,165.0,21254.0,0.0077,0.9742,0.3623,0.8788,0.0631,0.1757,0.5212,0.1879
+campaign_holdout,campaign_holdout,advance_fee_fraud,emb_lr,1489.0,21254.0,0.0655,0.9898,0.8735,0.9745,0.0631,0.6779,0.6998,0.3183
+campaign_holdout,campaign_holdout,spam,emb_lr,15119.0,21254.0,0.4157,0.9858,0.9822,0.9512,0.0631,0.9326,0.7835,0.5641
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,emb_lr,,21254.0,,,,0.9348,0.0631,,,
+campaign_holdout,campaign_holdout,phishing,gbm,165.0,21254.0,0.0077,0.9979,0.8742,0.9818,0.0249,0.3785,0.9636,0.7273
+campaign_holdout,campaign_holdout,advance_fee_fraud,gbm,1489.0,21254.0,0.0655,0.9998,0.9984,0.9993,0.0249,0.8488,0.9973,0.9785
+campaign_holdout,campaign_holdout,spam,gbm,15119.0,21254.0,0.4157,0.9971,0.9963,0.9713,0.0249,0.9683,0.9536,0.8643
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,gbm,,21254.0,,,,0.9841,0.0249,,,
+campaign_holdout,campaign_holdout,phishing,linsvm,165.0,21254.0,0.0077,0.9962,0.8369,1.0,0.0526,0.2279,0.8667,0.7152
+campaign_holdout,campaign_holdout,advance_fee_fraud,linsvm,1489.0,21254.0,0.0655,0.9993,0.995,0.998,0.0526,0.7261,0.9919,0.9523
+campaign_holdout,campaign_holdout,spam,linsvm,15119.0,21254.0,0.4157,0.9962,0.9952,0.9794,0.0526,0.954,0.9376,0.8563
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,linsvm,,21254.0,,,,0.9925,0.0526,,,
+campaign_holdout,campaign_holdout,phishing,logreg,165.0,21254.0,0.0077,0.9961,0.7815,0.9818,0.0384,0.2832,0.8909,0.5939
+campaign_holdout,campaign_holdout,advance_fee_fraud,logreg,1489.0,21254.0,0.0655,0.9993,0.992,0.998,0.0384,0.7838,0.9913,0.9355
+campaign_holdout,campaign_holdout,spam,logreg,15119.0,21254.0,0.4157,0.9954,0.9943,0.972,0.0384,0.9595,0.9365,0.8198
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,logreg,,21254.0,,,,0.9839,0.0384,,,
+campaign_holdout,campaign_holdout,phishing,mlp,165.0,21254.0,0.0077,0.9909,0.7376,0.9697,0.0557,0.2122,0.7394,0.6545
+campaign_holdout,campaign_holdout,advance_fee_fraud,mlp,1489.0,21254.0,0.0655,0.9978,0.9727,0.998,0.0557,0.7148,0.9396,0.8274
+campaign_holdout,campaign_holdout,spam,mlp,15119.0,21254.0,0.4157,0.9944,0.9925,0.9753,0.0557,0.9499,0.8779,0.7878
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,mlp,,21254.0,,,,0.981,0.0557,,,
+campaign_holdout,campaign_holdout,phishing,mnb,165.0,21254.0,0.0077,0.9884,0.5279,0.8727,0.0243,0.3487,0.6485,0.3273
+campaign_holdout,campaign_holdout,advance_fee_fraud,mnb,1489.0,21254.0,0.0655,0.9995,0.9943,0.998,0.0243,0.8511,0.996,0.9241
+campaign_holdout,campaign_holdout,spam,mnb,15119.0,21254.0,0.4157,0.9963,0.9952,0.9727,0.0243,0.9693,0.9345,0.768
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,mnb,,21254.0,,,,0.9478,0.0243,,,
+campaign_holdout,campaign_holdout,phishing,rf,165.0,21254.0,0.0077,0.9951,0.7804,0.9818,0.0548,0.2173,0.903,0.5697
+campaign_holdout,campaign_holdout,advance_fee_fraud,rf,1489.0,21254.0,0.0655,0.9996,0.9968,0.9987,0.0548,0.7184,0.9953,0.9664
+campaign_holdout,campaign_holdout,spam,rf,15119.0,21254.0,0.4157,0.9954,0.994,0.9696,0.0548,0.9475,0.936,0.7886
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,rf,,21254.0,,,,0.9834,0.0548,,,
+campaign_holdout,campaign_holdout,phishing,tfidf_word,165.0,21254.0,0.0077,0.9955,0.798,1.0,0.0571,0.2137,0.8303,0.6303
+campaign_holdout,campaign_holdout,advance_fee_fraud,tfidf_word,1489.0,21254.0,0.0655,0.9992,0.9927,0.9993,0.0571,0.7101,0.9886,0.9422
+campaign_holdout,campaign_holdout,spam,tfidf_word,15119.0,21254.0,0.4157,0.995,0.9935,0.9772,0.0571,0.9499,0.9091,0.793
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,tfidf_word,,21254.0,,,,0.9922,0.0571,,,
+campaign_holdout,campaign_holdout,phishing,transformer,165.0,21254.0,0.0077,0.9967,0.8761,0.9939,0.0433,0.2626,0.903,0.7576
+campaign_holdout,campaign_holdout,advance_fee_fraud,transformer,1489.0,21254.0,0.0655,0.998,0.9806,0.9906,0.0433,0.7595,0.9496,0.8563
+campaign_holdout,campaign_holdout,spam,transformer,15119.0,21254.0,0.4157,0.9968,0.9958,0.9755,0.0433,0.9581,0.9392,0.879
+campaign_holdout,campaign_holdout,MACRO over advance_fee_fraud+phishing+spam,transformer,,21254.0,,,,0.9867,0.0433,,,
+fused,modern_PhishFuzzer_LLM,phishing,PACEX2_ID,952.0,328.0,0.7438,0.9541,0.9831,0.9881,0.5641,0.9053,0.6171,0.2636
+fused,modern_PhishFuzzer_LLM,spam,PACEX2_ID,3070.0,328.0,0.9035,0.9536,0.994,0.9939,0.5641,0.9677,0.5165,0.1769
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX2_ID,,328.0,,,,0.991,0.5641,,,
+fused,modern_PhishFuzzer_LLM,phishing,PACEX2,952.0,328.0,0.7438,0.9614,0.9863,0.9797,0.391,0.9266,0.6621,0.3654
+fused,modern_PhishFuzzer_LLM,spam,PACEX2,3070.0,328.0,0.9035,0.9565,0.9945,0.9828,0.391,0.9709,0.5372,0.2256
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX2,,328.0,,,,0.9813,0.391,,,
+fused,modern_PhishFuzzer_LLM,phishing,PACEX_full,952.0,328.0,0.7438,0.9441,0.98,0.9884,0.6936,0.887,0.5581,0.3586
+fused,modern_PhishFuzzer_LLM,spam,PACEX_full,3070.0,328.0,0.9035,0.9413,0.9925,0.9925,0.6936,0.9604,0.4411,0.2338
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX_full,,328.0,,,,0.9905,0.6936,,,
+fused,modern_PhishFuzzer_LLM,phishing,emb_lr,952.0,328.0,0.7438,0.6416,0.8163,0.9061,0.7862,0.8324,0.0216,0.0068
+fused,modern_PhishFuzzer_LLM,spam,emb_lr,3070.0,328.0,0.9035,0.6672,0.9503,0.8592,0.7862,0.8843,0.0968,0.04
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,emb_lr,,328.0,,,,0.8826,0.7862,,,
+fused,modern_PhishFuzzer_LLM,phishing,gbm,952.0,328.0,0.7438,0.9629,0.9859,0.9938,0.6118,0.9016,0.5594,0.244
+fused,modern_PhishFuzzer_LLM,spam,gbm,3070.0,328.0,0.9035,0.9536,0.9941,0.991,0.6118,0.9639,0.4877,0.2249
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,gbm,,328.0,,,,0.9924,0.6118,,,
+fused,modern_PhishFuzzer_LLM,phishing,linsvm,952.0,328.0,0.7438,0.9198,0.9687,0.9791,0.5892,0.897,0.3996,0.1553
+fused,modern_PhishFuzzer_LLM,spam,linsvm,3070.0,328.0,0.9035,0.8523,0.9788,0.9851,0.5892,0.9619,0.2444,0.0755
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,linsvm,,328.0,,,,0.9821,0.5892,,,
+fused,modern_PhishFuzzer_LLM,phishing,logreg,952.0,328.0,0.7438,0.9177,0.9693,0.976,0.662,0.8849,0.4275,0.1847
+fused,modern_PhishFuzzer_LLM,spam,logreg,3070.0,328.0,0.9035,0.9287,0.9906,0.989,0.662,0.9601,0.3865,0.1398
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,logreg,,328.0,,,,0.9825,0.662,,,
+fused,modern_PhishFuzzer_LLM,phishing,mlp,952.0,328.0,0.7438,0.9481,0.9781,0.9814,0.4818,0.9135,0.409,0.2548
+fused,modern_PhishFuzzer_LLM,spam,mlp,3070.0,328.0,0.9035,0.9461,0.9926,0.9842,0.4818,0.9668,0.316,0.1512
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,mlp,,328.0,,,,0.9828,0.4818,,,
+fused,modern_PhishFuzzer_LLM,phishing,mnb,952.0,328.0,0.7438,0.7119,0.8596,0.9763,0.9018,0.8536,0.0,0.0
+fused,modern_PhishFuzzer_LLM,spam,mnb,3070.0,328.0,0.9035,0.826,0.9766,0.9846,0.9018,0.9463,0.0,0.0
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,mnb,,328.0,,,,0.9804,0.9018,,,
+fused,modern_PhishFuzzer_LLM,phishing,rf,952.0,328.0,0.7438,0.8798,0.9497,0.9927,0.9266,0.8587,0.1989,0.1156
+fused,modern_PhishFuzzer_LLM,spam,rf,3070.0,328.0,0.9035,0.9151,0.9892,0.9974,0.9266,0.9515,0.3678,0.2584
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,rf,,328.0,,,,0.995,0.9266,,,
+fused,modern_PhishFuzzer_LLM,phishing,tfidf_word,952.0,328.0,0.7438,0.9043,0.9631,0.9784,0.6625,0.8862,0.3562,0.1156
+fused,modern_PhishFuzzer_LLM,spam,tfidf_word,3070.0,328.0,0.9035,0.9217,0.9897,0.9869,0.6625,0.959,0.384,0.1057
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,tfidf_word,,328.0,,,,0.9826,0.6625,,,
+fused,modern_PhishFuzzer_LLM,phishing,transformer,952.0,328.0,0.7438,0.9282,0.9741,0.9551,0.4218,0.9099,0.4957,0.2474
+fused,modern_PhishFuzzer_LLM,spam,transformer,3070.0,328.0,0.9035,0.9381,0.9911,0.9799,0.4218,0.968,0.3539,0.1077
+fused,modern_PhishFuzzer_LLM,MACRO over phishing+spam,transformer,,328.0,,,,0.9675,0.4218,,,
+fused,modern_PhishFuzzer_human,phishing,PACEX2_ID,162.0,56.3333,0.7419,0.9205,0.9675,0.9672,0.5035,0.903,0.2756,0.2756
+fused,modern_PhishFuzzer_human,spam,PACEX2_ID,506.6667,56.3333,0.9,0.9009,0.9828,0.9652,0.5035,0.9551,0.0774,0.0774
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,PACEX2_ID,,56.3333,,,,0.9662,0.5035,,,
+fused,modern_PhishFuzzer_human,phishing,PACEX2,162.0,56.3333,0.7419,0.9361,0.9759,0.9526,0.3259,0.9221,0.416,0.416
+fused,modern_PhishFuzzer_human,spam,PACEX2,506.6667,56.3333,0.9,0.9171,0.9878,0.9474,0.3259,0.9552,0.2044,0.2044
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,PACEX2,,56.3333,,,,0.95,0.3259,,,
+fused,modern_PhishFuzzer_human,phishing,PACEX_full,162.0,56.3333,0.7419,0.9092,0.9667,0.9669,0.592,0.89,0.4081,0.4081
+fused,modern_PhishFuzzer_human,spam,PACEX_full,506.6667,56.3333,0.9,0.8801,0.9838,0.9605,0.592,0.9481,0.3039,0.3039
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,PACEX_full,,56.3333,,,,0.9637,0.592,,,
+fused,modern_PhishFuzzer_human,phishing,emb_lr,162.0,56.3333,0.7419,0.6149,0.8018,0.8291,0.6678,0.8042,0.0261,0.0261
+fused,modern_PhishFuzzer_human,spam,emb_lr,506.6667,56.3333,0.9,0.5471,0.9191,0.6907,0.6678,0.7826,0.0369,0.0369
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,emb_lr,,56.3333,,,,0.7599,0.6678,,,
+fused,modern_PhishFuzzer_human,phishing,gbm,162.0,56.3333,0.7419,0.9189,0.9714,0.9813,0.6924,0.8832,0.4707,0.4707
+fused,modern_PhishFuzzer_human,spam,gbm,506.6667,56.3333,0.9,0.894,0.9853,0.9809,0.6924,0.9533,0.2691,0.2691
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,gbm,,56.3333,,,,0.9811,0.6924,,,
+fused,modern_PhishFuzzer_human,phishing,linsvm,162.0,56.3333,0.7419,0.8931,0.9594,0.9547,0.4504,0.9044,0.3351,0.3351
+fused,modern_PhishFuzzer_human,spam,linsvm,506.6667,56.3333,0.9,0.8054,0.9657,0.9382,0.4504,0.9437,0.0435,0.0435
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,linsvm,,56.3333,,,,0.9464,0.4504,,,
+fused,modern_PhishFuzzer_human,phishing,logreg,162.0,56.3333,0.7419,0.8806,0.9534,0.9608,0.5383,0.8943,0.2697,0.2697
+fused,modern_PhishFuzzer_human,spam,logreg,506.6667,56.3333,0.9,0.8521,0.9769,0.946,0.5383,0.9432,0.085,0.085
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,logreg,,56.3333,,,,0.9534,0.5383,,,
+fused,modern_PhishFuzzer_human,phishing,mlp,162.0,56.3333,0.7419,0.9436,0.9801,0.9837,0.4964,0.9122,0.5511,0.5511
+fused,modern_PhishFuzzer_human,spam,mlp,506.6667,56.3333,0.9,0.929,0.9902,0.9783,0.4964,0.9622,0.3677,0.3677
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,mlp,,56.3333,,,,0.981,0.4964,,,
+fused,modern_PhishFuzzer_human,phishing,mnb,162.0,56.3333,0.7419,0.6913,0.8598,0.8847,0.7161,0.8291,0.0165,0.0165
+fused,modern_PhishFuzzer_human,spam,mnb,506.6667,56.3333,0.9,0.7719,0.9693,0.8915,0.7161,0.9045,0.1474,0.1474
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,mnb,,56.3333,,,,0.8881,0.7161,,,
+fused,modern_PhishFuzzer_human,phishing,rf,162.0,56.3333,0.7419,0.812,0.9259,0.9774,0.9155,0.8512,0.2282,0.2282
+fused,modern_PhishFuzzer_human,spam,rf,506.6667,56.3333,0.9,0.7964,0.9736,0.9763,0.9155,0.9395,0.3711,0.3711
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,rf,,56.3333,,,,0.9768,0.9155,,,
+fused,modern_PhishFuzzer_human,phishing,tfidf_word,162.0,56.3333,0.7419,0.8712,0.9465,0.9543,0.5334,0.8919,0.2083,0.2083
+fused,modern_PhishFuzzer_human,spam,tfidf_word,506.6667,56.3333,0.9,0.8305,0.9697,0.9237,0.5334,0.9317,0.029,0.029
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,tfidf_word,,56.3333,,,,0.939,0.5334,,,
+fused,modern_PhishFuzzer_human,phishing,transformer,162.0,56.3333,0.7419,0.9129,0.9699,0.9442,0.3908,0.9078,0.5166,0.5166
+fused,modern_PhishFuzzer_human,spam,transformer,506.6667,56.3333,0.9,0.8964,0.9857,0.9474,0.3908,0.9518,0.2673,0.2673
+fused,modern_PhishFuzzer_human,MACRO over phishing+spam,transformer,,56.3333,,,,0.9458,0.3908,,,
+fused,modern_all,phishing,PACEX2_ID,7914.0,2557.3333,0.7558,0.9852,0.9939,0.9772,0.0992,0.9727,0.6162,0.252
+fused,modern_all,spam,PACEX2_ID,3576.6667,2557.3333,0.5831,0.991,0.9922,0.9898,0.0992,0.9606,0.7704,0.3791
+fused,modern_all,MACRO over phishing+spam,PACEX2_ID,,2557.3333,,,,0.9835,0.0992,,,
+fused,modern_all,phishing,PACEX2,7914.0,2557.3333,0.7558,0.9898,0.9961,0.975,0.071,0.976,0.7648,0.3983
+fused,modern_all,spam,PACEX2,3576.6667,2557.3333,0.5831,0.9911,0.9927,0.9778,0.071,0.964,0.7918,0.4522
+fused,modern_all,MACRO over phishing+spam,PACEX2,,2557.3333,,,,0.9764,0.071,,,
+fused,modern_all,phishing,PACEX_full,7914.0,2557.3333,0.7558,0.9814,0.9934,0.9628,0.1313,0.9603,0.7086,0.3881
+fused,modern_all,spam,PACEX_full,3576.6667,2557.3333,0.5831,0.9877,0.9899,0.988,0.1313,0.9491,0.7259,0.346
+fused,modern_all,MACRO over phishing+spam,PACEX_full,,2557.3333,,,,0.9754,0.1313,,,
+fused,modern_all,phishing,emb_lr,7914.0,2557.3333,0.7558,0.9033,0.9612,0.9316,0.3108,0.9169,0.3097,0.1046
+fused,modern_all,spam,emb_lr,3576.6667,2557.3333,0.5831,0.8602,0.8825,0.8353,0.3108,0.8119,0.2038,0.0469
+fused,modern_all,MACRO over phishing+spam,emb_lr,,2557.3333,,,,0.8835,0.3108,,,
+fused,modern_all,phishing,gbm,7914.0,2557.3333,0.7558,0.9779,0.992,0.9401,0.1147,0.9509,0.6843,0.2778
+fused,modern_all,spam,gbm,3576.6667,2557.3333,0.5831,0.9909,0.9924,0.9896,0.1147,0.9554,0.8092,0.3464
+fused,modern_all,MACRO over phishing+spam,gbm,,2557.3333,,,,0.9648,0.1147,,,
+fused,modern_all,phishing,linsvm,7914.0,2557.3333,0.7558,0.9823,0.9925,0.9788,0.1113,0.9716,0.574,0.1516
+fused,modern_all,spam,linsvm,3576.6667,2557.3333,0.5831,0.9696,0.9721,0.9785,0.1113,0.9508,0.4275,0.1557
+fused,modern_all,MACRO over phishing+spam,linsvm,,2557.3333,,,,0.9786,0.1113,,,
+fused,modern_all,phishing,logreg,7914.0,2557.3333,0.7558,0.9801,0.9921,0.9718,0.1287,0.9653,0.5729,0.2498
+fused,modern_all,spam,logreg,3576.6667,2557.3333,0.5831,0.9846,0.9869,0.983,0.1287,0.9474,0.673,0.2638
+fused,modern_all,MACRO over phishing+spam,logreg,,2557.3333,,,,0.9774,0.1287,,,
+fused,modern_all,phishing,mlp,7914.0,2557.3333,0.7558,0.9816,0.9928,0.9436,0.0965,0.9556,0.6873,0.1868
+fused,modern_all,spam,mlp,3576.6667,2557.3333,0.5831,0.9898,0.9911,0.9834,0.0965,0.9583,0.7815,0.2065
+fused,modern_all,MACRO over phishing+spam,mlp,,2557.3333,,,,0.9635,0.0965,,,
+fused,modern_all,phishing,mnb,7914.0,2557.3333,0.7558,0.9443,0.9793,0.983,0.3641,0.9359,0.561,0.0
+fused,modern_all,spam,mnb,3576.6667,2557.3333,0.5831,0.9427,0.9566,0.9714,0.3641,0.8705,0.4906,0.0
+fused,modern_all,MACRO over phishing+spam,mnb,,2557.3333,,,,0.9772,0.3641,,,
+fused,modern_all,phishing,rf,7914.0,2557.3333,0.7558,0.9564,0.9821,0.93,0.1698,0.9371,0.4147,0.0954
+fused,modern_all,spam,rf,3576.6667,2557.3333,0.5831,0.9828,0.9859,0.9944,0.1698,0.9399,0.6822,0.2972
+fused,modern_all,MACRO over phishing+spam,rf,,2557.3333,,,,0.9622,0.1698,,,
+fused,modern_all,phishing,tfidf_word,7914.0,2557.3333,0.7558,0.9779,0.9913,0.9747,0.1363,0.9656,0.554,0.248
+fused,modern_all,spam,tfidf_word,3576.6667,2557.3333,0.5831,0.9814,0.9845,0.9779,0.1363,0.9424,0.6364,0.2883
+fused,modern_all,MACRO over phishing+spam,tfidf_word,,2557.3333,,,,0.9763,0.1363,,,
+fused,modern_all,phishing,transformer,7914.0,2557.3333,0.7558,0.9873,0.9952,0.9575,0.0765,0.9661,0.7633,0.3256
+fused,modern_all,spam,transformer,3576.6667,2557.3333,0.5831,0.9864,0.986,0.9753,0.0765,0.9609,0.6528,0.1047
+fused,modern_all,MACRO over phishing+spam,transformer,,2557.3333,,,,0.9664,0.0765,,,
+fused,modern_excl_spaphish,phishing,PACEX2_ID,7291.0,2371.3333,0.7546,0.9887,0.9951,0.9913,0.0969,0.9801,0.6418,0.2733
+fused,modern_excl_spaphish,spam,PACEX2_ID,3576.6667,2371.3333,0.6013,0.9908,0.9925,0.9898,0.0969,0.9638,0.7547,0.3791
+fused,modern_excl_spaphish,MACRO over phishing+spam,PACEX2_ID,,2371.3333,,,,0.9906,0.0969,,,
+fused,modern_excl_spaphish,phishing,PACEX2,7291.0,2371.3333,0.7546,0.9932,0.9972,0.9902,0.0673,0.9842,0.8148,0.43
+fused,modern_excl_spaphish,spam,PACEX2,3576.6667,2371.3333,0.6013,0.9913,0.9933,0.9778,0.0673,0.967,0.7918,0.4522
+fused,modern_excl_spaphish,MACRO over phishing+spam,PACEX2,,2371.3333,,,,0.984,0.0673,,,
+fused,modern_excl_spaphish,phishing,PACEX_full,7291.0,2371.3333,0.7546,0.9892,0.996,0.989,0.1332,0.9732,0.7481,0.4207
+fused,modern_excl_spaphish,spam,PACEX_full,3576.6667,2371.3333,0.6013,0.9873,0.9903,0.988,0.1332,0.9517,0.7052,0.346
+fused,modern_excl_spaphish,MACRO over phishing+spam,PACEX_full,,2371.3333,,,,0.9885,0.1332,,,
+fused,modern_excl_spaphish,phishing,emb_lr,7291.0,2371.3333,0.7546,0.9211,0.9684,0.9438,0.2815,0.9274,0.3506,0.1547
+fused,modern_excl_spaphish,spam,emb_lr,3576.6667,2371.3333,0.6013,0.8718,0.8976,0.8353,0.2815,0.8262,0.2153,0.0696
+fused,modern_excl_spaphish,MACRO over phishing+spam,emb_lr,,2371.3333,,,,0.8896,0.2815,,,
+fused,modern_excl_spaphish,phishing,gbm,7291.0,2371.3333,0.7546,0.9884,0.9954,0.9877,0.1163,0.9752,0.7273,0.3015
+fused,modern_excl_spaphish,spam,gbm,3576.6667,2371.3333,0.6013,0.9906,0.9927,0.9896,0.1163,0.9576,0.7996,0.3464
+fused,modern_excl_spaphish,MACRO over phishing+spam,gbm,,2371.3333,,,,0.9886,0.1163,,,
+fused,modern_excl_spaphish,phishing,linsvm,7291.0,2371.3333,0.7546,0.9858,0.9937,0.9885,0.1047,0.9775,0.612,0.1672
+fused,modern_excl_spaphish,spam,linsvm,3576.6667,2371.3333,0.6013,0.9714,0.9753,0.9785,0.1047,0.9555,0.4354,0.158
+fused,modern_excl_spaphish,MACRO over phishing+spam,linsvm,,2371.3333,,,,0.9835,0.1047,,,
+fused,modern_excl_spaphish,phishing,logreg,7291.0,2371.3333,0.7546,0.9857,0.994,0.9884,0.1233,0.9745,0.6093,0.2711
+fused,modern_excl_spaphish,spam,logreg,3576.6667,2371.3333,0.6013,0.9847,0.9877,0.983,0.1233,0.9521,0.6632,0.2638
+fused,modern_excl_spaphish,MACRO over phishing+spam,logreg,,2371.3333,,,,0.9857,0.1233,,,
+fused,modern_excl_spaphish,phishing,mlp,7291.0,2371.3333,0.7546,0.9896,0.9954,0.9878,0.0939,0.9788,0.7316,0.2026
+fused,modern_excl_spaphish,spam,mlp,3576.6667,2371.3333,0.6013,0.9897,0.9915,0.9834,0.0939,0.9615,0.7714,0.2065
+fused,modern_excl_spaphish,MACRO over phishing+spam,mlp,,2371.3333,,,,0.9856,0.0939,,,
+fused,modern_excl_spaphish,phishing,mnb,7291.0,2371.3333,0.7546,0.9555,0.9834,0.9845,0.3322,0.941,0.6114,0.0
+fused,modern_excl_spaphish,spam,mnb,3576.6667,2371.3333,0.6013,0.9463,0.9613,0.9714,0.3322,0.8864,0.492,0.0
+fused,modern_excl_spaphish,MACRO over phishing+spam,mnb,,2371.3333,,,,0.978,0.3322,,,
+fused,modern_excl_spaphish,phishing,rf,7291.0,2371.3333,0.7546,0.9692,0.9864,0.9886,0.1755,0.9665,0.4305,0.1036
+fused,modern_excl_spaphish,spam,rf,3576.6667,2371.3333,0.6013,0.9817,0.986,0.9944,0.1755,0.9422,0.6711,0.2972
+fused,modern_excl_spaphish,MACRO over phishing+spam,rf,,2371.3333,,,,0.9915,0.1755,,,
+fused,modern_excl_spaphish,phishing,tfidf_word,7291.0,2371.3333,0.7546,0.9826,0.9929,0.9828,0.126,0.9712,0.5864,0.269
+fused,modern_excl_spaphish,spam,tfidf_word,3576.6667,2371.3333,0.6013,0.9824,0.9861,0.9779,0.126,0.9487,0.6264,0.2883
+fused,modern_excl_spaphish,MACRO over phishing+spam,tfidf_word,,2371.3333,,,,0.9803,0.126,,,
+fused,modern_excl_spaphish,phishing,transformer,7291.0,2371.3333,0.7546,0.9928,0.9974,0.9824,0.0702,0.9798,0.8265,0.5374
+fused,modern_excl_spaphish,spam,transformer,3576.6667,2371.3333,0.6013,0.9883,0.9899,0.9753,0.0702,0.9648,0.6831,0.2505
+fused,modern_excl_spaphish,MACRO over phishing+spam,transformer,,2371.3333,,,,0.9788,0.0702,,,
+fused,modern_kaggle_greco_human_llm,phishing,PACEX2_ID,499.0,495.0,0.502,0.9973,0.9976,0.9714,0.0208,0.9752,0.9507,0.882
+fused,modern_kaggle_greco_human_llm,phishing,PACEX2,499.0,495.0,0.502,0.998,0.9981,0.978,0.0168,0.9806,0.9673,0.8528
+fused,modern_kaggle_greco_human_llm,phishing,PACEX_full,499.0,495.0,0.502,0.9842,0.9846,0.9693,0.0985,0.9382,0.7435,0.4532
+fused,modern_kaggle_greco_human_llm,phishing,emb_lr,499.0,495.0,0.502,0.6838,0.7101,0.8746,0.7285,0.6733,0.1222,0.0548
+fused,modern_kaggle_greco_human_llm,phishing,gbm,499.0,495.0,0.502,0.9865,0.9869,0.9419,0.0634,0.9398,0.7731,0.5346
+fused,modern_kaggle_greco_human_llm,phishing,linsvm,499.0,495.0,0.502,0.99,0.9928,0.974,0.0458,0.9646,0.9001,0.8294
+fused,modern_kaggle_greco_human_llm,phishing,logreg,499.0,495.0,0.502,0.9891,0.9892,0.9666,0.0749,0.9474,0.7973,0.502
+fused,modern_kaggle_greco_human_llm,phishing,mlp,499.0,495.0,0.502,0.9871,0.9874,0.9511,0.0574,0.9476,0.8126,0.4586
+fused,modern_kaggle_greco_human_llm,phishing,mnb,499.0,495.0,0.502,0.8152,0.8238,0.994,0.9093,0.6865,0.2337,0.1195
+fused,modern_kaggle_greco_human_llm,phishing,rf,499.0,495.0,0.502,0.9778,0.9726,0.968,0.1117,0.9313,0.4907,0.2111
+fused,modern_kaggle_greco_human_llm,phishing,tfidf_word,499.0,495.0,0.502,0.9857,0.9864,0.9602,0.0845,0.9392,0.785,0.4453
+fused,modern_kaggle_greco_human_llm,phishing,transformer,499.0,495.0,0.502,0.999,0.999,0.9758,0.0081,0.9838,0.9854,0.8951
+fused,modern_mendeley_spaphish,phishing,PACEX2_ID,623.0,186.0,0.7701,0.9213,0.9715,0.8122,0.129,0.8777,0.2776,0.1081
+fused,modern_mendeley_spaphish,phishing,PACEX2,623.0,186.0,0.7701,0.9157,0.9687,0.7972,0.1183,0.8701,0.153,0.1033
+fused,modern_mendeley_spaphish,phishing,PACEX_full,623.0,186.0,0.7701,0.8722,0.9472,0.6559,0.1075,0.7728,0.091,0.0498
+fused,modern_mendeley_spaphish,phishing,emb_lr,623.0,186.0,0.7701,0.5233,0.7673,0.7897,0.6846,0.7919,0.0032,0.0
+fused,modern_mendeley_spaphish,phishing,gbm,623.0,186.0,0.7701,0.8051,0.9132,0.3831,0.0932,0.5394,0.0567,0.0252
+fused,modern_mendeley_spaphish,phishing,linsvm,623.0,186.0,0.7701,0.898,0.9613,0.8646,0.1953,0.8993,0.1649,0.0209
+fused,modern_mendeley_spaphish,phishing,logreg,623.0,186.0,0.7701,0.8692,0.9441,0.7774,0.1971,0.8459,0.069,0.0439
+fused,modern_mendeley_spaphish,phishing,mlp,623.0,186.0,0.7701,0.7903,0.9102,0.4259,0.129,0.5629,0.0546,0.0423
+fused,modern_mendeley_spaphish,phishing,mnb,623.0,186.0,0.7701,0.734,0.8436,0.9647,0.7706,0.8791,0.0,0.0
+fused,modern_mendeley_spaphish,phishing,rf,623.0,186.0,0.7701,0.7729,0.8931,0.244,0.0968,0.3813,0.038,0.0262
+fused,modern_mendeley_spaphish,phishing,tfidf_word,623.0,186.0,0.7701,0.8763,0.9455,0.8801,0.2688,0.8975,0.0626,0.0552
+fused,modern_mendeley_spaphish,phishing,transformer,623.0,186.0,0.7701,0.843,0.9281,0.6656,0.1577,0.7772,0.0096,0.0043
+fused,zenodo_locked_test,phishing,PACEX2_ID,256.0,18193.0,0.0139,0.9973,0.8899,0.9531,0.0129,0.6646,0.9479,0.6576
+fused,zenodo_locked_test,advance_fee_fraud,PACEX2_ID,376.0,18193.0,0.0202,0.9997,0.9849,0.9965,0.0129,0.7607,0.9938,0.9273
+fused,zenodo_locked_test,spam,PACEX2_ID,20929.0,18193.0,0.535,0.9988,0.9989,0.989,0.0129,0.9889,0.9857,0.8139
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,PACEX2_ID,,18193.0,,,,0.9795,0.0129,,,
+fused,zenodo_locked_test,phishing,PACEX2,256.0,18193.0,0.0139,0.9978,0.9032,0.9609,0.0116,0.69,0.9518,0.7057
+fused,zenodo_locked_test,advance_fee_fraud,PACEX2,376.0,18193.0,0.0202,0.9996,0.984,0.9929,0.0116,0.7774,0.992,0.9362
+fused,zenodo_locked_test,spam,PACEX2,20929.0,18193.0,0.535,0.9987,0.9988,0.9827,0.0116,0.9862,0.9796,0.7947
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,PACEX2,,18193.0,,,,0.9788,0.0116,,,
+fused,zenodo_locked_test,phishing,PACEX_full,256.0,18193.0,0.0139,0.9956,0.8481,0.944,0.0182,0.5847,0.8919,0.582
+fused,zenodo_locked_test,advance_fee_fraud,PACEX_full,376.0,18193.0,0.0202,0.9992,0.9667,0.9956,0.0182,0.6931,0.9867,0.852
+fused,zenodo_locked_test,spam,PACEX_full,20929.0,18193.0,0.535,0.9984,0.9985,0.9855,0.0182,0.9848,0.9688,0.7604
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,PACEX_full,,18193.0,,,,0.975,0.0182,,,
+fused,zenodo_locked_test,phishing,emb_lr,256.0,18193.0,0.0139,0.9741,0.3419,0.8867,0.0606,0.2864,0.4622,0.0469
+fused,zenodo_locked_test,advance_fee_fraud,emb_lr,376.0,18193.0,0.0202,0.9938,0.7375,0.9885,0.0606,0.4018,0.8537,0.2252
+fused,zenodo_locked_test,spam,emb_lr,20929.0,18193.0,0.535,0.9874,0.9888,0.9543,0.0606,0.951,0.8034,0.3774
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,emb_lr,,18193.0,,,,0.9432,0.0606,,,
+fused,zenodo_locked_test,phishing,gbm,256.0,18193.0,0.0139,0.9955,0.8356,0.9427,0.0204,0.5564,0.9049,0.5951
+fused,zenodo_locked_test,advance_fee_fraud,gbm,376.0,18193.0,0.0202,0.9992,0.9779,0.9965,0.0204,0.6685,0.9876,0.9335
+fused,zenodo_locked_test,spam,gbm,20929.0,18193.0,0.535,0.9982,0.9983,0.984,0.0204,0.9832,0.9648,0.7961
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,gbm,,18193.0,,,,0.9744,0.0204,,,
+fused,zenodo_locked_test,phishing,linsvm,256.0,18193.0,0.0139,0.9962,0.8504,0.9466,0.0157,0.6182,0.8958,0.6133
+fused,zenodo_locked_test,advance_fee_fraud,linsvm,376.0,18193.0,0.0202,0.9993,0.9665,0.9956,0.0157,0.7226,0.992,0.875
+fused,zenodo_locked_test,spam,linsvm,20929.0,18193.0,0.535,0.9985,0.9985,0.9853,0.0157,0.9858,0.9738,0.7862
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,linsvm,,18193.0,,,,0.9758,0.0157,,,
+fused,zenodo_locked_test,phishing,logreg,256.0,18193.0,0.0139,0.9945,0.8052,0.944,0.0215,0.5444,0.8633,0.5312
+fused,zenodo_locked_test,advance_fee_fraud,logreg,376.0,18193.0,0.0202,0.9992,0.9564,0.9947,0.0215,0.6559,0.9902,0.8617
+fused,zenodo_locked_test,spam,logreg,20929.0,18193.0,0.535,0.9981,0.9981,0.9866,0.0215,0.984,0.9627,0.7529
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,logreg,,18193.0,,,,0.9751,0.0215,,,
+fused,zenodo_locked_test,phishing,mlp,256.0,18193.0,0.0139,0.9952,0.8465,0.944,0.02,0.5629,0.9141,0.5911
+fused,zenodo_locked_test,advance_fee_fraud,mlp,376.0,18193.0,0.0202,0.9989,0.9432,0.9929,0.02,0.6721,0.9885,0.8023
+fused,zenodo_locked_test,spam,mlp,20929.0,18193.0,0.535,0.998,0.9982,0.9835,0.02,0.983,0.9675,0.747
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,mlp,,18193.0,,,,0.9735,0.02,,,
+fused,zenodo_locked_test,phishing,mnb,256.0,18193.0,0.0139,0.9848,0.5634,0.8737,0.025,0.4798,0.6862,0.2318
+fused,zenodo_locked_test,advance_fee_fraud,mnb,376.0,18193.0,0.0202,0.999,0.9564,0.9929,0.025,0.621,0.9849,0.8954
+fused,zenodo_locked_test,spam,mnb,20929.0,18193.0,0.535,0.9949,0.9953,0.9685,0.025,0.9733,0.9121,0.6287
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,mnb,,18193.0,,,,0.9451,0.025,,,
+fused,zenodo_locked_test,phishing,rf,256.0,18193.0,0.0139,0.9921,0.7724,0.9323,0.0307,0.4542,0.8047,0.5638
+fused,zenodo_locked_test,advance_fee_fraud,rf,376.0,18193.0,0.0202,0.999,0.9733,0.9947,0.0307,0.5725,0.9787,0.8998
+fused,zenodo_locked_test,spam,rf,20929.0,18193.0,0.535,0.9963,0.9966,0.9731,0.0307,0.9732,0.9135,0.7017
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,rf,,18193.0,,,,0.9667,0.0307,,,
+fused,zenodo_locked_test,phishing,tfidf_word,256.0,18193.0,0.0139,0.9934,0.7719,0.9453,0.0303,0.4645,0.849,0.4701
+fused,zenodo_locked_test,advance_fee_fraud,tfidf_word,376.0,18193.0,0.0202,0.999,0.954,0.9956,0.0303,0.5779,0.9885,0.8449
+fused,zenodo_locked_test,spam,tfidf_word,20929.0,18193.0,0.535,0.9969,0.997,0.9811,0.0303,0.9774,0.9452,0.6729
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,tfidf_word,,18193.0,,,,0.974,0.0303,,,
+fused,zenodo_locked_test,phishing,transformer,256.0,18193.0,0.0139,0.9982,0.9142,0.9661,0.0117,0.6912,0.9583,0.7669
+fused,zenodo_locked_test,advance_fee_fraud,transformer,376.0,18193.0,0.0202,0.9995,0.9798,0.9929,0.0117,0.7764,0.9929,0.9654
+fused,zenodo_locked_test,spam,transformer,20929.0,18193.0,0.535,0.9991,0.9991,0.9856,0.0117,0.9877,0.9834,0.8797
+fused,zenodo_locked_test,MACRO over advance_fee_fraud+phishing+spam,transformer,,18193.0,,,,0.9816,0.0117,,,
+loco,loco__CEAS_08,spam,PACEX2_ID,18750.0,17256.0,0.5207,0.9831,0.9823,0.9336,0.0843,0.9284,0.6539,0.3344
+loco,loco__CEAS_08,spam,PACEX2,18750.0,17256.0,0.5207,0.9833,0.9823,0.9246,0.0699,0.9297,0.6028,0.3614
+loco,loco__CEAS_08,spam,PACEX_full,18750.0,17256.0,0.5207,0.9846,0.9845,0.9218,0.0784,0.9246,0.6981,0.3929
+loco,loco__CEAS_08,spam,emb_lr,18750.0,17256.0,0.5207,0.9709,0.9735,0.9082,0.1147,0.902,0.6813,0.3275
+loco,loco__CEAS_08,spam,gbm,18750.0,17256.0,0.5207,0.9887,0.9894,0.9324,0.0751,0.9317,0.8083,0.5869
+loco,loco__CEAS_08,spam,linsvm,18750.0,17256.0,0.5207,0.9794,0.9785,0.9188,0.0836,0.9207,0.5909,0.2839
+loco,loco__CEAS_08,spam,logreg,18750.0,17256.0,0.5207,0.9808,0.9803,0.9255,0.0894,0.9219,0.6146,0.3302
+loco,loco__CEAS_08,spam,mlp,18750.0,17256.0,0.5207,0.9861,0.9867,0.9193,0.0679,0.9277,0.7725,0.475
+loco,loco__CEAS_08,spam,mnb,18750.0,17256.0,0.5207,0.9723,0.9711,0.9166,0.0721,0.9245,0.4898,0.2316
+loco,loco__CEAS_08,spam,rf,18750.0,17256.0,0.5207,0.985,0.986,0.9187,0.0875,0.9191,0.7737,0.5372
+loco,loco__CEAS_08,spam,tfidf_word,18750.0,17256.0,0.5207,0.9789,0.9761,0.9514,0.1034,0.9297,0.5554,0.1667
+loco,loco__CEAS_08,spam,transformer,18750.0,17256.0,0.5207,0.9924,0.9928,0.979,0.0644,0.9606,0.8459,0.6734
+loco,loco__Enron,spam,PACEX2_ID,13949.0,15474.0,0.4741,0.996,0.9951,0.9657,0.0187,0.9723,0.9195,0.5615
+loco,loco__Enron,spam,PACEX2,13949.0,15474.0,0.4741,0.9967,0.9961,0.9723,0.0191,0.9754,0.9266,0.6286
+loco,loco__Enron,spam,PACEX_full,13949.0,15474.0,0.4741,0.9971,0.9964,0.9842,0.0292,0.9761,0.9335,0.6879
+loco,loco__Enron,spam,emb_lr,13949.0,15474.0,0.4741,0.9859,0.9844,0.9247,0.0403,0.9391,0.7578,0.4673
+loco,loco__Enron,spam,gbm,13949.0,15474.0,0.4741,0.9934,0.9923,0.9716,0.0412,0.9633,0.8609,0.543
+loco,loco__Enron,spam,linsvm,13949.0,15474.0,0.4741,0.9975,0.9971,0.9861,0.0286,0.9774,0.9444,0.7335
+loco,loco__Enron,spam,logreg,13949.0,15474.0,0.4741,0.9973,0.9969,0.9837,0.0237,0.9788,0.942,0.6987
+loco,loco__Enron,spam,mlp,13949.0,15474.0,0.4741,0.9944,0.9936,0.9852,0.0565,0.9622,0.875,0.5579
+loco,loco__Enron,spam,mnb,13949.0,15474.0,0.4741,0.9936,0.9933,0.9394,0.0153,0.9604,0.9109,0.6034
+loco,loco__Enron,spam,rf,13949.0,15474.0,0.4741,0.9895,0.9872,0.916,0.0304,0.9396,0.7644,0.3942
+loco,loco__Enron,spam,tfidf_word,13949.0,15474.0,0.4741,0.9948,0.9943,0.972,0.0331,0.9678,0.9147,0.5554
+loco,loco__Enron,spam,transformer,13949.0,15474.0,0.4741,0.9981,0.998,0.9627,0.0098,0.9756,0.9647,0.8401
+loco,loco__Ling,spam,PACEX2_ID,458.0,2401.0,0.1602,0.9885,0.9603,0.9061,0.0242,0.8915,0.8559,0.6485
+loco,loco__Ling,spam,PACEX2,458.0,2401.0,0.1602,0.9933,0.9766,0.9061,0.0108,0.9232,0.9017,0.7969
+loco,loco__Ling,spam,PACEX_full,458.0,2401.0,0.1602,0.9867,0.944,0.9083,0.0471,0.843,0.7664,0.5044
+loco,loco__Ling,spam,emb_lr,458.0,2401.0,0.1602,0.9581,0.8736,0.8755,0.0825,0.7588,0.6004,0.3493
+loco,loco__Ling,spam,gbm,458.0,2401.0,0.1602,0.9756,0.8977,0.952,0.1187,0.7396,0.6201,0.1703
+loco,loco__Ling,spam,linsvm,458.0,2401.0,0.1602,0.9836,0.939,0.9476,0.0696,0.8196,0.7314,0.4934
+loco,loco__Ling,spam,logreg,458.0,2401.0,0.1602,0.9822,0.9314,0.9236,0.0462,0.8528,0.7118,0.4498
+loco,loco__Ling,spam,mlp,458.0,2401.0,0.1602,0.9787,0.9183,0.9258,0.0808,0.7881,0.7118,0.2183
+loco,loco__Ling,spam,mnb,458.0,2401.0,0.1602,0.9895,0.953,0.9279,0.0321,0.8854,0.8188,0.4432
+loco,loco__Ling,spam,rf,458.0,2401.0,0.1602,0.9843,0.9168,0.9716,0.0962,0.7848,0.6965,0.1179
+loco,loco__Ling,spam,tfidf_word,458.0,2401.0,0.1602,0.986,0.9401,0.9127,0.0304,0.8809,0.7249,0.3406
+loco,loco__Ling,spam,transformer,458.0,2401.0,0.1602,0.9945,0.979,0.9454,0.02,0.9223,0.9083,0.7882
+loco,loco__SpamAssasin,spam,PACEX2_ID,1697.0,4072.0,0.2942,0.9722,0.9432,0.9411,0.1267,0.8383,0.6588,0.4473
+loco,loco__SpamAssasin,spam,PACEX2,1697.0,4072.0,0.2942,0.9835,0.9667,0.9611,0.1066,0.8671,0.7778,0.525
+loco,loco__SpamAssasin,spam,PACEX_full,1697.0,4072.0,0.2942,0.9676,0.9374,0.9423,0.1589,0.8111,0.6488,0.4543
+loco,loco__SpamAssasin,spam,emb_lr,1697.0,4072.0,0.2942,0.9354,0.8533,0.9216,0.2036,0.7648,0.3353,0.0872
+loco,loco__SpamAssasin,spam,gbm,1697.0,4072.0,0.2942,0.948,0.8933,0.8527,0.1196,0.797,0.4649,0.2328
+loco,loco__SpamAssasin,spam,linsvm,1697.0,4072.0,0.2942,0.9766,0.9531,0.9423,0.1098,0.8544,0.6895,0.3842
+loco,loco__SpamAssasin,spam,logreg,1697.0,4072.0,0.2942,0.9745,0.9504,0.9493,0.1304,0.8393,0.6948,0.452
+loco,loco__SpamAssasin,spam,mlp,1697.0,4072.0,0.2942,0.9521,0.8929,0.8497,0.1066,0.8072,0.4225,0.2062
+loco,loco__SpamAssasin,spam,mnb,1697.0,4072.0,0.2942,0.9675,0.9382,0.8922,0.0869,0.8494,0.6682,0.3689
+loco,loco__SpamAssasin,spam,rf,1697.0,4072.0,0.2942,0.9185,0.7977,0.8279,0.1481,0.7584,0.2098,0.0631
+loco,loco__SpamAssasin,spam,tfidf_word,1697.0,4072.0,0.2942,0.9782,0.9557,0.9593,0.1434,0.8329,0.6883,0.4355
+loco,loco__SpamAssasin,spam,transformer,1697.0,4072.0,0.2942,0.9739,0.9253,0.9252,0.0842,0.8698,0.4308,0.145
+loco,loco__TREC_05,spam,PACEX2_ID,22724.0,32194.0,0.4138,0.9866,0.9847,0.9353,0.0397,0.9393,0.8792,0.6361
+loco,loco__TREC_05,spam,PACEX2,22724.0,32194.0,0.4138,0.9893,0.9877,0.9424,0.0336,0.9471,0.886,0.7145
+loco,loco__TREC_05,spam,PACEX_full,22724.0,32194.0,0.4138,0.987,0.9842,0.9399,0.0402,0.9414,0.8522,0.5035
+loco,loco__TREC_05,spam,emb_lr,22724.0,32194.0,0.4138,0.9628,0.956,0.8871,0.0863,0.883,0.6674,0.3705
+loco,loco__TREC_05,spam,gbm,22724.0,32194.0,0.4138,0.9813,0.9781,0.927,0.0575,0.9231,0.8031,0.5662
+loco,loco__TREC_05,spam,linsvm,22724.0,32194.0,0.4138,0.9876,0.9852,0.9546,0.0516,0.9416,0.8498,0.5778
+loco,loco__TREC_05,spam,logreg,22724.0,32194.0,0.4138,0.9855,0.9829,0.9407,0.0444,0.939,0.8254,0.5399
+loco,loco__TREC_05,spam,mlp,22724.0,32194.0,0.4138,0.984,0.9813,0.9372,0.054,0.9308,0.8312,0.5548
+loco,loco__TREC_05,spam,mnb,22724.0,32194.0,0.4138,0.9901,0.9876,0.9438,0.0344,0.9473,0.8686,0.5524
+loco,loco__TREC_05,spam,rf,22724.0,32194.0,0.4138,0.9698,0.9623,0.9423,0.1204,0.892,0.6553,0.3113
+loco,loco__TREC_05,spam,tfidf_word,22724.0,32194.0,0.4138,0.9788,0.9751,0.9306,0.0547,0.9268,0.7805,0.4272
+loco,loco__TREC_05,spam,transformer,22724.0,32194.0,0.4138,0.968,0.9704,0.8906,0.0212,0.9273,0.8722,0.7768
+loco,loco__TREC_06,spam,PACEX2_ID,3965.0,12367.0,0.2428,0.9911,0.9788,0.9675,0.0534,0.9067,0.8741,0.5738
+loco,loco__TREC_06,spam,PACEX2,3965.0,12367.0,0.2428,0.9944,0.9846,0.9665,0.0247,0.9459,0.9122,0.5997
+loco,loco__TREC_06,spam,PACEX_full,3965.0,12367.0,0.2428,0.9929,0.9815,0.9748,0.0474,0.9185,0.9135,0.6038
+loco,loco__TREC_06,spam,emb_lr,3965.0,12367.0,0.2428,0.9703,0.9319,0.9319,0.1219,0.8062,0.683,0.3705
+loco,loco__TREC_06,spam,gbm,3965.0,12367.0,0.2428,0.9884,0.9711,0.9561,0.0686,0.8812,0.8285,0.6588
+loco,loco__TREC_06,spam,linsvm,3965.0,12367.0,0.2428,0.9919,0.9799,0.9559,0.0353,0.9253,0.8943,0.6323
+loco,loco__TREC_06,spam,logreg,3965.0,12367.0,0.2428,0.9921,0.9806,0.9609,0.0432,0.9171,0.8958,0.632
+loco,loco__TREC_06,spam,mlp,3965.0,12367.0,0.2428,0.9859,0.9651,0.9498,0.0666,0.8804,0.8126,0.5198
+loco,loco__TREC_06,spam,mnb,3965.0,12367.0,0.2428,0.9886,0.9791,0.9561,0.0273,0.9367,0.9069,0.6045
+loco,loco__TREC_06,spam,rf,3965.0,12367.0,0.2428,0.9876,0.9654,0.9614,0.0686,0.8839,0.7846,0.3831
+loco,loco__TREC_06,spam,tfidf_word,3965.0,12367.0,0.2428,0.988,0.9699,0.9604,0.0632,0.8902,0.823,0.4424
+loco,loco__TREC_06,spam,transformer,3965.0,12367.0,0.2428,0.9971,0.9912,0.9803,0.0278,0.9485,0.9493,0.655
+loco,loco__TREC_07,spam,PACEX2_ID,28975.0,24337.0,0.5435,0.9844,0.9865,0.9239,0.0643,0.9342,0.7479,0.5306
+loco,loco__TREC_07,spam,PACEX2,28975.0,24337.0,0.5435,0.984,0.9864,0.9237,0.0687,0.9324,0.7718,0.5573
+loco,loco__TREC_07,spam,PACEX_full,28975.0,24337.0,0.5435,0.9855,0.9883,0.9385,0.0723,0.9389,0.8418,0.5853
+loco,loco__TREC_07,spam,emb_lr,28975.0,24337.0,0.5435,0.9729,0.9788,0.9067,0.0719,0.9219,0.7304,0.3301
+loco,loco__TREC_07,spam,gbm,28975.0,24337.0,0.5435,0.988,0.9902,0.9131,0.0378,0.939,0.867,0.6404
+loco,loco__TREC_07,spam,linsvm,28975.0,24337.0,0.5435,0.979,0.9819,0.9223,0.0774,0.9282,0.69,0.4603
+loco,loco__TREC_07,spam,logreg,28975.0,24337.0,0.5435,0.9809,0.9837,0.9256,0.0775,0.93,0.7345,0.4588
+loco,loco__TREC_07,spam,mlp,28975.0,24337.0,0.5435,0.9775,0.9796,0.9052,0.0661,0.9233,0.6147,0.5285
+loco,loco__TREC_07,spam,mnb,28975.0,24337.0,0.5435,0.9806,0.9828,0.8938,0.0529,0.9223,0.6986,0.4314
+loco,loco__TREC_07,spam,rf,28975.0,24337.0,0.5435,0.9722,0.9757,0.8719,0.0647,0.9053,0.585,0.4609
+loco,loco__TREC_07,spam,tfidf_word,28975.0,24337.0,0.5435,0.9677,0.9705,0.9143,0.0913,0.9185,0.5164,0.3742
+loco,loco__TREC_07,spam,transformer,28975.0,24337.0,0.5435,0.9903,0.9923,0.9349,0.0396,0.9501,0.8787,0.6826
+loto,loto__Nazario,phishing,PACEX2_ID,1546.0,4072.0,0.2752,0.8752,0.7331,0.6889,0.1505,0.6607,0.2387,0.075
+loto,loto__Nazario,phishing,PACEX2,1546.0,4072.0,0.2752,0.9239,0.8458,0.7613,0.1051,0.7471,0.4276,0.2464
+loto,loto__Nazario,phishing,PACEX_full,1546.0,4072.0,0.2752,0.8976,0.7858,0.7587,0.1621,0.6943,0.3047,0.0699
+loto,loto__Nazario,phishing,emb_lr,1546.0,4072.0,0.2752,0.8564,0.6472,0.7031,0.1817,0.6445,0.0893,0.0097
+loto,loto__Nazario,phishing,gbm,1546.0,4072.0,0.2752,0.9083,0.7482,0.6934,0.1162,0.6936,0.1837,0.0246
+loto,loto__Nazario,phishing,linsvm,1546.0,4072.0,0.2752,0.8861,0.763,0.7225,0.1439,0.6876,0.2568,0.0595
+loto,loto__Nazario,phishing,logreg,1546.0,4072.0,0.2752,0.8901,0.7695,0.6805,0.1194,0.6822,0.2684,0.0543
+loto,loto__Nazario,phishing,mlp,1546.0,4072.0,0.2752,0.8828,0.7557,0.6695,0.1329,0.663,0.2788,0.1242
+loto,loto__Nazario,phishing,mnb,1546.0,4072.0,0.2752,0.8696,0.6797,0.3771,0.0562,0.4945,0.121,0.0142
+loto,loto__Nazario,phishing,rf,1546.0,4072.0,0.2752,0.8997,0.6977,0.7264,0.1311,0.7012,0.1087,0.0078
+loto,loto__Nazario,phishing,tfidf_word,1546.0,4072.0,0.2752,0.8685,0.7089,0.6863,0.1407,0.6673,0.1598,0.0369
+loto,loto__Nazario,phishing,transformer,1546.0,4072.0,0.2752,0.929,0.7969,0.8131,0.1024,0.7807,0.1721,0.0414
+loto,loto__Nigerian_Fraud,advance_fee_fraud,PACEX2_ID,3281.0,15474.0,0.1749,0.9986,0.9941,0.993,0.0154,0.9613,0.9902,0.8144
+loto,loto__Nigerian_Fraud,advance_fee_fraud,PACEX2,3281.0,15474.0,0.1749,0.9989,0.9962,0.9948,0.0162,0.9607,0.9887,0.9009
+loto,loto__Nigerian_Fraud,advance_fee_fraud,PACEX_full,3281.0,15474.0,0.1749,0.9963,0.9702,0.9924,0.0307,0.9287,0.9518,0.2688
+loto,loto__Nigerian_Fraud,advance_fee_fraud,emb_lr,3281.0,15474.0,0.1749,0.9845,0.9174,0.9308,0.0438,0.8711,0.6343,0.1192
+loto,loto__Nigerian_Fraud,advance_fee_fraud,gbm,3281.0,15474.0,0.1749,0.9958,0.9834,0.9884,0.0399,0.9081,0.9247,0.6117
+loto,loto__Nigerian_Fraud,advance_fee_fraud,linsvm,3281.0,15474.0,0.1749,0.9982,0.9915,0.9942,0.0269,0.9374,0.9838,0.7159
+loto,loto__Nigerian_Fraud,advance_fee_fraud,logreg,3281.0,15474.0,0.1749,0.9978,0.9891,0.9918,0.0226,0.9452,0.9756,0.6391
+loto,loto__Nigerian_Fraud,advance_fee_fraud,mlp,3281.0,15474.0,0.1749,0.9967,0.9849,0.9906,0.0364,0.9161,0.9473,0.5023
+loto,loto__Nigerian_Fraud,advance_fee_fraud,mnb,3281.0,15474.0,0.1749,0.9955,0.9804,0.9253,0.0113,0.9353,0.9128,0.5148
+loto,loto__Nigerian_Fraud,advance_fee_fraud,rf,3281.0,15474.0,0.1749,0.995,0.9772,0.9774,0.0357,0.9111,0.8866,0.5565
+loto,loto__Nigerian_Fraud,advance_fee_fraud,tfidf_word,3281.0,15474.0,0.1749,0.997,0.9857,0.9921,0.0314,0.9271,0.9558,0.5157
+loto,loto__Nigerian_Fraud,advance_fee_fraud,transformer,3281.0,15474.0,0.1749,0.9991,0.997,0.9954,0.018,0.9571,0.9915,0.9067
+temporal,temporal,phishing,PACEX2_ID,1545.0,15219.0,0.0922,0.9637,0.6716,0.7961,0.0553,0.6801,0.2744,0.0317
+temporal,temporal,spam,PACEX2_ID,16947.0,15219.0,0.5269,0.9677,0.9745,0.9072,0.0553,0.9272,0.7451,0.4085
+temporal,temporal,MACRO over phishing+spam,PACEX2_ID,,15219.0,,,,0.8516,0.0553,,,
+temporal,temporal,phishing,PACEX2,1545.0,15219.0,0.0922,0.9704,0.7085,0.7773,0.044,0.7034,0.2997,0.0595
+temporal,temporal,spam,PACEX2,16947.0,15219.0,0.5269,0.9728,0.978,0.9087,0.044,0.9328,0.7489,0.5056
+temporal,temporal,MACRO over phishing+spam,PACEX2,,15219.0,,,,0.843,0.044,,,
+temporal,temporal,phishing,PACEX_full,1545.0,15219.0,0.0922,0.9533,0.6773,0.7786,0.0643,0.6457,0.354,0.0835
+temporal,temporal,spam,PACEX_full,16947.0,15219.0,0.5269,0.9689,0.9759,0.9099,0.0643,0.9249,0.7909,0.5147
+temporal,temporal,MACRO over phishing+spam,PACEX_full,,15219.0,,,,0.8443,0.0643,,,
+temporal,temporal,phishing,emb_lr,1545.0,15219.0,0.0922,0.9294,0.5629,0.7767,0.096,0.5706,0.2356,0.0201
+temporal,temporal,spam,emb_lr,16947.0,15219.0,0.5269,0.9683,0.9721,0.8786,0.096,0.8943,0.6805,0.3027
+temporal,temporal,MACRO over phishing+spam,emb_lr,,15219.0,,,,0.8277,0.096,,,
+temporal,temporal,phishing,gbm,1545.0,15219.0,0.0922,0.9609,0.6865,0.8175,0.0655,0.6639,0.3282,0.0576
+temporal,temporal,spam,gbm,16947.0,15219.0,0.5269,0.9829,0.9854,0.9039,0.0655,0.9211,0.8403,0.6294
+temporal,temporal,MACRO over phishing+spam,gbm,,15219.0,,,,0.8607,0.0655,,,
+temporal,temporal,phishing,linsvm,1545.0,15219.0,0.0922,0.9471,0.572,0.7392,0.0631,0.6261,0.1631,0.0214
+temporal,temporal,spam,linsvm,16947.0,15219.0,0.5269,0.9705,0.9748,0.9095,0.0631,0.9251,0.6773,0.3398
+temporal,temporal,MACRO over phishing+spam,linsvm,,15219.0,,,,0.8243,0.0631,,,
+temporal,temporal,phishing,logreg,1545.0,15219.0,0.0922,0.9348,0.52,0.7307,0.0718,0.5994,0.1398,0.0188
+temporal,temporal,spam,logreg,16947.0,15219.0,0.5269,0.9678,0.9735,0.9091,0.0718,0.9213,0.6863,0.4102
+temporal,temporal,MACRO over phishing+spam,logreg,,15219.0,,,,0.8199,0.0718,,,
+temporal,temporal,phishing,mlp,1545.0,15219.0,0.0922,0.9515,0.6605,0.7223,0.0543,0.6401,0.3094,0.0816
+temporal,temporal,spam,mlp,16947.0,15219.0,0.5269,0.9552,0.9689,0.9052,0.0543,0.9265,0.7953,0.4729
+temporal,temporal,MACRO over phishing+spam,mlp,,15219.0,,,,0.8138,0.0543,,,
+temporal,temporal,phishing,mnb,1545.0,15219.0,0.0922,0.9198,0.4005,0.5282,0.066,0.485,0.044,0.0
+temporal,temporal,spam,mnb,16947.0,15219.0,0.5269,0.966,0.9701,0.9097,0.066,0.924,0.587,0.2966
+temporal,temporal,MACRO over phishing+spam,mnb,,15219.0,,,,0.7189,0.066,,,
+temporal,temporal,phishing,rf,1545.0,15219.0,0.0922,0.9425,0.5349,0.7379,0.0808,0.5824,0.1456,0.0058
+temporal,temporal,spam,rf,16947.0,15219.0,0.5269,0.9798,0.9822,0.8956,0.0808,0.9101,0.7722,0.5369
+temporal,temporal,MACRO over phishing+spam,rf,,15219.0,,,,0.8167,0.0808,,,
+temporal,temporal,phishing,tfidf_word,1545.0,15219.0,0.0922,0.9395,0.5084,0.7702,0.0792,0.6041,0.1113,0.0006
+temporal,temporal,spam,tfidf_word,16947.0,15219.0,0.5269,0.9492,0.9624,0.9105,0.0792,0.919,0.6592,0.1959
+temporal,temporal,MACRO over phishing+spam,tfidf_word,,15219.0,,,,0.8404,0.0792,,,
+temporal,temporal,phishing,transformer,1545.0,15219.0,0.0922,0.9394,0.6157,0.5456,0.0273,0.6015,0.2945,0.0311
+temporal,temporal,spam,transformer,16947.0,15219.0,0.5269,0.9737,0.9802,0.9065,0.0273,0.9389,0.8796,0.663
+temporal,temporal,MACRO over phishing+spam,transformer,,15219.0,,,,0.7261,0.0273,,,
+within,ext_PhishFuzzer_LLM,phishing,PACEX2_ID,1920.0,636.0,0.7512,0.8238,0.9363,0.9345,0.6525,0.8691,0.2941,0.1047
+within,ext_PhishFuzzer_LLM,spam,PACEX2_ID,6150.0,636.0,0.9063,0.5573,0.9298,0.6874,0.6525,0.7826,0.0514,0.0067
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX2_ID,,636.0,,,,0.811,0.6525,,,
+within,ext_PhishFuzzer_LLM,phishing,PACEX2,1920.0,636.0,0.7512,0.8314,0.9415,0.9448,0.7369,0.8632,0.3465,0.1429
+within,ext_PhishFuzzer_LLM,spam,PACEX2,6150.0,636.0,0.9063,0.5528,0.9325,0.7067,0.7369,0.7923,0.0663,0.0087
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX2,,636.0,,,,0.8258,0.7369,,,
+within,ext_PhishFuzzer_LLM,phishing,PACEX_full,1920.0,636.0,0.7512,0.8716,0.953,0.9625,0.7547,0.8704,0.2615,0.076
+within,ext_PhishFuzzer_LLM,spam,PACEX_full,6150.0,636.0,0.9063,0.5523,0.9315,0.7576,0.7547,0.8179,0.0544,0.0136
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,PACEX_full,,636.0,,,,0.8601,0.7547,,,
+within,ext_PhishFuzzer_LLM,phishing,emb_lr,1920.0,636.0,0.7512,0.6162,0.8179,0.8068,0.6819,0.7938,0.0227,0.0003
+within,ext_PhishFuzzer_LLM,spam,emb_lr,6150.0,636.0,0.9063,0.5524,0.9287,0.6912,0.6819,0.7847,0.0429,0.0011
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,emb_lr,,636.0,,,,0.749,0.6819,,,
+within,ext_PhishFuzzer_LLM,phishing,gbm,1920.0,636.0,0.7512,0.8117,0.9287,0.9398,0.6609,0.8707,0.2309,0.1368
+within,ext_PhishFuzzer_LLM,spam,gbm,6150.0,636.0,0.9063,0.4268,0.8863,0.5693,0.6609,0.6928,0.0102,0.0042
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,gbm,,636.0,,,,0.7545,0.6609,,,
+within,ext_PhishFuzzer_LLM,phishing,linsvm,1920.0,636.0,0.7512,0.7916,0.9225,0.9319,0.7044,0.8608,0.238,0.1212
+within,ext_PhishFuzzer_LLM,spam,linsvm,6150.0,636.0,0.9063,0.5981,0.9423,0.7237,0.7044,0.8052,0.1006,0.0371
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,linsvm,,636.0,,,,0.8278,0.7044,,,
+within,ext_PhishFuzzer_LLM,phishing,logreg,1920.0,636.0,0.7512,0.7952,0.9248,0.93,0.6992,0.8605,0.2512,0.1536
+within,ext_PhishFuzzer_LLM,spam,logreg,6150.0,636.0,0.9063,0.6031,0.9434,0.7289,0.6992,0.8092,0.1072,0.0488
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,logreg,,636.0,,,,0.8295,0.6992,,,
+within,ext_PhishFuzzer_LLM,phishing,mlp,1920.0,636.0,0.7512,0.8659,0.9511,0.9557,0.7269,0.8703,0.3073,0.1608
+within,ext_PhishFuzzer_LLM,spam,mlp,6150.0,636.0,0.9063,0.4261,0.892,0.6462,0.7269,0.7386,0.0227,0.0088
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,mlp,,636.0,,,,0.801,0.7269,,,
+within,ext_PhishFuzzer_LLM,phishing,mnb,1920.0,636.0,0.7512,0.615,0.8251,0.7076,0.565,0.7468,0.049,0.0066
+within,ext_PhishFuzzer_LLM,spam,mnb,6150.0,636.0,0.9063,0.6727,0.9569,0.6915,0.565,0.7899,0.1927,0.0235
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,mnb,,636.0,,,,0.6996,0.565,,,
+within,ext_PhishFuzzer_LLM,phishing,rf,1920.0,636.0,0.7512,0.7637,0.9004,0.8788,0.6143,0.8438,0.0995,0.0148
+within,ext_PhishFuzzer_LLM,spam,rf,6150.0,636.0,0.9063,0.4032,0.8749,0.4966,0.6143,0.6321,0.0065,0.002
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,rf,,636.0,,,,0.6877,0.6143,,,
+within,ext_PhishFuzzer_LLM,phishing,tfidf_word,1920.0,636.0,0.7512,0.7497,0.8966,0.9101,0.6599,0.8551,0.1602,0.0938
+within,ext_PhishFuzzer_LLM,spam,tfidf_word,6150.0,636.0,0.9063,0.5298,0.9185,0.6645,0.6599,0.7663,0.0321,0.0123
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,tfidf_word,,636.0,,,,0.7873,0.6599,,,
+within,ext_PhishFuzzer_LLM,phishing,transformer,1920.0,636.0,0.7512,0.7831,0.9182,0.9288,0.7369,0.8549,0.1917,0.0641
+within,ext_PhishFuzzer_LLM,spam,transformer,6150.0,636.0,0.9063,0.5198,0.9203,0.7185,0.7369,0.8006,0.045,0.0143
+within,ext_PhishFuzzer_LLM,MACRO over phishing+spam,transformer,,636.0,,,,0.8237,0.7369,,,
+within,ext_PhishFuzzer_human,phishing,PACEX2_ID,319.0,106.0,0.7506,0.8592,0.9533,0.9258,0.6132,0.8695,0.4702,0.349
+within,ext_PhishFuzzer_human,spam,PACEX2_ID,1025.0,106.0,0.9063,0.541,0.9233,0.6302,0.6132,0.7433,0.0296,0.0101
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,PACEX2_ID,,106.0,,,,0.778,0.6132,,,
+within,ext_PhishFuzzer_human,phishing,PACEX2,319.0,106.0,0.7506,0.869,0.9567,0.931,0.6572,0.8663,0.5214,0.3114
+within,ext_PhishFuzzer_human,spam,PACEX2,1025.0,106.0,0.9063,0.5472,0.9274,0.6501,0.6572,0.7564,0.0423,0.0085
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,PACEX2,,106.0,,,,0.7906,0.6572,,,
+within,ext_PhishFuzzer_human,phishing,PACEX_full,319.0,106.0,0.7506,0.8727,0.9564,0.9509,0.7044,0.8706,0.4201,0.3595
+within,ext_PhishFuzzer_human,spam,PACEX_full,1025.0,106.0,0.9063,0.5655,0.9319,0.7262,0.7044,0.7987,0.0553,0.041
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,PACEX_full,,106.0,,,,0.8385,0.7044,,,
+within,ext_PhishFuzzer_human,phishing,emb_lr,319.0,106.0,0.7506,0.615,0.7982,0.7544,0.5503,0.7787,0.0031,0.0
+within,ext_PhishFuzzer_human,spam,emb_lr,1025.0,106.0,0.9063,0.504,0.9119,0.586,0.5503,0.7134,0.0124,0.0033
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,emb_lr,,106.0,,,,0.6702,0.5503,,,
+within,ext_PhishFuzzer_human,phishing,gbm,319.0,106.0,0.7506,0.8551,0.9493,0.9258,0.5629,0.8764,0.3657,0.3365
+within,ext_PhishFuzzer_human,spam,gbm,1025.0,106.0,0.9063,0.554,0.9255,0.6436,0.5629,0.7559,0.0354,0.0247
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,gbm,,106.0,,,,0.7847,0.5629,,,
+within,ext_PhishFuzzer_human,phishing,linsvm,319.0,106.0,0.7506,0.8222,0.9384,0.9216,0.6195,0.8663,0.4336,0.3208
+within,ext_PhishFuzzer_human,spam,linsvm,1025.0,106.0,0.9063,0.5467,0.9286,0.6433,0.6195,0.7528,0.0784,0.0263
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,linsvm,,106.0,,,,0.7824,0.6195,,,
+within,ext_PhishFuzzer_human,phishing,logreg,319.0,106.0,0.7506,0.8256,0.9398,0.9258,0.5849,0.8733,0.4462,0.3657
+within,ext_PhishFuzzer_human,spam,logreg,1025.0,106.0,0.9063,0.5504,0.9298,0.6429,0.5849,0.7547,0.082,0.042
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,logreg,,106.0,,,,0.7844,0.5849,,,
+within,ext_PhishFuzzer_human,phishing,mlp,319.0,106.0,0.7506,0.8674,0.9536,0.9352,0.6069,0.8753,0.4692,0.2894
+within,ext_PhishFuzzer_human,spam,mlp,1025.0,106.0,0.9063,0.5478,0.9273,0.6446,0.6069,0.7421,0.0865,0.0407
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,mlp,,106.0,,,,0.7899,0.6069,,,
+within,ext_PhishFuzzer_human,phishing,mnb,319.0,106.0,0.7506,0.716,0.8881,0.7189,0.434,0.7716,0.1536,0.0825
+within,ext_PhishFuzzer_human,spam,mnb,1025.0,106.0,0.9063,0.6814,0.9564,0.6475,0.434,0.7645,0.1398,0.0598
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,mnb,,106.0,,,,0.6832,0.434,,,
+within,ext_PhishFuzzer_human,phishing,rf,319.0,106.0,0.7506,0.8215,0.9364,0.8652,0.478,0.8549,0.3929,0.2518
+within,ext_PhishFuzzer_human,spam,rf,1025.0,106.0,0.9063,0.5383,0.9177,0.575,0.478,0.7061,0.0302,0.0169
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,rf,,106.0,,,,0.7201,0.478,,,
+within,ext_PhishFuzzer_human,phishing,tfidf_word,319.0,106.0,0.7506,0.8173,0.9334,0.9227,0.5755,0.8729,0.3072,0.2832
+within,ext_PhishFuzzer_human,spam,tfidf_word,1025.0,106.0,0.9063,0.5007,0.9075,0.598,0.5755,0.7213,0.013,0.0124
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,tfidf_word,,106.0,,,,0.7604,0.5755,,,
+within,ext_PhishFuzzer_human,phishing,transformer,319.0,106.0,0.7506,0.8432,0.9446,0.9394,0.6824,0.8673,0.3354,0.2591
+within,ext_PhishFuzzer_human,spam,transformer,1025.0,106.0,0.9063,0.5854,0.9386,0.7138,0.6824,0.7998,0.0911,0.0699
+within,ext_PhishFuzzer_human,MACRO over phishing+spam,transformer,,106.0,,,,0.8266,0.6824,,,
+within,ext_hf_drorrabin,phishing,PACEX2_ID,2927.0,5696.0,0.3394,0.9489,0.8804,0.3251,0.0133,0.4604,0.3099,0.1241
+within,ext_hf_drorrabin,phishing,PACEX2,2927.0,5696.0,0.3394,0.9396,0.8763,0.425,0.0143,0.5794,0.4008,0.1679
+within,ext_hf_drorrabin,phishing,PACEX_full,2927.0,5696.0,0.3394,0.9209,0.8329,0.2133,0.0076,0.3385,0.2566,0.1241
+within,ext_hf_drorrabin,phishing,emb_lr,2927.0,5696.0,0.3394,0.9089,0.8331,0.5229,0.0691,0.6311,0.4302,0.1807
+within,ext_hf_drorrabin,phishing,gbm,2927.0,5696.0,0.3394,0.8625,0.7226,0.2795,0.0432,0.4057,0.1376,0.088
+within,ext_hf_drorrabin,phishing,linsvm,2927.0,5696.0,0.3394,0.8931,0.7991,0.206,0.0064,0.3224,0.2464,0.0687
+within,ext_hf_drorrabin,phishing,logreg,2927.0,5696.0,0.3394,0.9069,0.8208,0.2399,0.0072,0.3709,0.2731,0.0928
+within,ext_hf_drorrabin,phishing,mlp,2927.0,5696.0,0.3394,0.8955,0.7739,0.4789,0.0591,0.5251,0.1978,0.0896
+within,ext_hf_drorrabin,phishing,mnb,2927.0,5696.0,0.3394,0.9117,0.8163,0.2201,0.0065,0.3548,0.2587,0.1494
+within,ext_hf_drorrabin,phishing,rf,2927.0,5696.0,0.3394,0.8891,0.7264,0.3372,0.0645,0.4546,0.1031,0.0064
+within,ext_hf_drorrabin,phishing,tfidf_word,2927.0,5696.0,0.3394,0.876,0.7657,0.1966,0.009,0.3136,0.2002,0.0823
+within,ext_hf_drorrabin,phishing,transformer,2927.0,5696.0,0.3394,0.7754,0.7388,0.4444,0.0209,0.5925,0.4499,0.3092
+within,ext_hf_jmmrcp_ibm,spam,PACEX2_ID,258.0,50.0,0.8377,0.9685,0.9937,0.9548,0.18,0.9597,0.7351,0.7351
+within,ext_hf_jmmrcp_ibm,spam,PACEX2,258.0,50.0,0.8377,0.9768,0.9955,0.9561,0.1533,0.9629,0.8165,0.8165
+within,ext_hf_jmmrcp_ibm,spam,PACEX_full,258.0,50.0,0.8377,0.9635,0.9927,0.9432,0.2267,0.9493,0.7532,0.7532
+within,ext_hf_jmmrcp_ibm,spam,emb_lr,258.0,50.0,0.8377,0.8928,0.976,0.8824,0.3133,0.9082,0.3114,0.3114
+within,ext_hf_jmmrcp_ibm,spam,gbm,258.0,50.0,0.8377,0.9382,0.9865,0.8953,0.1933,0.9265,0.5168,0.5168
+within,ext_hf_jmmrcp_ibm,spam,linsvm,258.0,50.0,0.8377,0.9699,0.9941,0.9444,0.1867,0.9537,0.7687,0.7687
+within,ext_hf_jmmrcp_ibm,spam,logreg,258.0,50.0,0.8377,0.9665,0.9934,0.9535,0.2067,0.9566,0.7752,0.7752
+within,ext_hf_jmmrcp_ibm,spam,mlp,258.0,50.0,0.8377,0.9351,0.9861,0.8708,0.16,0.9157,0.5465,0.5465
+within,ext_hf_jmmrcp_ibm,spam,mnb,258.0,50.0,0.8377,0.9415,0.9866,0.8553,0.1333,0.9093,0.3669,0.3669
+within,ext_hf_jmmrcp_ibm,spam,rf,258.0,50.0,0.8377,0.9207,0.9802,0.9328,0.2933,0.9376,0.2829,0.2829
+within,ext_hf_jmmrcp_ibm,spam,tfidf_word,258.0,50.0,0.8377,0.9451,0.9886,0.9522,0.3133,0.9461,0.5943,0.5943
+within,ext_hf_jmmrcp_ibm,spam,transformer,258.0,50.0,0.8377,0.9339,0.9852,0.8786,0.1933,0.9165,0.4858,0.4858
+within,ext_kaggle_greco_human_llm,phishing,PACEX2_ID,991.0,998.0,0.4982,0.6865,0.7041,0.8574,0.6977,0.6699,0.1012,0.0639
+within,ext_kaggle_greco_human_llm,phishing,PACEX2,991.0,998.0,0.4982,0.6867,0.6928,0.9408,0.8397,0.6753,0.0925,0.0414
+within,ext_kaggle_greco_human_llm,phishing,PACEX_full,991.0,998.0,0.4982,0.6562,0.6929,0.8957,0.8206,0.6577,0.1154,0.0451
+within,ext_kaggle_greco_human_llm,phishing,emb_lr,991.0,998.0,0.4982,0.6522,0.6664,0.8792,0.7518,0.667,0.0656,0.0293
+within,ext_kaggle_greco_human_llm,phishing,gbm,991.0,998.0,0.4982,0.6194,0.623,0.8819,0.83,0.6485,0.0427,0.0182
+within,ext_kaggle_greco_human_llm,phishing,linsvm,991.0,998.0,0.4982,0.7207,0.747,0.921,0.7862,0.6792,0.1406,0.0938
+within,ext_kaggle_greco_human_llm,phishing,logreg,991.0,998.0,0.4982,0.7145,0.7421,0.9455,0.8621,0.672,0.1312,0.069
+within,ext_kaggle_greco_human_llm,phishing,mlp,991.0,998.0,0.4982,0.571,0.5664,0.8581,0.7923,0.6465,0.0293,0.0071
+within,ext_kaggle_greco_human_llm,phishing,mnb,991.0,998.0,0.4982,0.7318,0.7223,0.887,0.6389,0.701,0.0901,0.038
+within,ext_kaggle_greco_human_llm,phishing,rf,991.0,998.0,0.4982,0.5822,0.5855,0.9156,0.9078,0.6463,0.0293,0.0044
+within,ext_kaggle_greco_human_llm,phishing,tfidf_word,991.0,998.0,0.4982,0.6619,0.6861,0.9243,0.8607,0.662,0.0938,0.0528
+within,ext_kaggle_greco_human_llm,phishing,transformer,991.0,998.0,0.4982,0.7252,0.7058,0.9139,0.7348,0.6889,0.0498,0.0219
+within,ext_mendeley_spaphish,phishing,PACEX2_ID,726.0,635.0,0.5334,0.7631,0.7793,0.9793,0.9249,0.7025,0.0969,0.022
+within,ext_mendeley_spaphish,phishing,PACEX2,726.0,635.0,0.5334,0.7201,0.7223,0.989,0.9585,0.6996,0.0455,0.0129
+within,ext_mendeley_spaphish,phishing,PACEX_full,726.0,635.0,0.5334,0.7514,0.7451,0.9927,0.9375,0.7061,0.0331,0.0023
+within,ext_mendeley_spaphish,phishing,emb_lr,726.0,635.0,0.5334,0.6216,0.6055,0.8301,0.6173,0.7,0.0138,0.0
+within,ext_mendeley_spaphish,phishing,gbm,726.0,635.0,0.5334,0.7066,0.7045,0.9904,0.9612,0.6997,0.034,0.0009
+within,ext_mendeley_spaphish,phishing,linsvm,726.0,635.0,0.5334,0.6535,0.6625,0.9913,0.9822,0.6956,0.0197,0.006
+within,ext_mendeley_spaphish,phishing,logreg,726.0,635.0,0.5334,0.636,0.6445,0.9922,0.9827,0.6959,0.0197,0.0073
+within,ext_mendeley_spaphish,phishing,mlp,726.0,635.0,0.5334,0.7195,0.6962,0.9927,0.9444,0.7044,0.0106,0.0018
+within,ext_mendeley_spaphish,phishing,mnb,726.0,635.0,0.5334,0.6255,0.6212,0.9766,0.927,0.7007,0.0211,0.0023
+within,ext_mendeley_spaphish,phishing,rf,726.0,635.0,0.5334,0.7028,0.7029,0.978,0.8289,0.724,0.0367,0.0041
+within,ext_mendeley_spaphish,phishing,tfidf_word,726.0,635.0,0.5334,0.6469,0.638,0.9949,0.9822,0.6972,0.017,0.0
+within,ext_mendeley_spaphish,phishing,transformer,726.0,635.0,0.5334,0.7234,0.7264,0.9848,0.9092,0.7088,0.0482,0.0083
+within,ext_modern_all,phishing,PACEX2_ID,15515.0,20260.0,0.4337,0.9691,0.9499,0.9433,0.0939,0.9132,0.4047,0.1161
+within,ext_modern_all,spam,PACEX2_ID,7175.0,20260.0,0.2615,0.908,0.7376,0.6793,0.0939,0.6979,0.1419,0.0228
+within,ext_modern_all,MACRO over phishing+spam,PACEX2_ID,,20260.0,,,,0.8113,0.0939,,,
+within,ext_modern_all,phishing,PACEX2,15515.0,20260.0,0.4337,0.968,0.9411,0.965,0.1014,0.9202,0.3169,0.0538
+within,ext_modern_all,spam,PACEX2,7175.0,20260.0,0.2615,0.9174,0.7347,0.6986,0.1014,0.7036,0.1267,0.0085
+within,ext_modern_all,MACRO over phishing+spam,PACEX2,,20260.0,,,,0.8318,0.1014,,,
+within,ext_modern_all,phishing,PACEX_full,15515.0,20260.0,0.4337,0.9511,0.9062,0.9016,0.1068,0.8827,0.1636,0.0385
+within,ext_modern_all,spam,PACEX_full,7175.0,20260.0,0.2615,0.9239,0.719,0.7531,0.1068,0.7262,0.0754,0.0193
+within,ext_modern_all,MACRO over phishing+spam,PACEX_full,,20260.0,,,,0.8274,0.1068,,,
+within,ext_modern_all,phishing,emb_lr,15515.0,20260.0,0.4337,0.9549,0.9325,0.8985,0.1028,0.8841,0.3383,0.1256
+within,ext_modern_all,spam,emb_lr,7175.0,20260.0,0.2615,0.8709,0.7229,0.6762,0.1028,0.6877,0.1691,0.0345
+within,ext_modern_all,MACRO over phishing+spam,emb_lr,,20260.0,,,,0.7874,0.1028,,,
+within,ext_modern_all,phishing,gbm,15515.0,20260.0,0.4337,0.9443,0.8817,0.8832,0.1042,0.8747,0.0919,0.027
+within,ext_modern_all,spam,gbm,7175.0,20260.0,0.2615,0.899,0.6116,0.5799,0.1042,0.6171,0.0123,0.003
+within,ext_modern_all,MACRO over phishing+spam,gbm,,20260.0,,,,0.7315,0.1042,,,
+within,ext_modern_all,phishing,linsvm,15515.0,20260.0,0.4337,0.963,0.9352,0.9549,0.1073,0.9116,0.278,0.0966
+within,ext_modern_all,spam,linsvm,7175.0,20260.0,0.2615,0.9045,0.7346,0.7122,0.1073,0.7065,0.1416,0.0353
+within,ext_modern_all,MACRO over phishing+spam,linsvm,,20260.0,,,,0.8336,0.1073,,,
+within,ext_modern_all,phishing,logreg,15515.0,20260.0,0.4337,0.9602,0.9302,0.955,0.1119,0.909,0.2698,0.0883
+within,ext_modern_all,spam,logreg,7175.0,20260.0,0.2615,0.9021,0.7275,0.7167,0.1119,0.705,0.137,0.0309
+within,ext_modern_all,MACRO over phishing+spam,logreg,,20260.0,,,,0.8358,0.1119,,,
+within,ext_modern_all,phishing,mlp,15515.0,20260.0,0.4337,0.9321,0.8626,0.8584,0.1042,0.8608,0.0785,0.0132
+within,ext_modern_all,spam,mlp,7175.0,20260.0,0.2615,0.8967,0.6262,0.646,0.1042,0.6551,0.0236,0.0054
+within,ext_modern_all,MACRO over phishing+spam,mlp,,20260.0,,,,0.7522,0.1042,,,
+within,ext_modern_all,phishing,mnb,15515.0,20260.0,0.4337,0.9588,0.9319,0.8449,0.0828,0.8652,0.3279,0.0988
+within,ext_modern_all,spam,mnb,7175.0,20260.0,0.2615,0.9362,0.8189,0.6852,0.0828,0.7137,0.2741,0.1268
+within,ext_modern_all,MACRO over phishing+spam,mnb,,20260.0,,,,0.7651,0.0828,,,
+within,ext_modern_all,phishing,rf,15515.0,20260.0,0.4337,0.9383,0.8812,0.8026,0.1016,0.8284,0.128,0.0204
+within,ext_modern_all,spam,rf,7175.0,20260.0,0.2615,0.8847,0.5804,0.5078,0.1016,0.5623,0.0118,0.0033
+within,ext_modern_all,MACRO over phishing+spam,rf,,20260.0,,,,0.6552,0.1016,,,
+within,ext_modern_all,phishing,tfidf_word,15515.0,20260.0,0.4337,0.9541,0.921,0.945,0.1263,0.8958,0.2451,0.0862
+within,ext_modern_all,spam,tfidf_word,7175.0,20260.0,0.2615,0.8604,0.6165,0.655,0.1263,0.6508,0.0458,0.0094
+within,ext_modern_all,MACRO over phishing+spam,tfidf_word,,20260.0,,,,0.8,0.1263,,,
+within,ext_modern_all,phishing,transformer,15515.0,20260.0,0.4337,0.9725,0.9566,0.9527,0.1054,0.9115,0.4744,0.1679
+within,ext_modern_all,spam,transformer,7175.0,20260.0,0.2615,0.9204,0.7142,0.7178,0.1054,0.7124,0.1107,0.0153
+within,ext_modern_all,MACRO over phishing+spam,transformer,,20260.0,,,,0.8353,0.1054,,,
+within,ext_modern_excl_spaphish,phishing,PACEX2_ID,14789.0,19625.0,0.4297,0.9778,0.9632,0.9415,0.067,0.9274,0.4909,0.1221
+within,ext_modern_excl_spaphish,spam,PACEX2_ID,7175.0,19625.0,0.2677,0.9248,0.7938,0.6793,0.067,0.7286,0.1954,0.0235
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,PACEX2_ID,,19625.0,,,,0.8104,0.067,,,
+within,ext_modern_excl_spaphish,phishing,PACEX2,14789.0,19625.0,0.4297,0.9771,0.9549,0.9638,0.0736,0.935,0.3836,0.0546
+within,ext_modern_excl_spaphish,spam,PACEX2,7175.0,19625.0,0.2677,0.9344,0.7887,0.6986,0.0736,0.735,0.1602,0.008
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,PACEX2,,19625.0,,,,0.8312,0.0736,,,
+within,ext_modern_excl_spaphish,phishing,PACEX_full,14789.0,19625.0,0.4297,0.9671,0.9434,0.8971,0.0799,0.8949,0.3842,0.0795
+within,ext_modern_excl_spaphish,spam,PACEX_full,7175.0,19625.0,0.2677,0.9449,0.8153,0.7531,0.0799,0.7567,0.2023,0.0351
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,PACEX_full,,19625.0,,,,0.8251,0.0799,,,
+within,ext_modern_excl_spaphish,phishing,emb_lr,14789.0,19625.0,0.4297,0.9616,0.9422,0.9019,0.0861,0.8947,0.3718,0.1341
+within,ext_modern_excl_spaphish,spam,emb_lr,7175.0,19625.0,0.2677,0.8802,0.7499,0.6762,0.0861,0.7074,0.1843,0.0356
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,emb_lr,,19625.0,,,,0.789,0.0861,,,
+within,ext_modern_excl_spaphish,phishing,gbm,14789.0,19625.0,0.4297,0.9632,0.9273,0.8779,0.0765,0.887,0.195,0.0366
+within,ext_modern_excl_spaphish,spam,gbm,7175.0,19625.0,0.2677,0.9241,0.7136,0.5799,0.0765,0.6464,0.0502,0.0045
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,gbm,,19625.0,,,,0.7289,0.0765,,,
+within,ext_modern_excl_spaphish,phishing,linsvm,14789.0,19625.0,0.4297,0.9774,0.9633,0.9531,0.079,0.9263,0.4815,0.1481
+within,ext_modern_excl_spaphish,spam,linsvm,7175.0,19625.0,0.2677,0.9242,0.814,0.7122,0.079,0.7383,0.2773,0.0626
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,linsvm,,19625.0,,,,0.8327,0.079,,,
+within,ext_modern_excl_spaphish,phishing,logreg,14789.0,19625.0,0.4297,0.9746,0.9576,0.9532,0.0837,0.9235,0.4353,0.118
+within,ext_modern_excl_spaphish,spam,logreg,7175.0,19625.0,0.2677,0.9216,0.8028,0.7167,0.0837,0.7365,0.2546,0.0456
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,logreg,,19625.0,,,,0.8349,0.0837,,,
+within,ext_modern_excl_spaphish,phishing,mlp,14789.0,19625.0,0.4297,0.9497,0.8999,0.8518,0.077,0.8718,0.1522,0.0141
+within,ext_modern_excl_spaphish,spam,mlp,7175.0,19625.0,0.2677,0.9198,0.7126,0.646,0.077,0.6845,0.051,0.0054
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,mlp,,19625.0,,,,0.7489,0.077,,,
+within,ext_modern_excl_spaphish,phishing,mnb,14789.0,19625.0,0.4297,0.9731,0.9585,0.8385,0.0555,0.877,0.5149,0.2029
+within,ext_modern_excl_spaphish,spam,mnb,7175.0,19625.0,0.2677,0.9533,0.878,0.6852,0.0555,0.7456,0.4388,0.2041
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,mnb,,19625.0,,,,0.7618,0.0555,,,
+within,ext_modern_excl_spaphish,phishing,rf,14789.0,19625.0,0.4297,0.9526,0.9131,0.7939,0.0781,0.8357,0.2273,0.0443
+within,ext_modern_excl_spaphish,spam,rf,7175.0,19625.0,0.2677,0.9066,0.6545,0.5078,0.0781,0.5862,0.0218,0.0061
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,rf,,19625.0,,,,0.6509,0.0781,,,
+within,ext_modern_excl_spaphish,phishing,tfidf_word,14789.0,19625.0,0.4297,0.9692,0.951,0.9426,0.0986,0.9092,0.3829,0.1317
+within,ext_modern_excl_spaphish,spam,tfidf_word,7175.0,19625.0,0.2677,0.8824,0.7089,0.655,0.0986,0.6802,0.103,0.0151
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,tfidf_word,,19625.0,,,,0.7988,0.0986,,,
+within,ext_modern_excl_spaphish,phishing,transformer,14789.0,19625.0,0.4297,0.9819,0.9716,0.9511,0.0794,0.925,0.6097,0.2153
+within,ext_modern_excl_spaphish,spam,transformer,7175.0,19625.0,0.2677,0.9409,0.7935,0.7178,0.0794,0.742,0.1655,0.0236
+within,ext_modern_excl_spaphish,MACRO over phishing+spam,transformer,,19625.0,,,,0.8345,0.0794,,,
+within,within_pooled,phishing,PACEX2_ID,256.0,18193.0,0.0139,0.9974,0.911,0.9557,0.0143,0.6491,0.9479,0.7682
+within,within_pooled,advance_fee_fraud,PACEX2_ID,376.0,18193.0,0.0202,0.9997,0.9878,0.9973,0.0143,0.7457,0.9965,0.9468
+within,within_pooled,spam,PACEX2_ID,20929.0,18193.0,0.535,0.999,0.9991,0.9899,0.0143,0.9888,0.987,0.8702
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,PACEX2_ID,,18193.0,,,,0.981,0.0143,,,
+within,within_pooled,phishing,PACEX2,256.0,18193.0,0.0139,0.9981,0.9145,0.9674,0.0136,0.6597,0.957,0.7773
+within,within_pooled,advance_fee_fraud,PACEX2,376.0,18193.0,0.0202,0.9998,0.9896,0.9991,0.0136,0.7522,0.9982,0.9725
+within,within_pooled,spam,PACEX2,20929.0,18193.0,0.535,0.9988,0.9989,0.9877,0.0136,0.9879,0.9834,0.859
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,PACEX2,,18193.0,,,,0.9847,0.0136,,,
+within,within_pooled,phishing,PACEX_full,256.0,18193.0,0.0139,0.9952,0.8642,0.9401,0.0173,0.5974,0.9102,0.6706
+within,within_pooled,advance_fee_fraud,PACEX_full,376.0,18193.0,0.0202,0.9993,0.9678,0.9965,0.0173,0.7064,0.9965,0.8865
+within,within_pooled,spam,PACEX_full,20929.0,18193.0,0.535,0.9986,0.9987,0.9866,0.0173,0.9858,0.9768,0.814
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,PACEX_full,,18193.0,,,,0.9744,0.0173,,,
+within,within_pooled,phishing,emb_lr,256.0,18193.0,0.0139,0.9707,0.3751,0.8633,0.0509,0.3153,0.5052,0.0742
+within,within_pooled,advance_fee_fraud,emb_lr,376.0,18193.0,0.0202,0.9943,0.7748,0.9858,0.0509,0.4435,0.8582,0.3484
+within,within_pooled,spam,emb_lr,20929.0,18193.0,0.535,0.9883,0.9899,0.9494,0.0509,0.9524,0.8209,0.4646
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,emb_lr,,18193.0,,,,0.9328,0.0509,,,
+within,within_pooled,phishing,gbm,256.0,18193.0,0.0139,0.9955,0.8615,0.9375,0.017,0.5965,0.9036,0.638
+within,within_pooled,advance_fee_fraud,gbm,376.0,18193.0,0.0202,0.9992,0.9794,0.9938,0.017,0.7062,0.9902,0.9131
+within,within_pooled,spam,gbm,20929.0,18193.0,0.535,0.9984,0.9985,0.9805,0.017,0.9828,0.967,0.7977
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,gbm,,18193.0,,,,0.9706,0.017,,,
+within,within_pooled,phishing,linsvm,256.0,18193.0,0.0139,0.9961,0.8643,0.9479,0.0165,0.6105,0.918,0.651
+within,within_pooled,advance_fee_fraud,linsvm,376.0,18193.0,0.0202,0.9994,0.9704,0.9965,0.0165,0.7152,0.9938,0.9007
+within,within_pooled,spam,linsvm,20929.0,18193.0,0.535,0.9986,0.9987,0.9867,0.0165,0.9862,0.9784,0.8177
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,linsvm,,18193.0,,,,0.977,0.0165,,,
+within,within_pooled,phishing,logreg,256.0,18193.0,0.0139,0.995,0.8339,0.9323,0.0198,0.56,0.8919,0.6003
+within,within_pooled,advance_fee_fraud,logreg,376.0,18193.0,0.0202,0.9994,0.9689,0.9973,0.0198,0.676,0.9929,0.8954
+within,within_pooled,spam,logreg,20929.0,18193.0,0.535,0.9984,0.9985,0.9862,0.0198,0.9845,0.9732,0.7987
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,logreg,,18193.0,,,,0.972,0.0198,,,
+within,within_pooled,phishing,mlp,256.0,18193.0,0.0139,0.9936,0.8484,0.9414,0.0173,0.5959,0.8893,0.6263
+within,within_pooled,advance_fee_fraud,mlp,376.0,18193.0,0.0202,0.999,0.9516,0.9938,0.0173,0.7036,0.9902,0.8191
+within,within_pooled,spam,mlp,20929.0,18193.0,0.535,0.9982,0.9982,0.982,0.0173,0.9835,0.967,0.738
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,mlp,,18193.0,,,,0.9724,0.0173,,,
+within,within_pooled,phishing,mnb,256.0,18193.0,0.0139,0.9858,0.6091,0.8307,0.0178,0.5361,0.7292,0.3203
+within,within_pooled,advance_fee_fraud,mnb,376.0,18193.0,0.0202,0.9993,0.9661,0.9902,0.0178,0.694,0.9885,0.9406
+within,within_pooled,spam,mnb,20929.0,18193.0,0.535,0.9961,0.9965,0.9625,0.0178,0.9732,0.9356,0.7627
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,mnb,,18193.0,,,,0.9278,0.0178,,,
+within,within_pooled,phishing,rf,256.0,18193.0,0.0139,0.9923,0.7757,0.9089,0.0244,0.4994,0.8177,0.5365
+within,within_pooled,advance_fee_fraud,rf,376.0,18193.0,0.0202,0.9987,0.9663,0.9911,0.0244,0.6254,0.9725,0.8768
+within,within_pooled,spam,rf,20929.0,18193.0,0.535,0.9966,0.9969,0.9669,0.0244,0.9726,0.9197,0.7118
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,rf,,18193.0,,,,0.9556,0.0244,,,
+within,within_pooled,phishing,tfidf_word,256.0,18193.0,0.0139,0.9939,0.8115,0.9479,0.0292,0.4786,0.8815,0.5521
+within,within_pooled,advance_fee_fraud,tfidf_word,376.0,18193.0,0.0202,0.9992,0.9616,0.9938,0.0292,0.5892,0.9876,0.8617
+within,within_pooled,spam,tfidf_word,20929.0,18193.0,0.535,0.9973,0.9975,0.9839,0.0292,0.9793,0.9543,0.7214
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,tfidf_word,,18193.0,,,,0.9752,0.0292,,,
+within,within_pooled,phishing,transformer,256.0,18193.0,0.0139,0.9971,0.8604,0.9701,0.0144,0.652,0.9531,0.6549
+within,within_pooled,advance_fee_fraud,transformer,376.0,18193.0,0.0202,0.9992,0.9563,0.9938,0.0144,0.7413,0.9929,0.9149
+within,within_pooled,spam,transformer,20929.0,18193.0,0.535,0.999,0.9991,0.9894,0.0144,0.9885,0.983,0.8558
+within,within_pooled,MACRO over advance_fee_fraud+phishing+spam,transformer,,18193.0,,,,0.9844,0.0144,,,

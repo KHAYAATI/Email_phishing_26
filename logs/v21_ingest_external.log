@@ -1,0 +1,66 @@
+GitHub sources missing: run tools/ingest_github.py first
+{
+ "ApacheLists": {
+  "rows": 17876,
+  "usable": 17736,
+  "modern": true,
+  "by_class": {
+   "legitimate": 17736
+  },
+  "years": [
+   2015,
+   2026
+  ]
+ },
+ "hf_drorrabin": {
+  "rows": 8623,
+  "usable": 8623,
+  "modern": false,
+  "by_class": {
+   "legitimate": 5696,
+   "phishing": 2927
+  },
+  "years": [
+   null,
+   null
+  ]
+ },
+ "hf_jmmrcp_ibm": {
+  "rows": 308,
+  "usable": 308,
+  "modern": false,
+  "by_class": {
+   "spam": 258,
+   "legitimate": 50
+  },
+  "years": [
+   null,
+   null
+  ]
+ },
+ "kaggle_greco_human_llm": {
+  "rows": 1161,
+  "usable": 1161,
+  "modern": true,
+  "by_class": {
+   "phishing": 1161
+  },
+  "years": [
+   null,
+   null
+  ]
+ },
+ "mendeley_spaphish": {
+  "rows": 1361,
+  "usable": 1361,
+  "modern": true,
+  "by_class": {
+   "phishing": 726,
+   "legitimate": 635
+  },
+  "years": [
+   2014,
+   2025
+  ]
+ }
+}

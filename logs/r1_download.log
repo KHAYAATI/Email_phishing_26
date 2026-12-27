@@ -1,0 +1,911 @@
+
+=== zenodo_champa
+ - Zenodo Nigerian_5.csv
+
+   Nigerian_5.csv:   5.7%
+   Nigerian_5.csv:  11.5%
+   Nigerian_5.csv:  17.2%
+   Nigerian_5.csv:  23.0%
+   Nigerian_5.csv:  28.7%
+   Nigerian_5.csv:  34.5%
+   Nigerian_5.csv:  40.2%
+   Nigerian_5.csv:  46.0%
+   Nigerian_5.csv:  51.7%
+   Nigerian_5.csv:  57.4%
+   Nigerian_5.csv:  63.2%
+   Nigerian_5.csv:  68.9%
+   Nigerian_5.csv:  74.7%
+   Nigerian_5.csv:  80.4%
+   Nigerian_5.csv:  86.2%
+   Nigerian_5.csv:  91.9%
+   Nigerian_5.csv:  97.7%
+   Nigerian_5.csv: 100.0%
+ - Zenodo Enron.csv
+
+   Enron.csv:   2.3%
+   Enron.csv:   4.7%
+   Enron.csv:   7.0%
+   Enron.csv:   9.4%
+   Enron.csv:  11.7%
+   Enron.csv:  14.0%
+   Enron.csv:  16.4%
+   Enron.csv:  18.7%
+   Enron.csv:  21.0%
+   Enron.csv:  23.4%
+   Enron.csv:  25.7%
+   Enron.csv:  28.1%
+   Enron.csv:  30.4%
+   Enron.csv:  32.7%
+   Enron.csv:  35.1%
+   Enron.csv:  37.4%
+   Enron.csv:  39.8%
+   Enron.csv:  42.1%
+   Enron.csv:  44.4%
+   Enron.csv:  46.8%
+   Enron.csv:  49.1%
+   Enron.csv:  51.4%
+   Enron.csv:  53.8%
+   Enron.csv:  56.1%
+   Enron.csv:  58.5%
+   Enron.csv:  60.8%
+   Enron.csv:  63.1%
+   Enron.csv:  65.5%
+   Enron.csv:  67.8%
+   Enron.csv:  70.2%
+   Enron.csv:  72.5%
+   Enron.csv:  74.8%
+   Enron.csv:  77.2%
+   Enron.csv:  79.5%
+   Enron.csv:  81.9%
+   Enron.csv:  84.2%
+   Enron.csv:  86.5%
+   Enron.csv:  88.9%
+   Enron.csv:  91.2%
+   Enron.csv:  93.5%
+   Enron.csv:  95.9%
+   Enron.csv:  98.2%
+   Enron.csv: 100.0%
+ - Zenodo SpamAssasin.csv
+
+   SpamAssasin.csv:   7.0%
+   SpamAssasin.csv:  14.1%
+   SpamAssasin.csv:  21.1%
+   SpamAssasin.csv:  28.2%
+   SpamAssasin.csv:  35.2%
+   SpamAssasin.csv:  42.3%
+   SpamAssasin.csv:  49.3%
+   SpamAssasin.csv:  56.4%
+   SpamAssasin.csv:  63.4%
+   SpamAssasin.csv:  70.5%
+   SpamAssasin.csv:  77.5%
+   SpamAssasin.csv:  84.6%
+   SpamAssasin.csv:  91.6%
+   SpamAssasin.csv:  98.7%
+   SpamAssasin.csv: 100.0%
+ - Zenodo TREC_07.csv
+
+   TREC_07.csv:   1.0%
+   TREC_07.csv:   2.1%
+   TREC_07.csv:   3.1%
+   TREC_07.csv:   4.2%
+   TREC_07.csv:   5.2%
+   TREC_07.csv:   6.3%
+   TREC_07.csv:   7.3%
+   TREC_07.csv:   8.4%
+   TREC_07.csv:   9.4%
+   TREC_07.csv:  10.5%
+   TREC_07.csv:  11.5%
+   TREC_07.csv:  12.6%
+   TREC_07.csv:  13.6%
+   TREC_07.csv:  14.6%
+   TREC_07.csv:  15.7%
+   TREC_07.csv:  16.7%
+   TREC_07.csv:  17.8%
+   TREC_07.csv:  18.8%
+   TREC_07.csv:  19.9%
+   TREC_07.csv:  20.9%
+   TREC_07.csv:  22.0%
+   TREC_07.csv:  23.0%
+   TREC_07.csv:  24.1%
+   TREC_07.csv:  25.1%
+   TREC_07.csv:  26.1%
+   TREC_07.csv:  27.2%
+   TREC_07.csv:  28.2%
+   TREC_07.csv:  29.3%
+   TREC_07.csv:  30.3%
+   TREC_07.csv:  31.4%
+   TREC_07.csv:  32.4%
+   TREC_07.csv:  33.5%
+   TREC_07.csv:  34.5%
+   TREC_07.csv:  35.6%
+   TREC_07.csv:  36.6%
+   TREC_07.csv:  37.7%
+   TREC_07.csv:  38.7%
+   TREC_07.csv:  39.7%
+   TREC_07.csv:  40.8%
+   TREC_07.csv:  41.8%
+   TREC_07.csv:  42.9%
+   TREC_07.csv:  43.9%
+   TREC_07.csv:  45.0%
+   TREC_07.csv:  46.0%
+   TREC_07.csv:  47.1%
+   TREC_07.csv:  48.1%
+   TREC_07.csv:  49.2%
+   TREC_07.csv:  50.2%
+   TREC_07.csv:  51.3%
+   TREC_07.csv:  52.3%
+   TREC_07.csv:  53.3%
+   TREC_07.csv:  54.4%
+   TREC_07.csv:  55.4%
+   TREC_07.csv:  56.5%
+   TREC_07.csv:  57.5%
+   TREC_07.csv:  58.6%
+   TREC_07.csv:  59.6%
+   TREC_07.csv:  60.7%
+   TREC_07.csv:  61.7%
+   TREC_07.csv:  62.8%
+   TREC_07.csv:  63.8%
+   TREC_07.csv:  64.9%
+   TREC_07.csv:  65.9%
+   TREC_07.csv:  66.9%
+   TREC_07.csv:  68.0%
+   TREC_07.csv:  69.0%
+   TREC_07.csv:  70.1%
+   TREC_07.csv:  71.1%
+   TREC_07.csv:  72.2%
+   TREC_07.csv:  73.2%
+   TREC_07.csv:  74.3%
+   TREC_07.csv:  75.3%
+   TREC_07.csv:  76.4%
+   TREC_07.csv:  77.4%
+   TREC_07.csv:  78.4%
+   TREC_07.csv:  79.5%
+   TREC_07.csv:  80.5%
+   TREC_07.csv:  81.6%
+   TREC_07.csv:  82.6%
+   TREC_07.csv:  83.7%
+   TREC_07.csv:  84.7%
+   TREC_07.csv:  85.8%
+   TREC_07.csv:  86.8%
+   TREC_07.csv:  87.9%
+   TREC_07.csv:  88.9%
+   TREC_07.csv:  90.0%
+   TREC_07.csv:  91.0%
+   TREC_07.csv:  92.0%
+   TREC_07.csv:  93.1%
+   TREC_07.csv:  94.1%
+   TREC_07.csv:  95.2%
+   TREC_07.csv:  96.2%
+   TREC_07.csv:  97.3%
+   TREC_07.csv:  98.3%
+   TREC_07.csv:  99.4%
+   TREC_07.csv: 100.0%
+ - Zenodo TREC_05.csv
+
+   TREC_05.csv:   0.9%
+   TREC_05.csv:   1.7%
+   TREC_05.csv:   2.6%
+   TREC_05.csv:   3.4%
+   TREC_05.csv:   4.3%
+   TREC_05.csv:   5.1%
+   TREC_05.csv:   6.0%
+   TREC_05.csv:   6.8%
+   TREC_05.csv:   7.7%
+   TREC_05.csv:   8.5%
+   TREC_05.csv:   9.4%
+   TREC_05.csv:  10.2%
+   TREC_05.csv:  11.1%
+   TREC_05.csv:  11.9%
+   TREC_05.csv:  12.8%
+   TREC_05.csv:  13.6%
+   TREC_05.csv:  14.5%
+   TREC_05.csv:  15.3%
+   TREC_05.csv:  16.2%
+   TREC_05.csv:  17.0%
+   TREC_05.csv:  17.9%
+   TREC_05.csv:  18.7%
+   TREC_05.csv:  19.6%
+   TREC_05.csv:  20.4%
+   TREC_05.csv:  21.3%
+   TREC_05.csv:  22.1%
+   TREC_05.csv:  23.0%
+   TREC_05.csv:  23.8%
+   TREC_05.csv:  24.7%
+   TREC_05.csv:  25.5%
+   TREC_05.csv:  26.4%
+   TREC_05.csv:  27.3%
+   TREC_05.csv:  28.1%
+   TREC_05.csv:  29.0%
+   TREC_05.csv:  29.8%
+   TREC_05.csv:  30.7%
+   TREC_05.csv:  31.5%
+   TREC_05.csv:  32.4%
+   TREC_05.csv:  33.2%
+   TREC_05.csv:  34.1%
+   TREC_05.csv:  34.9%
+   TREC_05.csv:  35.8%
+   TREC_05.csv:  36.6%
+   TREC_05.csv:  37.5%
+   TREC_05.csv:  38.3%
+   TREC_05.csv:  39.2%
+   TREC_05.csv:  40.0%
+   TREC_05.csv:  40.9%
+   TREC_05.csv:  41.7%
+   TREC_05.csv:  42.6%
+   TREC_05.csv:  43.4%
+   TREC_05.csv:  44.3%
+   TREC_05.csv:  45.1%
+   TREC_05.csv:  46.0%
+   TREC_05.csv:  46.8%
+   TREC_05.csv:  47.7%
+   TREC_05.csv:  48.5%
+   TREC_05.csv:  49.4%
+   TREC_05.csv:  50.2%
+   TREC_05.csv:  51.1%
+   TREC_05.csv:  51.9%
+   TREC_05.csv:  52.8%
+   TREC_05.csv:  53.7%
+   TREC_05.csv:  54.5%
+   TREC_05.csv:  55.4%
+   TREC_05.csv:  56.2%
+   TREC_05.csv:  57.1%
+   TREC_05.csv:  57.9%
+   TREC_05.csv:  58.8%
+   TREC_05.csv:  59.6%
+   TREC_05.csv:  60.5%
+   TREC_05.csv:  61.3%
+   TREC_05.csv:  62.2%
+   TREC_05.csv:  63.0%
+   TREC_05.csv:  63.9%
+   TREC_05.csv:  64.7%
+   TREC_05.csv:  65.6%
+   TREC_05.csv:  66.4%
+   TREC_05.csv:  67.3%
+   TREC_05.csv:  68.1%
+   TREC_05.csv:  69.0%
+   TREC_05.csv:  69.8%
+   TREC_05.csv:  70.7%
+   TREC_05.csv:  71.5%
+   TREC_05.csv:  72.4%
+   TREC_05.csv:  73.2%
+   TREC_05.csv:  74.1%
+   TREC_05.csv:  74.9%
+   TREC_05.csv:  75.8%
+   TREC_05.csv:  76.6%
+   TREC_05.csv:  77.5%
+   TREC_05.csv:  78.3%
+   TREC_05.csv:  79.2%
+   TREC_05.csv:  80.0%
+   TREC_05.csv:  80.9%
+   TREC_05.csv:  81.8%
+   TREC_05.csv:  82.6%
+   TREC_05.csv:  83.5%
+   TREC_05.csv:  84.3%
+   TREC_05.csv:  85.2%
+   TREC_05.csv:  86.0%
+   TREC_05.csv:  86.9%
+   TREC_05.csv:  87.7%
+   TREC_05.csv:  88.6%
+   TREC_05.csv:  89.4%
+   TREC_05.csv:  90.3%
+   TREC_05.csv:  91.1%
+   TREC_05.csv:  92.0%
+   TREC_05.csv:  92.8%
+   TREC_05.csv:  93.7%
+   TREC_05.csv:  94.5%
+   TREC_05.csv:  95.4%
+   TREC_05.csv:  96.2%
+   TREC_05.csv:  97.1%
+   TREC_05.csv:  97.9%
+   TREC_05.csv:  98.8%
+   TREC_05.csv:  99.6%
+   TREC_05.csv: 100.0%
+ - Zenodo CEAS_08.csv
+
+   CEAS_08.csv:   1.5%
+   CEAS_08.csv:   3.1%
+   CEAS_08.csv:   4.6%
+   CEAS_08.csv:   6.2%
+   CEAS_08.csv:   7.7%
+   CEAS_08.csv:   9.3%
+   CEAS_08.csv:  10.8%
+   CEAS_08.csv:  12.4%
+   CEAS_08.csv:  13.9%
+   CEAS_08.csv:  15.4%
+   CEAS_08.csv:  17.0%
+   CEAS_08.csv:  18.5%
+   CEAS_08.csv:  20.1%
+   CEAS_08.csv:  21.6%
+   CEAS_08.csv:  23.2%
+   CEAS_08.csv:  24.7%
+   CEAS_08.csv:  26.3%
+   CEAS_08.csv:  27.8%
+   CEAS_08.csv:  29.3%
+   CEAS_08.csv:  30.9%
+   CEAS_08.csv:  32.4%
+   CEAS_08.csv:  34.0%
+   CEAS_08.csv:  35.5%
+   CEAS_08.csv:  37.1%
+   CEAS_08.csv:  38.6%
+   CEAS_08.csv:  40.2%
+   CEAS_08.csv:  41.7%
+   CEAS_08.csv:  43.2%
+   CEAS_08.csv:  44.8%
+   CEAS_08.csv:  46.3%
+   CEAS_08.csv:  47.9%
+   CEAS_08.csv:  49.4%
+   CEAS_08.csv:  51.0%
+   CEAS_08.csv:  52.5%
+   CEAS_08.csv:  54.0%
+   CEAS_08.csv:  55.6%
+   CEAS_08.csv:  57.1%
+   CEAS_08.csv:  58.7%
+   CEAS_08.csv:  60.2%
+   CEAS_08.csv:  61.8%
+   CEAS_08.csv:  63.3%
+   CEAS_08.csv:  64.9%
+   CEAS_08.csv:  66.4%
+   CEAS_08.csv:  67.9%
+   CEAS_08.csv:  69.5%
+   CEAS_08.csv:  71.0%
+   CEAS_08.csv:  72.6%
+   CEAS_08.csv:  74.1%
+   CEAS_08.csv:  75.7%
+   CEAS_08.csv:  77.2%
+   CEAS_08.csv:  78.8%
+   CEAS_08.csv:  80.3%
+   CEAS_08.csv:  81.8%
+   CEAS_08.csv:  83.4%
+   CEAS_08.csv:  84.9%
+   CEAS_08.csv:  86.5%
+   CEAS_08.csv:  88.0%
+   CEAS_08.csv:  89.6%
+   CEAS_08.csv:  91.1%
+   CEAS_08.csv:  92.7%
+   CEAS_08.csv:  94.2%
+   CEAS_08.csv:  95.7%
+   CEAS_08.csv:  97.3%
+   CEAS_08.csv:  98.8%
+   CEAS_08.csv: 100.0%
+ - Zenodo Nazario.csv
+
+   Nazario.csv:  13.4%
+   Nazario.csv:  26.8%
+   Nazario.csv:  40.3%
+   Nazario.csv:  53.7%
+   Nazario.csv:  67.1%
+   Nazario.csv:  80.5%
+   Nazario.csv:  94.0%
+   Nazario.csv: 100.0%
+ - Zenodo Ling.csv
+
+   Ling.csv:  11.2%
+   Ling.csv:  22.5%
+   Ling.csv:  33.7%
+   Ling.csv:  44.9%
+   Ling.csv:  56.1%
+   Ling.csv:  67.4%
+   Ling.csv:  78.6%
+   Ling.csv:  89.8%
+   Ling.csv: 100.0%
+ - Zenodo Nazario_5.csv
+
+   Nazario_5.csv:   8.9%
+   Nazario_5.csv:  17.8%
+   Nazario_5.csv:  26.8%
+   Nazario_5.csv:  35.7%
+   Nazario_5.csv:  44.6%
+   Nazario_5.csv:  53.5%
+   Nazario_5.csv:  62.4%
+   Nazario_5.csv:  71.4%
+   Nazario_5.csv:  80.3%
+   Nazario_5.csv:  89.2%
+   Nazario_5.csv:  98.1%
+   Nazario_5.csv: 100.0%
+ - Zenodo TREC_06.csv
+
+   TREC_06.csv:   2.5%
+   TREC_06.csv:   5.0%
+   TREC_06.csv:   7.5%
+   TREC_06.csv:  10.0%
+   TREC_06.csv:  12.5%
+   TREC_06.csv:  15.0%
+   TREC_06.csv:  17.5%
+   TREC_06.csv:  20.0%
+   TREC_06.csv:  22.5%
+   TREC_06.csv:  25.0%
+   TREC_06.csv:  27.5%
+   TREC_06.csv:  30.0%
+   TREC_06.csv:  32.5%
+   TREC_06.csv:  35.0%
+   TREC_06.csv:  37.5%
+   TREC_06.csv:  40.0%
+   TREC_06.csv:  42.5%
+   TREC_06.csv:  45.0%
+   TREC_06.csv:  47.5%
+   TREC_06.csv:  50.0%
+   TREC_06.csv:  52.5%
+   TREC_06.csv:  55.0%
+   TREC_06.csv:  57.5%
+   TREC_06.csv:  60.0%
+   TREC_06.csv:  62.5%
+   TREC_06.csv:  65.0%
+   TREC_06.csv:  67.5%
+   TREC_06.csv:  70.0%
+   TREC_06.csv:  72.5%
+   TREC_06.csv:  75.0%
+   TREC_06.csv:  77.5%
+   TREC_06.csv:  80.0%
+   TREC_06.csv:  82.5%
+   TREC_06.csv:  85.0%
+   TREC_06.csv:  87.5%
+   TREC_06.csv:  90.0%
+   TREC_06.csv:  92.5%
+   TREC_06.csv:  95.0%
+   TREC_06.csv:  97.5%
+   TREC_06.csv: 100.0%
+ - Zenodo Nigerian_Fraud.csv
+
+   Nigerian_Fraud.csv:  11.4%
+   Nigerian_Fraud.csv:  22.8%
+   Nigerian_Fraud.csv:  34.2%
+   Nigerian_Fraud.csv:  45.6%
+   Nigerian_Fraud.csv:  57.0%
+   Nigerian_Fraud.csv:  68.4%
+   Nigerian_Fraud.csv:  79.8%
+   Nigerian_Fraud.csv:  91.3%
+   Nigerian_Fraud.csv: 100.0%
+   -> OK  (11 files)  
+
+=== hf_puyang_seven
+ - HF puyang2025/seven-phishing-email-datasets [default/test] part 0
+
+   test-00000.parquet:   4.6%
+   test-00000.parquet:   9.2%
+   test-00000.parquet:  13.8%
+   test-00000.parquet:  18.4%
+   test-00000.parquet:  23.0%
+   test-00000.parquet:  27.7%
+   test-00000.parquet:  32.3%
+   test-00000.parquet:  36.9%
+   test-00000.parquet:  41.5%
+   test-00000.parquet:  46.1%
+   test-00000.parquet:  50.7%
+   test-00000.parquet:  55.3%
+   test-00000.parquet:  59.9%
+   test-00000.parquet:  64.5%
+   test-00000.parquet:  69.1%
+   test-00000.parquet:  73.8%
+   test-00000.parquet:  78.4%
+   test-00000.parquet:  83.0%
+   test-00000.parquet:  87.6%
+   test-00000.parquet:  92.2%
+   test-00000.parquet:  96.8%
+   test-00000.parquet: 100.0%
+ - HF puyang2025/seven-phishing-email-datasets [default/test] part 1
+
+   test-00001.parquet:   4.6%
+   test-00001.parquet:   9.2%
+   test-00001.parquet:  13.9%
+   test-00001.parquet:  18.5%
+   test-00001.parquet:  23.1%
+   test-00001.parquet:  27.7%
+   test-00001.parquet:  32.4%
+   test-00001.parquet:  37.0%
+   test-00001.parquet:  41.6%
+   test-00001.parquet:  46.2%
+   test-00001.parquet:  50.8%
+   test-00001.parquet:  55.5%
+   test-00001.parquet:  60.1%
+   test-00001.parquet:  64.7%
+   test-00001.parquet:  69.3%
+   test-00001.parquet:  74.0%
+   test-00001.parquet:  78.6%
+   test-00001.parquet:  83.2%
+   test-00001.parquet:  87.8%
+   test-00001.parquet:  92.4%
+   test-00001.parquet:  97.1%
+   test-00001.parquet: 100.0%
+ - HF puyang2025/seven-phishing-email-datasets [default/train] part 0
+
+   train-00000.parquet:   0.6%
+   train-00000.parquet:   1.1%
+   train-00000.parquet:   1.7%
+   train-00000.parquet:   2.3%
+   train-00000.parquet:   2.8%
+   train-00000.parquet:   3.4%
+   train-00000.parquet:   4.0%
+   train-00000.parquet:   4.5%
+   train-00000.parquet:   5.1%
+   train-00000.parquet:   5.7%
+   train-00000.parquet:   6.3%
+   train-00000.parquet:   6.8%
+   train-00000.parquet:   7.4%
+   train-00000.parquet:   8.0%
+   train-00000.parquet:   8.5%
+   train-00000.parquet:   9.1%
+   train-00000.parquet:   9.7%
+   train-00000.parquet:  10.2%
+   train-00000.parquet:  10.8%
+   train-00000.parquet:  11.4%
+   train-00000.parquet:  11.9%
+   train-00000.parquet:  12.5%
+   train-00000.parquet:  13.1%
+   train-00000.parquet:  13.6%
+   train-00000.parquet:  14.2%
+   train-00000.parquet:  14.8%
+   train-00000.parquet:  15.4%
+   train-00000.parquet:  15.9%
+   train-00000.parquet:  16.5%
+   train-00000.parquet:  17.1%
+   train-00000.parquet:  17.6%
+   train-00000.parquet:  18.2%
+   train-00000.parquet:  18.8%
+   train-00000.parquet:  19.3%
+   train-00000.parquet:  19.9%
+   train-00000.parquet:  20.5%
+   train-00000.parquet:  21.0%
+   train-00000.parquet:  21.6%
+   train-00000.parquet:  22.2%
+   train-00000.parquet:  22.7%
+   train-00000.parquet:  23.3%
+   train-00000.parquet:  23.9%
+   train-00000.parquet:  24.5%
+   train-00000.parquet:  25.0%
+   train-00000.parquet:  25.6%
+   train-00000.parquet:  26.2%
+   train-00000.parquet:  26.7%
+   train-00000.parquet:  27.3%
+   train-00000.parquet:  27.9%
+   train-00000.parquet:  28.4%
+   train-00000.parquet:  29.0%
+   train-00000.parquet:  29.6%
+   train-00000.parquet:  30.1%
+   train-00000.parquet:  30.7%
+   train-00000.parquet:  31.3%
+   train-00000.parquet:  31.8%
+   train-00000.parquet:  32.4%
+   train-00000.parquet:  33.0%
+   train-00000.parquet:  33.5%
+   train-00000.parquet:  34.1%
+   train-00000.parquet:  34.7%
+   train-00000.parquet:  35.3%
+   train-00000.parquet:  35.8%
+   train-00000.parquet:  36.4%
+   train-00000.parquet:  37.0%
+   train-00000.parquet:  37.5%
+   train-00000.parquet:  38.1%
+   train-00000.parquet:  38.7%
+   train-00000.parquet:  39.2%
+   train-00000.parquet:  39.8%
+   train-00000.parquet:  40.4%
+   train-00000.parquet:  40.9%
+   train-00000.parquet:  41.5%
+   train-00000.parquet:  42.1%
+   train-00000.parquet:  42.6%
+   train-00000.parquet:  43.2%
+   train-00000.parquet:  43.8%
+   train-00000.parquet:  44.4%
+   train-00000.parquet:  44.9%
+   train-00000.parquet:  45.5%
+   train-00000.parquet:  46.1%
+   train-00000.parquet:  46.6%
+   train-00000.parquet:  47.2%
+   train-00000.parquet:  47.8%
+   train-00000.parquet:  48.3%
+   train-00000.parquet:  48.9%
+   train-00000.parquet:  49.5%
+   train-00000.parquet:  50.0%
+   train-00000.parquet:  50.6%
+   train-00000.parquet:  51.2%
+   train-00000.parquet:  51.7%
+   train-00000.parquet:  52.3%
+   train-00000.parquet:  52.9%
+   train-00000.parquet:  53.4%
+   train-00000.parquet:  54.0%
+   train-00000.parquet:  54.6%
+   train-00000.parquet:  55.2%
+   train-00000.parquet:  55.7%
+   train-00000.parquet:  56.3%
+   train-00000.parquet:  56.9%
+   train-00000.parquet:  57.4%
+   train-00000.parquet:  58.0%
+   train-00000.parquet:  58.6%
+   train-00000.parquet:  59.1%
+   train-00000.parquet:  59.7%
+   train-00000.parquet:  60.3%
+   train-00000.parquet:  60.8%
+   train-00000.parquet:  61.4%
+   train-00000.parquet:  62.0%
+   train-00000.parquet:  62.5%
+   train-00000.parquet:  63.1%
+   train-00000.parquet:  63.7%
+   train-00000.parquet:  64.3%
+   train-00000.parquet:  64.8%
+   train-00000.parquet:  65.4%
+   train-00000.parquet:  66.0%
+   train-00000.parquet:  66.5%
+   train-00000.parquet:  67.1%
+   train-00000.parquet:  67.7%
+   train-00000.parquet:  68.2%
+   train-00000.parquet:  68.8%
+   train-00000.parquet:  69.4%
+   train-00000.parquet:  69.9%
+   train-00000.parquet:  70.5%
+   train-00000.parquet:  71.1%
+   train-00000.parquet:  71.6%
+   train-00000.parquet:  72.2%
+   train-00000.parquet:  72.8%
+   train-00000.parquet:  73.4%
+   train-00000.parquet:  73.9%
+   train-00000.parquet:  74.5%
+   train-00000.parquet:  75.1%
+   train-00000.parquet:  75.6%
+   train-00000.parquet:  76.2%
+   train-00000.parquet:  76.8%
+   train-00000.parquet:  77.3%
+   train-00000.parquet:  77.9%
+   train-00000.parquet:  78.5%
+   train-00000.parquet:  79.0%
+   train-00000.parquet:  79.6%
+   train-00000.parquet:  80.2%
+   train-00000.parquet:  80.7%
+   train-00000.parquet:  81.3%
+   train-00000.parquet:  81.9%
+   train-00000.parquet:  82.4%
+   train-00000.parquet:  83.0%
+   train-00000.parquet:  83.6%
+   train-00000.parquet:  84.2%
+   train-00000.parquet:  84.7%
+   train-00000.parquet:  85.3%
+   train-00000.parquet:  85.9%
+   train-00000.parquet:  86.4%
+   train-00000.parquet:  87.0%
+   train-00000.parquet:  87.6%
+   train-00000.parquet:  88.1%
+   train-00000.parquet:  88.7%
+   train-00000.parquet:  89.3%
+   train-00000.parquet:  89.8%
+   train-00000.parquet:  90.4%
+   train-00000.parquet:  91.0%
+   train-00000.parquet:  91.5%
+   train-00000.parquet:  92.1%
+   train-00000.parquet:  92.7%
+   train-00000.parquet:  93.3%
+   train-00000.parquet:  93.8%
+   train-00000.parquet:  94.4%
+   train-00000.parquet:  95.0%
+   train-00000.parquet:  95.5%
+   train-00000.parquet:  96.1%
+   train-00000.parquet:  96.7%
+   train-00000.parquet:  97.2%
+   train-00000.parquet:  97.8%
+   train-00000.parquet:  98.4%
+   train-00000.parquet:  98.9%
+   train-00000.parquet:  99.5%
+   train-00000.parquet: 100.0%
+   -> OK  (3 files)  
+
+=== hf_jmmrcp_ibm
+ - HF jmmrcp/phishing-IBM [default/test] part 0
+
+   test-00000.parquet: 100.0%
+ - HF jmmrcp/phishing-IBM [default/train] part 0
+
+   train-00000.parquet:  23.5%
+   train-00000.parquet:  47.0%
+   train-00000.parquet:  70.5%
+   train-00000.parquet:  94.0%
+   train-00000.parquet: 100.0%
+   -> OK  (2 files)  
+
+=== hf_drorrabin
+ - HF drorrabin/phishing_emails-data [default/test] part 0
+
+   test-00000.parquet:  55.7%
+   test-00000.parquet: 100.0%
+ - HF drorrabin/phishing_emails-data [default/train] part 0
+
+   train-00000.parquet:   9.5%
+   train-00000.parquet:  19.0%
+   train-00000.parquet:  28.5%
+   train-00000.parquet:  38.1%
+   train-00000.parquet:  47.6%
+   train-00000.parquet:  57.1%
+   train-00000.parquet:  66.6%
+   train-00000.parquet:  76.1%
+   train-00000.parquet:  85.6%
+   train-00000.parquet:  95.2%
+   train-00000.parquet: 100.0%
+   -> OK  (2 files)  
+
+=== kaggle_greco_human_llm
+   -> OK  (4 files)  
+  0%|          | 0.00/1.16M [00:00<?, ?B/s]
+100%|██████████| 1.16M/1.16M [00:00<00:00, 170MB/s]
+
+
+=== mendeley_spaphish
+ - Mendeley annotation_guidelines.pdf
+
+   annotation_guidelines.pdf: 100.0%
+ - Mendeley dataset_schema.json
+
+   dataset_schema.json: 100.0%
+ - Mendeley README.txt
+
+   README.txt: 100.0%
+ - Mendeley Spaphish dataset - DiB.csv
+
+   Spaphish dataset - DiB.csv:  20.6%
+   Spaphish dataset - DiB.csv:  41.1%
+   Spaphish dataset - DiB.csv:  61.7%
+   Spaphish dataset - DiB.csv:  82.3%
+   Spaphish dataset - DiB.csv: 100.0%
+ - Mendeley SpaPhish_Dataset_Schema.pdf
+
+   SpaPhish_Dataset_Schema.pdf: 100.0%
+ - Mendeley SpaPhish_html_report.zip
+
+   SpaPhish_html_report.zip:   2.7%
+   SpaPhish_html_report.zip:   5.4%
+   SpaPhish_html_report.zip:   8.1%
+   SpaPhish_html_report.zip:  10.8%
+   SpaPhish_html_report.zip:  13.5%
+   SpaPhish_html_report.zip:  16.2%
+   SpaPhish_html_report.zip:  18.9%
+   SpaPhish_html_report.zip:  21.6%
+   SpaPhish_html_report.zip:  24.3%
+   SpaPhish_html_report.zip:  27.0%
+   SpaPhish_html_report.zip:  29.7%
+   SpaPhish_html_report.zip:  32.4%
+   SpaPhish_html_report.zip:  35.1%
+   SpaPhish_html_report.zip:  37.8%
+   SpaPhish_html_report.zip:  40.5%
+   SpaPhish_html_report.zip:  43.2%
+   SpaPhish_html_report.zip:  45.9%
+   SpaPhish_html_report.zip:  48.6%
+   SpaPhish_html_report.zip:  51.3%
+   SpaPhish_html_report.zip:  54.0%
+   SpaPhish_html_report.zip:  56.7%
+   SpaPhish_html_report.zip:  59.4%
+   SpaPhish_html_report.zip:  62.1%
+   SpaPhish_html_report.zip:  64.8%
+   SpaPhish_html_report.zip:  67.5%
+   SpaPhish_html_report.zip:  70.2%
+   SpaPhish_html_report.zip:  72.9%
+   SpaPhish_html_report.zip:  75.6%
+   SpaPhish_html_report.zip:  78.4%
+   SpaPhish_html_report.zip:  81.1%
+   SpaPhish_html_report.zip:  83.8%
+   SpaPhish_html_report.zip:  86.5%
+   SpaPhish_html_report.zip:  89.2%
+   SpaPhish_html_report.zip:  91.9%
+   SpaPhish_html_report.zip:  94.6%
+   SpaPhish_html_report.zip:  97.3%
+   SpaPhish_html_report.zip: 100.0%
+   SpaPhish_html_report.zip: 100.0%
+   -> OK  (121 files)  
+
+=== github_phishing_pot
+Cloning into '/content/PHISHGUARD-X/data/raw/github/github_phishing_pot'...
+Updating files:   7% (1025/12872)
+Updating files:   8% (1030/12872)
+Updating files:   9% (1159/12872)
+Updating files:  10% (1288/12872)
+Updating files:  11% (1416/12872)
+Updating files:  12% (1545/12872)
+Updating files:  12% (1636/12872)
+Updating files:  13% (1674/12872)
+Updating files:  14% (1803/12872)
+Updating files:  15% (1931/12872)
+Updating files:  16% (2060/12872)
+Updating files:  17% (2189/12872)
+Updating files:  17% (2297/12872)
+Updating files:  18% (2317/12872)
+Updating files:  19% (2446/12872)
+Updating files:  20% (2575/12872)
+Updating files:  21% (2704/12872)
+Updating files:  22% (2832/12872)
+Updating files:  23% (2961/12872)
+Updating files:  24% (3090/12872)
+Updating files:  25% (3218/12872)
+Updating files:  26% (3347/12872)
+Updating files:  27% (3476/12872)
+Updating files:  27% (3498/12872)
+Updating files:  28% (3605/12872)
+Updating files:  29% (3733/12872)
+Updating files:  30% (3862/12872)
+Updating files:  31% (3991/12872)
+Updating files:  32% (4120/12872)
+Updating files:  32% (4161/12872)
+Updating files:  33% (4248/12872)
+Updating files:  34% (4377/12872)
+Updating files:  35% (4506/12872)
+Updating files:  36% (4634/12872)
+Updating files:  37% (4763/12872)
+Updating files:  38% (4892/12872)
+Updating files:  39% (5021/12872)
+Updating files:  40% (5149/12872)
+Updating files:  41% (5278/12872)
+Updating files:  42% (5407/12872)
+Updating files:  42% (5495/12872)
+Updating files:  43% (5535/12872)
+Updating files:  44% (5664/12872)
+Updating files:  45% (5793/12872)
+Updating files:  46% (5922/12872)
+Updating files:  47% (6050/12872)
+Updating files:  48% (6179/12872)
+Updating files:  49% (6308/12872)
+Updating files:  50% (6436/12872)
+Updating files:  51% (6565/12872)
+Updating files:  52% (6694/12872)
+Updating files:  53% (6823/12872)
+Updating files:  54% (6951/12872)
+Updating files:  55% (7080/12872)
+Updating files:  56% (7209/12872)
+Updating files:  57% (7338/12872)
+Updating files:  58% (7466/12872)
+Updating files:  59% (7595/12872)
+Updating files:  60% (7724/12872)
+Updating files:  61% (7852/12872)
+Updating files:  61% (7940/12872)
+Updating files:  62% (7981/12872)
+Updating files:  63% (8110/12872)
+Updating files:  64% (8239/12872)
+Updating files:  65% (8367/12872)
+Updating files:  66% (8496/12872)
+Updating files:  67% (8625/12872)
+Updating files:  68% (8753/12872)
+Updating files:  69% (8882/12872)
+Updating files:  70% (9011/12872)
+Updating files:  71% (9140/12872)
+Updating files:  72% (9268/12872)
+Updating files:  73% (9397/12872)
+Updating files:  74% (9526/12872)
+Updating files:  75% (9654/12872)
+Updating files:  76% (9783/12872)
+Updating files:  77% (9912/12872)
+Updating files:  78% (10041/12872)
+Updating files:  79% (10169/12872)
+Updating files:  80% (10298/12872)
+Updating files:  81% (10427/12872)
+Updating files:  82% (10556/12872)
+Updating files:  83% (10684/12872)
+Updating files:  84% (10813/12872)
+Updating files:  84% (10928/12872)
+Updating files:  85% (10942/12872)
+Updating files:  86% (11070/12872)
+Updating files:  87% (11199/12872)
+Updating files:  88% (11328/12872)
+Updating files:  89% (11457/12872)
+Updating files:  90% (11585/12872)
+Updating files:  91% (11714/12872)
+Updating files:  92% (11843/12872)
+Updating files:  93% (11971/12872)
+Updating files:  94% (12100/12872)
+Updating files:  95% (12229/12872)
+Updating files:  96% (12358/12872)
+Updating files:  97% (12486/12872)
+Updating files:  98% (12615/12872)
+Updating files:  99% (12744/12872)
+Updating files: 100% (12872/12872)
+Updating files: 100% (12872/12872), done.
+   -> OK  (12901 files)  
+
+=== github_phishfuzzer
+Cloning into '/content/PHISHGUARD-X/data/raw/github/github_phishfuzzer'...
+   -> OK  (84 files)  
+
+Summary:
+  zenodo_champa              OK             11 files
+  hf_puyang_seven            OK             3 files
+  hf_jmmrcp_ibm              OK             2 files
+  hf_drorrabin               OK             2 files
+  kaggle_greco_human_llm     OK             4 files
+  mendeley_spaphish          OK             121 files
+  github_phishing_pot        OK             12901 files
+  github_phishfuzzer         OK             84 files
+report -> /content/PHISHGUARD-X/data/manifests/download_report.json
+Next: python run_all.py --phases C D   (provenance + complete leakage audit)
+      python tools/ingest_github.py   (parse + audit the GitHub sources against the development pool)

@@ -1,0 +1,9 @@
+{
+  "email_nodes": 203554,
+  "source_nodes": 10,
+  "domain_nodes": 21613,
+  "template_nodes": 171147,
+  "campaign_nodes": 106280,
+  "period_nodes": 87,
+  "email_domain_edges": 121705
+}

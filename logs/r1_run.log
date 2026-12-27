@@ -1,0 +1,795 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6388.65it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6094.14it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+[14:02:36] within within_pooled s3407: train 100014 val 16615 tests [('within_pooled', 39754), ('ext_PhishFuzzer_LLM', 8706), ('ext_PhishFuzzer_human', 1450), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_kaggle_greco_human_llm', 1989), ('ext_mendeley_spaphish', 1361), ('ext_modern_excl_spaphish', 41589), ('ext_modern_all', 42950)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  within_pooled F1 0.970  ext_PhishFuzzer_ F1 0.790  ext_PhishFuzzer_ F1 0.761  ext_hf_drorrabin F1 0.401  ext_hf_jmmrcp_ib F1 0.911  ext_kaggle_greco F1 0.704  ext_mendeley_spa F1 0.705  ext_modern_excl_ F1 0.849  ext_modern_all F1 0.842
+   logreg                 fit    13.8s  within_pooled F1 0.983  ext_PhishFuzzer_ F1 0.851  ext_PhishFuzzer_ F1 0.811  ext_hf_drorrabin F1 0.453  ext_hf_jmmrcp_ib F1 0.959  ext_kaggle_greco F1 0.663  ext_mendeley_spa F1 0.696  ext_modern_excl_ F1 0.899  ext_modern_all F1 0.890
+   linsvm                 fit    17.7s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.850  ext_PhishFuzzer_ F1 0.813  ext_hf_drorrabin F1 0.477  ext_hf_jmmrcp_ib F1 0.957  ext_kaggle_greco F1 0.673  ext_mendeley_spa F1 0.697  ext_modern_excl_ F1 0.902  ext_modern_all F1 0.893
+   tfidf_word             fit    57.0s  within_pooled F1 0.974  ext_PhishFuzzer_ F1 0.787  ext_PhishFuzzer_ F1 0.768  ext_hf_drorrabin F1 0.405  ext_hf_jmmrcp_ib F1 0.950  ext_kaggle_greco F1 0.644  ext_mendeley_spa F1 0.696  ext_modern_excl_ F1 0.861  ext_modern_all F1 0.853
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    24.0s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.786  ext_PhishFuzzer_ F1 0.818  ext_hf_drorrabin F1 0.471  ext_hf_jmmrcp_ib F1 0.932  ext_kaggle_greco F1 0.662  ext_mendeley_spa F1 0.703  ext_modern_excl_ F1 0.849  ext_modern_all F1 0.842
+   rf                     fit   126.5s  within_pooled F1 0.972  ext_PhishFuzzer_ F1 0.685  ext_PhishFuzzer_ F1 0.751  ext_hf_drorrabin F1 0.494  ext_hf_jmmrcp_ib F1 0.942  ext_kaggle_greco F1 0.656  ext_mendeley_spa F1 0.741  ext_modern_excl_ F1 0.765  ext_modern_all F1 0.764
+   mlp                    fit    99.7s  within_pooled F1 0.981  ext_PhishFuzzer_ F1 0.791  ext_PhishFuzzer_ F1 0.802  ext_hf_drorrabin F1 0.923  ext_hf_jmmrcp_ib F1 0.916  ext_kaggle_greco F1 0.661  ext_mendeley_spa F1 0.701  ext_modern_excl_ F1 0.834  ext_modern_all F1 0.827
+   emb_lr                 fit     1.1s  within_pooled F1 0.953  ext_PhishFuzzer_ F1 0.804  ext_PhishFuzzer_ F1 0.743  ext_hf_drorrabin F1 0.637  ext_hf_jmmrcp_ib F1 0.915  ext_kaggle_greco F1 0.672  ext_mendeley_spa F1 0.721  ext_modern_excl_ F1 0.867  ext_modern_all F1 0.861
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5873.31it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07785538646023883, 'val_logloss': 0.04680112958628104, 'val_acc': 0.9873006319590731}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.015103108876646254, 'val_logloss': 0.051074711488346455, 'val_acc': 0.9864580198615709} (early stop)
+   transformer            fit  1749.1s  within_pooled F1 0.989  ext_PhishFuzzer_ F1 0.849  ext_PhishFuzzer_ F1 0.824  ext_hf_drorrabin F1 0.653  ext_hf_jmmrcp_ib F1 0.913  ext_kaggle_greco F1 0.680  ext_mendeley_spa F1 0.700  ext_modern_excl_ F1 0.903  ext_modern_all F1 0.894
+   PACEX_full             fit   890.8s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.884  ext_PhishFuzzer_ F1 0.867  ext_hf_drorrabin F1 0.427  ext_hf_jmmrcp_ib F1 0.953  ext_kaggle_greco F1 0.661  ext_mendeley_spa F1 0.696  ext_modern_excl_ F1 0.909  ext_modern_all F1 0.900
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5146.63it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5688.95it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+[16:35:14] within within_pooled s3407: train 100014 val 16615 tests [('within_pooled', 39754), ('ext_PhishFuzzer_LLM', 8706), ('ext_PhishFuzzer_human', 1450), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_kaggle_greco_human_llm', 1989), ('ext_mendeley_spaphish', 1361), ('ext_modern_excl_spaphish', 41589), ('ext_modern_all', 42950)] -> ['PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   PACEX2                 fit   464.0s  within_pooled F1 0.987  ext_PhishFuzzer_ F1 0.824  ext_PhishFuzzer_ F1 0.797  ext_hf_drorrabin F1 0.660  ext_hf_jmmrcp_ib F1 0.965  ext_kaggle_greco F1 0.677  ext_mendeley_spa F1 0.702  ext_modern_excl_ F1 0.898  ext_modern_all F1 0.889
+   PACEX2_ID              fit   270.8s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.826  ext_PhishFuzzer_ F1 0.797  ext_hf_drorrabin F1 0.645  ext_hf_jmmrcp_ib F1 0.963  ext_kaggle_greco F1 0.668  ext_mendeley_spa F1 0.703  ext_modern_excl_ F1 0.893  ext_modern_all F1 0.885
+   PACEX2_plus_CAP        fit   415.9s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.831  ext_PhishFuzzer_ F1 0.805  ext_hf_drorrabin F1 0.672  ext_hf_jmmrcp_ib F1 0.942  ext_kaggle_greco F1 0.679  ext_mendeley_spa F1 0.704  ext_modern_excl_ F1 0.903  ext_modern_all F1 0.894
+   PACEX2_wo_CBR          fit   408.3s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.818  ext_PhishFuzzer_ F1 0.782  ext_hf_drorrabin F1 0.654  ext_hf_jmmrcp_ib F1 0.965  ext_kaggle_greco F1 0.679  ext_mendeley_spa F1 0.700  ext_modern_excl_ F1 0.893  ext_modern_all F1 0.884
+   PACEX2_wo_SCV          fit   432.6s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.845  ext_PhishFuzzer_ F1 0.803  ext_hf_drorrabin F1 0.659  ext_hf_jmmrcp_ib F1 0.965  ext_kaggle_greco F1 0.684  ext_mendeley_spa F1 0.698  ext_modern_excl_ F1 0.906  ext_modern_all F1 0.896
+   PACEX2_wo_EMB          fit   449.8s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.830  ext_PhishFuzzer_ F1 0.803  ext_hf_drorrabin F1 0.580  ext_hf_jmmrcp_ib F1 0.965  ext_kaggle_greco F1 0.674  ext_mendeley_spa F1 0.697  ext_modern_excl_ F1 0.899  ext_modern_all F1 0.889
+   PACEX2_loco_stack      fit   370.3s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.831  ext_PhishFuzzer_ F1 0.805  ext_hf_drorrabin F1 0.656  ext_hf_jmmrcp_ib F1 0.963  ext_kaggle_greco F1 0.673  ext_mendeley_spa F1 0.701  ext_modern_excl_ F1 0.902  ext_modern_all F1 0.893
+   PACEX2_random_stack    fit   299.0s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.833  ext_PhishFuzzer_ F1 0.805  ext_hf_drorrabin F1 0.651  ext_hf_jmmrcp_ib F1 0.965  ext_kaggle_greco F1 0.670  ext_mendeley_spa F1 0.700  ext_modern_excl_ F1 0.900  ext_modern_all F1 0.891
+   PACEX2_novelty_maha    fit   388.8s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.832  ext_PhishFuzzer_ F1 0.802  ext_hf_drorrabin F1 0.650  ext_hf_jmmrcp_ib F1 0.967  ext_kaggle_greco F1 0.680  ext_mendeley_spa F1 0.701  ext_modern_excl_ F1 0.901  ext_modern_all F1 0.892
+   PACEX2_mean_fusion     fit   187.3s  within_pooled F1 0.987  ext_PhishFuzzer_ F1 0.825  ext_PhishFuzzer_ F1 0.805  ext_hf_drorrabin F1 0.656  ext_hf_jmmrcp_ib F1 0.959  ext_kaggle_greco F1 0.669  ext_mendeley_spa F1 0.706  ext_modern_excl_ F1 0.899  ext_modern_all F1 0.890
+[18:35:30] within within_pooled s777: train 100000 val 17369 tests [('within_pooled', 39754), ('ext_PhishFuzzer_LLM', 8706), ('ext_PhishFuzzer_human', 1450), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_kaggle_greco_human_llm', 1989), ('ext_mendeley_spaphish', 1361), ('ext_modern_excl_spaphish', 41589), ('ext_modern_all', 42950)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     1.0s  within_pooled F1 0.972  ext_PhishFuzzer_ F1 0.790  ext_PhishFuzzer_ F1 0.771  ext_hf_drorrabin F1 0.270  ext_hf_jmmrcp_ib F1 0.907  ext_kaggle_greco F1 0.702  ext_mendeley_spa F1 0.700  ext_modern_excl_ F1 0.851  ext_modern_all F1 0.843
+   logreg                 fit    14.9s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.833  ext_PhishFuzzer_ F1 0.794  ext_hf_drorrabin F1 0.178  ext_hf_jmmrcp_ib F1 0.963  ext_kaggle_greco F1 0.681  ext_mendeley_spa F1 0.697  ext_modern_excl_ F1 0.892  ext_modern_all F1 0.883
+   linsvm                 fit    17.6s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.824  ext_PhishFuzzer_ F1 0.775  ext_hf_drorrabin F1 0.101  ext_hf_jmmrcp_ib F1 0.951  ext_kaggle_greco F1 0.689  ext_mendeley_spa F1 0.696  ext_modern_excl_ F1 0.888  ext_modern_all F1 0.879
+   tfidf_word             fit    57.1s  within_pooled F1 0.982  ext_PhishFuzzer_ F1 0.816  ext_PhishFuzzer_ F1 0.783  ext_hf_drorrabin F1 0.131  ext_hf_jmmrcp_ib F1 0.946  ext_kaggle_greco F1 0.671  ext_mendeley_spa F1 0.699  ext_modern_excl_ F1 0.879  ext_modern_all F1 0.870
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    24.7s  within_pooled F1 0.979  ext_PhishFuzzer_ F1 0.714  ext_PhishFuzzer_ F1 0.789  ext_hf_drorrabin F1 0.301  ext_hf_jmmrcp_ib F1 0.924  ext_kaggle_greco F1 0.633  ext_mendeley_spa F1 0.700  ext_modern_excl_ F1 0.821  ext_modern_all F1 0.815
+   rf                     fit   131.5s  within_pooled F1 0.970  ext_PhishFuzzer_ F1 0.669  ext_PhishFuzzer_ F1 0.731  ext_hf_drorrabin F1 0.346  ext_hf_jmmrcp_ib F1 0.935  ext_kaggle_greco F1 0.621  ext_mendeley_spa F1 0.724  ext_modern_excl_ F1 0.757  ext_modern_all F1 0.755
+   mlp                    fit    57.6s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.913  ext_PhishFuzzer_ F1 0.912  ext_hf_drorrabin F1 0.202  ext_hf_jmmrcp_ib F1 0.922  ext_kaggle_greco F1 0.631  ext_mendeley_spa F1 0.704  ext_modern_excl_ F1 0.893  ext_modern_all F1 0.884
+   emb_lr                 fit     0.9s  within_pooled F1 0.952  ext_PhishFuzzer_ F1 0.815  ext_PhishFuzzer_ F1 0.752  ext_hf_drorrabin F1 0.632  ext_hf_jmmrcp_ib F1 0.904  ext_kaggle_greco F1 0.663  ext_mendeley_spa F1 0.711  ext_modern_excl_ F1 0.871  ext_modern_all F1 0.864
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5527.62it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.0789205883092247, 'val_logloss': 0.056393858754620406, 'val_acc': 0.9832460130116875}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.0143262187224417, 'val_logloss': 0.0729594793541617, 'val_acc': 0.9785249582589671} (early stop)
+   transformer            fit  1843.1s  within_pooled F1 0.987  ext_PhishFuzzer_ F1 0.845  ext_PhishFuzzer_ F1 0.841  ext_hf_drorrabin F1 0.483  ext_hf_jmmrcp_ib F1 0.943  ext_kaggle_greco F1 0.703  ext_mendeley_spa F1 0.722  ext_modern_excl_ F1 0.897  ext_modern_all F1 0.889
+   PACEX_full             fit   838.0s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.769  ext_PhishFuzzer_ F1 0.747  ext_hf_drorrabin F1 0.172  ext_hf_jmmrcp_ib F1 0.944  ext_kaggle_greco F1 0.648  ext_mendeley_spa F1 0.724  ext_modern_excl_ F1 0.822  ext_modern_all F1 0.817
+   PACEX2                 fit   469.1s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.827  ext_PhishFuzzer_ F1 0.805  ext_hf_drorrabin F1 0.458  ext_hf_jmmrcp_ib F1 0.963  ext_kaggle_greco F1 0.682  ext_mendeley_spa F1 0.697  ext_modern_excl_ F1 0.899  ext_modern_all F1 0.890
+   PACEX2_ID              fit   286.2s  within_pooled F1 0.990  ext_PhishFuzzer_ F1 0.803  ext_PhishFuzzer_ F1 0.773  ext_hf_drorrabin F1 0.228  ext_hf_jmmrcp_ib F1 0.961  ext_kaggle_greco F1 0.683  ext_mendeley_spa F1 0.702  ext_modern_excl_ F1 0.882  ext_modern_all F1 0.874
+[20:35:50] within within_pooled s1234: train 100000 val 17665 tests [('within_pooled', 39754), ('ext_PhishFuzzer_LLM', 8706), ('ext_PhishFuzzer_human', 1450), ('ext_hf_drorrabin', 8623), ('ext_hf_jmmrcp_ibm', 308), ('ext_kaggle_greco_human_llm', 1989), ('ext_mendeley_spaphish', 1361), ('ext_modern_excl_spaphish', 41589), ('ext_modern_all', 42950)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     0.9s  within_pooled F1 0.976  ext_PhishFuzzer_ F1 0.818  ext_PhishFuzzer_ F1 0.814  ext_hf_drorrabin F1 0.394  ext_hf_jmmrcp_ib F1 0.909  ext_kaggle_greco F1 0.696  ext_mendeley_spa F1 0.698  ext_modern_excl_ F1 0.874  ext_modern_all F1 0.866
+   logreg                 fit    17.2s  within_pooled F1 0.986  ext_PhishFuzzer_ F1 0.859  ext_PhishFuzzer_ F1 0.820  ext_hf_drorrabin F1 0.482  ext_hf_jmmrcp_ib F1 0.947  ext_kaggle_greco F1 0.672  ext_mendeley_spa F1 0.695  ext_modern_excl_ F1 0.903  ext_modern_all F1 0.894
+   linsvm                 fit    15.9s  within_pooled F1 0.988  ext_PhishFuzzer_ F1 0.862  ext_PhishFuzzer_ F1 0.831  ext_hf_drorrabin F1 0.389  ext_hf_jmmrcp_ib F1 0.953  ext_kaggle_greco F1 0.676  ext_mendeley_spa F1 0.694  ext_modern_excl_ F1 0.907  ext_modern_all F1 0.897
+   tfidf_word             fit    55.9s  within_pooled F1 0.982  ext_PhishFuzzer_ F1 0.840  ext_PhishFuzzer_ F1 0.803  ext_hf_drorrabin F1 0.405  ext_hf_jmmrcp_ib F1 0.942  ext_kaggle_greco F1 0.671  ext_mendeley_spa F1 0.697  ext_modern_excl_ F1 0.889  ext_modern_all F1 0.881
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.4s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.803  ext_PhishFuzzer_ F1 0.821  ext_hf_drorrabin F1 0.445  ext_hf_jmmrcp_ib F1 0.923  ext_kaggle_greco F1 0.651  ext_mendeley_spa F1 0.696  ext_modern_excl_ F1 0.862  ext_modern_all F1 0.854
+   rf                     fit   124.2s  within_pooled F1 0.976  ext_PhishFuzzer_ F1 0.792  ext_PhishFuzzer_ F1 0.812  ext_hf_drorrabin F1 0.523  ext_hf_jmmrcp_ib F1 0.936  ext_kaggle_greco F1 0.662  ext_mendeley_spa F1 0.708  ext_modern_excl_ F1 0.847  ext_modern_all F1 0.841
+   mlp                    fit    60.5s  within_pooled F1 0.985  ext_PhishFuzzer_ F1 0.705  ext_PhishFuzzer_ F1 0.695  ext_hf_drorrabin F1 0.450  ext_hf_jmmrcp_ib F1 0.910  ext_kaggle_greco F1 0.647  ext_mendeley_spa F1 0.708  ext_modern_excl_ F1 0.810  ext_modern_all F1 0.805
+   emb_lr                 fit     1.4s  within_pooled F1 0.953  ext_PhishFuzzer_ F1 0.814  ext_PhishFuzzer_ F1 0.755  ext_hf_drorrabin F1 0.624  ext_hf_jmmrcp_ib F1 0.905  ext_kaggle_greco F1 0.666  ext_mendeley_spa F1 0.669  ext_modern_excl_ F1 0.871  ext_modern_all F1 0.863
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6870.39it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07920427119205706, 'val_logloss': 0.07015698227633828, 'val_acc': 0.9745825077837532}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013955168294177856, 'val_logloss': 0.05764846228660617, 'val_acc': 0.9840928389470704}
+   transformer            fit  1793.9s  within_pooled F1 0.990  ext_PhishFuzzer_ F1 0.830  ext_PhishFuzzer_ F1 0.863  ext_hf_drorrabin F1 0.642  ext_hf_jmmrcp_ib F1 0.893  ext_kaggle_greco F1 0.684  ext_mendeley_spa F1 0.704  ext_modern_excl_ F1 0.898  ext_modern_all F1 0.889
+   PACEX_full             fit   786.8s  within_pooled F1 0.987  ext_PhishFuzzer_ F1 0.926  ext_PhishFuzzer_ F1 0.919  ext_hf_drorrabin F1 0.417  ext_hf_jmmrcp_ib F1 0.950  ext_kaggle_greco F1 0.663  ext_mendeley_spa F1 0.699  ext_modern_excl_ F1 0.917  ext_modern_all F1 0.907
+   PACEX2                 fit   445.9s  within_pooled F1 0.989  ext_PhishFuzzer_ F1 0.862  ext_PhishFuzzer_ F1 0.830  ext_hf_drorrabin F1 0.620  ext_hf_jmmrcp_ib F1 0.961  ext_kaggle_greco F1 0.666  ext_mendeley_spa F1 0.699  ext_modern_excl_ F1 0.911  ext_modern_all F1 0.902
+   PACEX2_ID              fit   259.8s  within_pooled F1 0.990  ext_PhishFuzzer_ F1 0.859  ext_PhishFuzzer_ F1 0.831  ext_hf_drorrabin F1 0.508  ext_hf_jmmrcp_ib F1 0.955  ext_kaggle_greco F1 0.659  ext_mendeley_spa F1 0.702  ext_modern_excl_ F1 0.905  ext_modern_all F1 0.896
+[22:33:09] fused fused s3407: train 125411 val 20089 tests [('zenodo_locked_test', 39754), ('modern_PhishFuzzer_LLM', 4350), ('modern_PhishFuzzer_human', 725), ('modern_kaggle_greco_human_llm', 994), ('modern_mendeley_spaphish', 809), ('modern_excl_spaphish', 13238), ('modern_all', 14047)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     1.1s  zenodo_locked_te F1 0.973  modern_PhishFuzz F1 0.955  modern_PhishFuzz F1 0.909  modern_kaggle_gr F1 0.684  modern_mendeley_ F1 0.878  modern_excl_spap F1 0.955  modern_all F1 0.950
+   logreg                 fit    15.4s  zenodo_locked_te F1 0.983  modern_PhishFuzz F1 0.968  modern_PhishFuzz F1 0.951  modern_kaggle_gr F1 0.937  modern_mendeley_ F1 0.808  modern_excl_spap F1 0.980  modern_all F1 0.972
+   linsvm                 fit    21.9s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.968  modern_PhishFuzz F1 0.948  modern_kaggle_gr F1 0.957  modern_mendeley_ F1 0.904  modern_excl_spap F1 0.981  modern_all F1 0.977
+   tfidf_word             fit    72.1s  zenodo_locked_te F1 0.975  modern_PhishFuzz F1 0.970  modern_PhishFuzz F1 0.948  modern_kaggle_gr F1 0.946  modern_mendeley_ F1 0.873  modern_excl_spap F1 0.980  modern_all F1 0.975
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    25.3s  zenodo_locked_te F1 0.983  modern_PhishFuzz F1 0.973  modern_PhishFuzz F1 0.963  modern_kaggle_gr F1 0.941  modern_mendeley_ F1 0.436  modern_excl_spap F1 0.982  modern_all F1 0.963
+   rf                     fit   165.3s  zenodo_locked_te F1 0.972  modern_PhishFuzz F1 0.964  modern_PhishFuzz F1 0.959  modern_kaggle_gr F1 0.941  modern_mendeley_ F1 0.300  modern_excl_spap F1 0.978  modern_all F1 0.956
+   mlp                    fit    56.4s  zenodo_locked_te F1 0.982  modern_PhishFuzz F1 0.974  modern_PhishFuzz F1 0.973  modern_kaggle_gr F1 0.932  modern_mendeley_ F1 0.766  modern_excl_spap F1 0.983  modern_all F1 0.973
+   emb_lr                 fit     1.2s  zenodo_locked_te F1 0.951  modern_PhishFuzz F1 0.892  modern_PhishFuzz F1 0.817  modern_kaggle_gr F1 0.666  modern_mendeley_ F1 0.788  modern_excl_spap F1 0.920  modern_all F1 0.913
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6610.93it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08329800938575907, 'val_logloss': 0.06493146529220445, 'val_acc': 0.9788441435611529}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.017154279362869982, 'val_logloss': 0.06490351508906675, 'val_acc': 0.9850166757927223}
+   transformer            fit  2318.7s  zenodo_locked_te F1 0.988  modern_PhishFuzz F1 0.972  modern_PhishFuzz F1 0.963  modern_kaggle_gr F1 0.987  modern_mendeley_ F1 0.774  modern_excl_spap F1 0.984  modern_all F1 0.975
+   PACEX_full             fit  1120.1s  zenodo_locked_te F1 0.984  modern_PhishFuzz F1 0.973  modern_PhishFuzz F1 0.960  modern_kaggle_gr F1 0.915  modern_mendeley_ F1 0.706  modern_excl_spap F1 0.981  modern_all F1 0.969
+   PACEX2                 fit   619.6s  zenodo_locked_te F1 0.987  modern_PhishFuzz F1 0.976  modern_PhishFuzz F1 0.964  modern_kaggle_gr F1 0.975  modern_mendeley_ F1 0.871  modern_excl_spap F1 0.986  modern_all F1 0.980
+   PACEX2_ID              fit   362.1s  zenodo_locked_te F1 0.988  modern_PhishFuzz F1 0.976  modern_PhishFuzz F1 0.962  modern_kaggle_gr F1 0.969  modern_mendeley_ F1 0.887  modern_excl_spap F1 0.985  modern_all F1 0.980
+   PACEX2_plus_CAP        fit   553.9s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.972  modern_PhishFuzz F1 0.954  modern_kaggle_gr F1 0.967  modern_mendeley_ F1 0.861  modern_excl_spap F1 0.983  modern_all F1 0.977
+   PACEX2_wo_CBR          fit   559.9s  zenodo_locked_te F1 0.987  modern_PhishFuzz F1 0.970  modern_PhishFuzz F1 0.953  modern_kaggle_gr F1 0.964  modern_mendeley_ F1 0.900  modern_excl_spap F1 0.983  modern_all F1 0.978
+   PACEX2_wo_SCV          fit   577.5s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.973  modern_PhishFuzz F1 0.953  modern_kaggle_gr F1 0.975  modern_mendeley_ F1 0.869  modern_excl_spap F1 0.984  modern_all F1 0.978
+   PACEX2_wo_EMB          fit   594.5s  zenodo_locked_te F1 0.986  modern_PhishFuzz F1 0.978  modern_PhishFuzz F1 0.966  modern_kaggle_gr F1 0.982  modern_mendeley_ F1 0.876  modern_excl_spap F1 0.987  modern_all F1 0.981
+   PACEX2_loco_stack      fit   486.7s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.974  modern_PhishFuzz F1 0.960  modern_kaggle_gr F1 0.968  modern_mendeley_ F1 0.834  modern_excl_spap F1 0.985  modern_all F1 0.977
+   PACEX2_random_stack    fit   392.9s  zenodo_locked_te F1 0.988  modern_PhishFuzz F1 0.980  modern_PhishFuzz F1 0.967  modern_kaggle_gr F1 0.981  modern_mendeley_ F1 0.882  modern_excl_spap F1 0.988  modern_all F1 0.983
+   PACEX2_novelty_maha    fit   501.1s  zenodo_locked_te F1 0.987  modern_PhishFuzz F1 0.978  modern_PhishFuzz F1 0.967  modern_kaggle_gr F1 0.973  modern_mendeley_ F1 0.858  modern_excl_spap F1 0.987  modern_all F1 0.980
+   PACEX2_mean_fusion     fit   236.3s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.973  modern_PhishFuzz F1 0.955  modern_kaggle_gr F1 0.954  modern_mendeley_ F1 0.867  modern_excl_spap F1 0.984  modern_all F1 0.978
+[01:55:51] fused fused s777: train 125442 val 20795 tests [('zenodo_locked_test', 39754), ('modern_PhishFuzzer_LLM', 4350), ('modern_PhishFuzzer_human', 725), ('modern_kaggle_greco_human_llm', 994), ('modern_mendeley_spaphish', 810), ('modern_excl_spaphish', 13240), ('modern_all', 14050)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     1.2s  zenodo_locked_te F1 0.973  modern_PhishFuzz F1 0.955  modern_PhishFuzz F1 0.912  modern_kaggle_gr F1 0.670  modern_mendeley_ F1 0.877  modern_excl_spap F1 0.954  modern_all F1 0.949
+   logreg                 fit    21.1s  zenodo_locked_te F1 0.984  modern_PhishFuzz F1 0.964  modern_PhishFuzz F1 0.954  modern_kaggle_gr F1 0.954  modern_mendeley_ F1 0.880  modern_excl_spap F1 0.980  modern_all F1 0.975
+   linsvm                 fit    21.4s  zenodo_locked_te F1 0.986  modern_PhishFuzz F1 0.966  modern_PhishFuzz F1 0.952  modern_kaggle_gr F1 0.965  modern_mendeley_ F1 0.898  modern_excl_spap F1 0.980  modern_all F1 0.976
+   tfidf_word             fit    69.2s  zenodo_locked_te F1 0.978  modern_PhishFuzz F1 0.961  modern_PhishFuzz F1 0.935  modern_kaggle_gr F1 0.935  modern_mendeley_ F1 0.906  modern_excl_spap F1 0.973  modern_all F1 0.969
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    26.4s  zenodo_locked_te F1 0.983  modern_PhishFuzz F1 0.970  modern_PhishFuzz F1 0.963  modern_kaggle_gr F1 0.946  modern_mendeley_ F1 0.581  modern_excl_spap F1 0.981  modern_all F1 0.965
+   rf                     fit   165.5s  zenodo_locked_te F1 0.972  modern_PhishFuzz F1 0.959  modern_PhishFuzz F1 0.952  modern_kaggle_gr F1 0.927  modern_mendeley_ F1 0.425  modern_excl_spap F1 0.974  modern_all F1 0.955
+   mlp                    fit    58.1s  zenodo_locked_te F1 0.983  modern_PhishFuzz F1 0.971  modern_PhishFuzz F1 0.966  modern_kaggle_gr F1 0.948  modern_mendeley_ F1 0.433  modern_excl_spap F1 0.982  modern_all F1 0.962
+   emb_lr                 fit     1.3s  zenodo_locked_te F1 0.951  modern_PhishFuzz F1 0.908  modern_PhishFuzz F1 0.818  modern_kaggle_gr F1 0.672  modern_mendeley_ F1 0.806  modern_excl_spap F1 0.923  modern_all F1 0.916
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6249.34it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08166289780713398, 'val_logloss': 0.10318567197644955, 'val_acc': 0.9665304159653763}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.017050867529958408, 'val_logloss': 0.08602147949061699, 'val_acc': 0.9705217600384708}
+   transformer            fit  2333.4s  zenodo_locked_te F1 0.987  modern_PhishFuzz F1 0.970  modern_PhishFuzz F1 0.949  modern_kaggle_gr F1 0.978  modern_mendeley_ F1 0.773  modern_excl_spap F1 0.983  modern_all F1 0.973
+   PACEX_full             fit  1091.3s  zenodo_locked_te F1 0.984  modern_PhishFuzz F1 0.965  modern_PhishFuzz F1 0.955  modern_kaggle_gr F1 0.946  modern_mendeley_ F1 0.867  modern_excl_spap F1 0.979  modern_all F1 0.973
+   PACEX2                 fit   632.8s  zenodo_locked_te F1 0.986  modern_PhishFuzz F1 0.974  modern_PhishFuzz F1 0.957  modern_kaggle_gr F1 0.984  modern_mendeley_ F1 0.863  modern_excl_spap F1 0.985  modern_all F1 0.979
+   PACEX2_ID              fit   367.5s  zenodo_locked_te F1 0.989  modern_PhishFuzz F1 0.971  modern_PhishFuzz F1 0.961  modern_kaggle_gr F1 0.979  modern_mendeley_ F1 0.871  modern_excl_spap F1 0.984  modern_all F1 0.978
+[03:57:08] fused fused s1234: train 125399 val 21137 tests [('zenodo_locked_test', 39754), ('modern_PhishFuzzer_LLM', 4350), ('modern_PhishFuzzer_human', 725), ('modern_kaggle_greco_human_llm', 994), ('modern_mendeley_spaphish', 808), ('modern_excl_spaphish', 13239), ('modern_all', 14047)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     1.2s  zenodo_locked_te F1 0.974  modern_PhishFuzz F1 0.958  modern_PhishFuzz F1 0.917  modern_kaggle_gr F1 0.705  modern_mendeley_ F1 0.882  modern_excl_spap F1 0.957  modern_all F1 0.953
+   logreg                 fit    17.2s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.967  modern_PhishFuzz F1 0.951  modern_kaggle_gr F1 0.951  modern_mendeley_ F1 0.850  modern_excl_spap F1 0.980  modern_all F1 0.974
+   linsvm                 fit    20.9s  zenodo_locked_te F1 0.987  modern_PhishFuzz F1 0.971  modern_PhishFuzz F1 0.956  modern_kaggle_gr F1 0.972  modern_mendeley_ F1 0.896  modern_excl_spap F1 0.983  modern_all F1 0.978
+   tfidf_word             fit    66.4s  zenodo_locked_te F1 0.980  modern_PhishFuzz F1 0.967  modern_PhishFuzz F1 0.944  modern_kaggle_gr F1 0.936  modern_mendeley_ F1 0.914  modern_excl_spap F1 0.978  modern_all F1 0.974
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    26.8s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.971  modern_PhishFuzz F1 0.960  modern_kaggle_gr F1 0.932  modern_mendeley_ F1 0.601  modern_excl_spap F1 0.981  modern_all F1 0.966
+   rf                     fit   162.4s  zenodo_locked_te F1 0.976  modern_PhishFuzz F1 0.962  modern_PhishFuzz F1 0.942  modern_kaggle_gr F1 0.926  modern_mendeley_ F1 0.419  modern_excl_spap F1 0.976  modern_all F1 0.957
+   mlp                    fit    96.5s  zenodo_locked_te F1 0.985  modern_PhishFuzz F1 0.972  modern_PhishFuzz F1 0.968  modern_kaggle_gr F1 0.962  modern_mendeley_ F1 0.489  modern_excl_spap F1 0.984  modern_all F1 0.966
+   emb_lr                 fit     3.1s  zenodo_locked_te F1 0.953  modern_PhishFuzz F1 0.899  modern_PhishFuzz F1 0.806  modern_kaggle_gr F1 0.682  modern_mendeley_ F1 0.782  modern_excl_spap F1 0.924  modern_all F1 0.916
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6283.79it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08136603794276019, 'val_logloss': 0.08314376982254545, 'val_acc': 0.9702417561621801}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.017066769567456848, 'val_logloss': 0.07461681126546602, 'val_acc': 0.9820693570516157}
+   transformer            fit  2285.9s  zenodo_locked_te F1 0.989  modern_PhishFuzz F1 0.968  modern_PhishFuzz F1 0.957  modern_kaggle_gr F1 0.986  modern_mendeley_ F1 0.784  modern_excl_spap F1 0.980  modern_all F1 0.970
+   PACEX_full             fit  1000.0s  zenodo_locked_te F1 0.986  modern_PhishFuzz F1 0.967  modern_PhishFuzz F1 0.954  modern_kaggle_gr F1 0.953  modern_mendeley_ F1 0.745  modern_excl_spap F1 0.980  modern_all F1 0.970
+   PACEX2                 fit   585.4s  zenodo_locked_te F1 0.986  modern_PhishFuzz F1 0.975  modern_PhishFuzz F1 0.959  modern_kaggle_gr F1 0.983  modern_mendeley_ F1 0.876  modern_excl_spap F1 0.986  modern_all F1 0.980
+   PACEX2_ID              fit   343.1s  zenodo_locked_te F1 0.989  modern_PhishFuzz F1 0.974  modern_PhishFuzz F1 0.962  modern_kaggle_gr F1 0.978  modern_mendeley_ F1 0.875  modern_excl_spap F1 0.985  modern_all F1 0.980
+[06:05:22] loco loco__CEAS_08 s3407: train 100000 val 14556 tests [('loco__CEAS_08', 36006)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__CEAS_08 F1 0.924
+   logreg                 fit    15.1s  loco__CEAS_08 F1 0.922
+   linsvm                 fit    16.8s  loco__CEAS_08 F1 0.921
+   tfidf_word             fit    56.9s  loco__CEAS_08 F1 0.930
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.7s  loco__CEAS_08 F1 0.932
+   rf                     fit   127.9s  loco__CEAS_08 F1 0.919
+   mlp                    fit    37.0s  loco__CEAS_08 F1 0.928
+   emb_lr                 fit     2.3s  loco__CEAS_08 F1 0.902
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6380.53it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07568171857659704, 'val_logloss': 0.044441814245330766, 'val_acc': 0.9844050563341578}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013872869652668015, 'val_logloss': 0.05309863851581058, 'val_acc': 0.9879087661445453} (early stop)
+   transformer            fit  1821.6s  loco__CEAS_08 F1 0.961
+   PACEX_full             fit   790.4s  loco__CEAS_08 F1 0.925
+   PACEX2                 fit   454.7s  loco__CEAS_08 F1 0.930
+   PACEX2_ID              fit   270.5s  loco__CEAS_08 F1 0.928
+   PACEX2_plus_CAP        fit   426.0s  loco__CEAS_08 F1 0.963
+   PACEX2_wo_CBR          fit   427.9s  loco__CEAS_08 F1 0.928
+   PACEX2_wo_SCV          fit   429.9s  loco__CEAS_08 F1 0.921
+   PACEX2_wo_EMB          fit   446.1s  loco__CEAS_08 F1 0.929
+   PACEX2_loco_stack      fit   373.6s  loco__CEAS_08 F1 0.927
+   PACEX2_random_stack    fit   297.4s  loco__CEAS_08 F1 0.926
+   PACEX2_novelty_maha    fit   388.6s  loco__CEAS_08 F1 0.927
+   PACEX2_mean_fusion     fit   186.4s  loco__CEAS_08 F1 0.944
+[08:23:45] loco loco__Enron s3407: train 100000 val 13492 tests [('loco__Enron', 29423)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__Enron F1 0.960
+   logreg                 fit    22.5s  loco__Enron F1 0.979
+   linsvm                 fit    16.6s  loco__Enron F1 0.977
+   tfidf_word             fit    51.3s  loco__Enron F1 0.968
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    21.5s  loco__Enron F1 0.963
+   rf                     fit   125.3s  loco__Enron F1 0.940
+   mlp                    fit    44.7s  loco__Enron F1 0.962
+   emb_lr                 fit     1.8s  loco__Enron F1 0.939
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4843.08it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07892140359865502, 'val_logloss': 0.03818893788866235, 'val_acc': 0.9885858286391936}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014046062565119937, 'val_logloss': 0.04416657339799396, 'val_acc': 0.9901423065520308} (early stop)
+   transformer            fit  1773.4s  loco__Enron F1 0.976
+   PACEX_full             fit   786.1s  loco__Enron F1 0.976
+   PACEX2                 fit   447.2s  loco__Enron F1 0.975
+   PACEX2_ID              fit   262.2s  loco__Enron F1 0.972
+   PACEX2_plus_CAP        fit   417.8s  loco__Enron F1 0.967
+   PACEX2_wo_CBR          fit   415.3s  loco__Enron F1 0.970
+   PACEX2_wo_SCV          fit   422.5s  loco__Enron F1 0.979
+   PACEX2_wo_EMB          fit   436.7s  loco__Enron F1 0.975
+   PACEX2_loco_stack      fit   360.0s  loco__Enron F1 0.969
+   PACEX2_random_stack    fit   283.6s  loco__Enron F1 0.975
+   PACEX2_novelty_maha    fit   385.6s  loco__Enron F1 0.977
+   PACEX2_mean_fusion     fit   169.9s  loco__Enron F1 0.973
+[10:36:47] loco loco__Ling s3407: train 100000 val 16360 tests [('loco__Ling', 2859)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__Ling F1 0.885
+   logreg                 fit    11.6s  loco__Ling F1 0.853
+   linsvm                 fit    15.9s  loco__Ling F1 0.820
+   tfidf_word             fit    51.2s  loco__Ling F1 0.881
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    21.2s  loco__Ling F1 0.740
+   rf                     fit   122.2s  loco__Ling F1 0.785
+   mlp                    fit    75.7s  loco__Ling F1 0.788
+   emb_lr                 fit     1.0s  loco__Ling F1 0.759
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5913.38it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.0759008705643192, 'val_logloss': 0.0611839663248096, 'val_acc': 0.9814180929095354}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013956530452934093, 'val_logloss': 0.06651261821539142, 'val_acc': 0.9834963325183375} (early stop)
+   transformer            fit  1761.7s  loco__Ling F1 0.922
+   PACEX_full             fit   766.1s  loco__Ling F1 0.843
+   PACEX2                 fit   458.4s  loco__Ling F1 0.923
+   PACEX2_ID              fit   270.7s  loco__Ling F1 0.892
+   PACEX2_plus_CAP        fit   402.6s  loco__Ling F1 0.923
+   PACEX2_wo_CBR          fit   418.7s  loco__Ling F1 0.911
+   PACEX2_wo_SCV          fit   428.8s  loco__Ling F1 0.908
+   PACEX2_wo_EMB          fit   448.0s  loco__Ling F1 0.910
+   PACEX2_loco_stack      fit   360.9s  loco__Ling F1 0.879
+   PACEX2_random_stack    fit   293.4s  loco__Ling F1 0.898
+   PACEX2_novelty_maha    fit   386.6s  loco__Ling F1 0.901
+   PACEX2_mean_fusion     fit   173.2s  loco__Ling F1 0.937
+[12:39:35] loco loco__SpamAssasin s3407: train 100001 val 16222 tests [('loco__SpamAssasin', 5769)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__SpamAssasi F1 0.849
+   logreg                 fit    21.0s  loco__SpamAssasi F1 0.839
+   linsvm                 fit    16.4s  loco__SpamAssasi F1 0.854
+   tfidf_word             fit    51.5s  loco__SpamAssasi F1 0.833
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.7s  loco__SpamAssasi F1 0.797
+   rf                     fit   126.4s  loco__SpamAssasi F1 0.758
+   mlp                    fit    70.8s  loco__SpamAssasi F1 0.807
+   emb_lr                 fit     1.4s  loco__SpamAssasi F1 0.765
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6204.04it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07679606251545724, 'val_logloss': 0.0629567846264276, 'val_acc': 0.9834792257428184}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.012782588398701614, 'val_logloss': 0.049226572097222074, 'val_acc': 0.9870546171865368}
+   transformer            fit  1753.7s  loco__SpamAssasi F1 0.870
+   PACEX_full             fit   790.8s  loco__SpamAssasi F1 0.811
+   PACEX2                 fit   441.4s  loco__SpamAssasi F1 0.867
+   PACEX2_ID              fit   274.4s  loco__SpamAssasi F1 0.838
+   PACEX2_plus_CAP        fit   400.0s  loco__SpamAssasi F1 0.887
+   PACEX2_wo_CBR          fit   437.4s  loco__SpamAssasi F1 0.862
+   PACEX2_wo_SCV          fit   414.3s  loco__SpamAssasi F1 0.874
+   PACEX2_wo_EMB          fit   431.7s  loco__SpamAssasi F1 0.860
+   PACEX2_loco_stack      fit   371.9s  loco__SpamAssasi F1 0.864
+   PACEX2_random_stack    fit   276.0s  loco__SpamAssasi F1 0.838
+   PACEX2_novelty_maha    fit   369.6s  loco__SpamAssasi F1 0.864
+   PACEX2_mean_fusion     fit   173.5s  loco__SpamAssasi F1 0.848
+[14:43:30] loco loco__TREC_05 s3407: train 100000 val 11430 tests [('loco__TREC_05', 54918)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__TREC_05 F1 0.947
+   logreg                 fit    13.5s  loco__TREC_05 F1 0.939
+   linsvm                 fit    15.6s  loco__TREC_05 F1 0.942
+   tfidf_word             fit    52.2s  loco__TREC_05 F1 0.927
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.1s  loco__TREC_05 F1 0.923
+   rf                     fit   124.3s  loco__TREC_05 F1 0.892
+   mlp                    fit    57.5s  loco__TREC_05 F1 0.931
+   emb_lr                 fit     1.8s  loco__TREC_05 F1 0.883
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6793.83it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07250467285102233, 'val_logloss': 0.04736652492459303, 'val_acc': 0.9832895888013998}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.011888389679722023, 'val_logloss': 0.0367441571652756, 'val_acc': 0.9909886264216973}
+   transformer            fit  1741.1s  loco__TREC_05 F1 0.927
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6687.20it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5872.70it/s]
+embeddings: sentence-transformers/all-MiniLM-L6-v2 on cuda
+[16:44:33] loco loco__TREC_05 s3407: train 100000 val 11430 tests [('loco__TREC_05', 54918)] -> ['PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   PACEX_full             fit   791.6s  loco__TREC_05 F1 0.941
+   PACEX2                 fit   451.3s  loco__TREC_05 F1 0.947
+   PACEX2_ID              fit   266.8s  loco__TREC_05 F1 0.939
+   PACEX2_plus_CAP        fit   394.0s  loco__TREC_05 F1 0.945
+   PACEX2_wo_CBR          fit   417.0s  loco__TREC_05 F1 0.945
+   PACEX2_wo_SCV          fit   420.5s  loco__TREC_05 F1 0.947
+   PACEX2_wo_EMB          fit   433.3s  loco__TREC_05 F1 0.947
+   PACEX2_loco_stack      fit   350.1s  loco__TREC_05 F1 0.932
+   PACEX2_random_stack    fit   277.1s  loco__TREC_05 F1 0.940
+   PACEX2_novelty_maha    fit   378.3s  loco__TREC_05 F1 0.943
+   PACEX2_mean_fusion     fit   163.0s  loco__TREC_05 F1 0.944
+[18:31:37] loco loco__TREC_06 s3407: train 100000 val 15373 tests [('loco__TREC_06', 16332)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__TREC_06 F1 0.937
+   logreg                 fit    14.6s  loco__TREC_06 F1 0.917
+   linsvm                 fit    16.1s  loco__TREC_06 F1 0.925
+   tfidf_word             fit    52.1s  loco__TREC_06 F1 0.890
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.9s  loco__TREC_06 F1 0.881
+   rf                     fit   126.2s  loco__TREC_06 F1 0.884
+   mlp                    fit    55.7s  loco__TREC_06 F1 0.880
+   emb_lr                 fit     0.9s  loco__TREC_06 F1 0.806
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 7202.13it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07628014162017498, 'val_logloss': 0.06273646681617952, 'val_acc': 0.9819813959539452}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.012964571271091699, 'val_logloss': 0.06167084203782515, 'val_acc': 0.9865348337995187}
+   transformer            fit  1696.0s  loco__TREC_06 F1 0.949
+   PACEX_full             fit   773.6s  loco__TREC_06 F1 0.918
+   PACEX2                 fit   430.5s  loco__TREC_06 F1 0.946
+   PACEX2_ID              fit   291.6s  loco__TREC_06 F1 0.907
+   PACEX2_plus_CAP        fit   396.6s  loco__TREC_06 F1 0.937
+   PACEX2_wo_CBR          fit   458.5s  loco__TREC_06 F1 0.946
+   PACEX2_wo_SCV          fit   404.7s  loco__TREC_06 F1 0.943
+   PACEX2_wo_EMB          fit   425.0s  loco__TREC_06 F1 0.940
+   PACEX2_loco_stack      fit   358.4s  loco__TREC_06 F1 0.936
+   PACEX2_random_stack    fit   276.0s  loco__TREC_06 F1 0.916
+   PACEX2_novelty_maha    fit   362.4s  loco__TREC_06 F1 0.939
+   PACEX2_mean_fusion     fit   176.2s  loco__TREC_06 F1 0.922
+[20:37:37] loco loco__TREC_07 s3407: train 101982 val 12589 tests [('loco__TREC_07', 53312)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID', 'PACEX2_plus_CAP', 'PACEX2_wo_CBR', 'PACEX2_wo_SCV', 'PACEX2_wo_EMB', 'PACEX2_loco_stack', 'PACEX2_random_stack', 'PACEX2_novelty_maha', 'PACEX2_mean_fusion']
+   mnb                    fit     0.9s  loco__TREC_07 F1 0.922
+   logreg                 fit    12.1s  loco__TREC_07 F1 0.930
+   linsvm                 fit    15.1s  loco__TREC_07 F1 0.928
+   tfidf_word             fit    54.1s  loco__TREC_07 F1 0.918
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.0s  loco__TREC_07 F1 0.939
+   rf                     fit   130.8s  loco__TREC_07 F1 0.905
+   mlp                    fit    51.6s  loco__TREC_07 F1 0.923
+   emb_lr                 fit     1.0s  loco__TREC_07 F1 0.922
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5138.25it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07600387799183371, 'val_logloss': 0.06041369356221367, 'val_acc': 0.9803796965604893}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014609287825805058, 'val_logloss': 0.05912657921165698, 'val_acc': 0.985145762173326}
+   transformer            fit  1715.4s  loco__TREC_07 F1 0.950
+   PACEX_full             fit   794.1s  loco__TREC_07 F1 0.939
+   PACEX2                 fit   406.0s  loco__TREC_07 F1 0.932
+   PACEX2_ID              fit   250.2s  loco__TREC_07 F1 0.934
+   PACEX2_plus_CAP        fit   396.2s  loco__TREC_07 F1 0.943
+   PACEX2_wo_CBR          fit   387.8s  loco__TREC_07 F1 0.932
+   PACEX2_wo_SCV          fit   375.0s  loco__TREC_07 F1 0.929
+   PACEX2_wo_EMB          fit   388.1s  loco__TREC_07 F1 0.928
+   PACEX2_loco_stack      fit   325.3s  loco__TREC_07 F1 0.936
+   PACEX2_random_stack    fit   257.3s  loco__TREC_07 F1 0.935
+   PACEX2_novelty_maha    fit   334.5s  loco__TREC_07 F1 0.933
+   PACEX2_mean_fusion     fit   158.3s  loco__TREC_07 F1 0.937
+[23:00:38] temporal temporal s3407: train 100001 val 11880 tests [('temporal', 33713)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     0.9s  temporal F1 0.909
+   logreg                 fit    11.0s  temporal F1 0.916
+   linsvm                 fit    17.4s  temporal F1 0.920
+   tfidf_word             fit    57.5s  temporal F1 0.915
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.4s  temporal F1 0.919
+   rf                     fit   127.1s  temporal F1 0.906
+   mlp                    fit   102.8s  temporal F1 0.920
+   emb_lr                 fit     1.0s  temporal F1 0.893
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4799.58it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07533215576789258, 'val_logloss': 0.05563980825077568, 'val_acc': 0.982912457912458}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.015007556846680696, 'val_logloss': 0.056285744830582414, 'val_acc': 0.9865319865319865} (early stop)
+   transformer            fit  1759.0s  temporal F1 0.923
+   PACEX_full             fit   855.4s  temporal F1 0.921
+   PACEX2                 fit   445.6s  temporal F1 0.928
+   PACEX2_ID              fit   276.1s  temporal F1 0.924
+[00:23:55] campaign_holdout campaign_holdout s3407: train 100000 val 15774 tests [('campaign_holdout', 38027)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     0.9s  campaign_holdout F1 0.972
+   logreg                 fit     9.8s  campaign_holdout F1 0.963
+   linsvm                 fit    15.9s  campaign_holdout F1 0.958
+   tfidf_word             fit    56.1s  campaign_holdout F1 0.955
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.1s  campaign_holdout F1 0.971
+   rf                     fit   129.2s  campaign_holdout F1 0.952
+   mlp                    fit    57.5s  campaign_holdout F1 0.954
+   emb_lr                 fit     1.3s  campaign_holdout F1 0.937
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6478.99it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.08038083182974719, 'val_logloss': 0.04669440328996827, 'val_acc': 0.9829466210219349}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.014529300672723912, 'val_logloss': 0.051972736736706625, 'val_acc': 0.9857360213008749} (early stop)
+   transformer            fit  1721.7s  campaign_holdout F1 0.962
+   PACEX_full             fit   814.2s  campaign_holdout F1 0.956
+   PACEX2                 fit   442.6s  campaign_holdout F1 0.959
+   PACEX2_ID              fit   262.3s  campaign_holdout F1 0.958
+[01:50:18] loto loto__Nazario s3407: train 100000 val 17335 tests [('loto__Nazario', 5618)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     0.9s  loto__Nazario F1 0.494
+   logreg                 fit    16.7s  loto__Nazario F1 0.682
+   linsvm                 fit    16.5s  loto__Nazario F1 0.688
+   tfidf_word             fit    60.6s  loto__Nazario F1 0.667
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    21.2s  loto__Nazario F1 0.694
+   rf                     fit   122.7s  loto__Nazario F1 0.701
+   mlp                    fit    86.8s  loto__Nazario F1 0.663
+   emb_lr                 fit     1.1s  loto__Nazario F1 0.645
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6061.83it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.0749342544029653, 'val_logloss': 0.03970802489445533, 'val_acc': 0.9876550331698876}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.012984831506381743, 'val_logloss': 0.04159338608103264, 'val_acc': 0.9897317565618691} (early stop)
+   transformer            fit  1717.0s  loto__Nazario F1 0.781
+   PACEX_full             fit   787.7s  loto__Nazario F1 0.694
+   PACEX2                 fit   472.6s  loto__Nazario F1 0.747
+   PACEX2_ID              fit   272.2s  loto__Nazario F1 0.661
+[03:04:34] loto loto__Nigerian_Fraud s3407: train 100000 val 15471 tests [('loto__Nigerian_Fraud', 18755)] -> ['mnb', 'logreg', 'linsvm', 'tfidf_word', 'gbm', 'rf', 'mlp', 'emb_lr', 'transformer', 'PACEX_full', 'PACEX2', 'PACEX2_ID']
+   mnb                    fit     0.9s  loto__Nigerian_F F1 0.935
+   logreg                 fit    13.3s  loto__Nigerian_F F1 0.945
+   linsvm                 fit    15.9s  loto__Nigerian_F F1 0.937
+   tfidf_word             fit    54.3s  loto__Nigerian_F F1 0.927
+/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+   gbm                    fit    22.8s  loto__Nigerian_F F1 0.908
+   rf                     fit   124.1s  loto__Nigerian_F F1 0.911
+   mlp                    fit    93.3s  loto__Nigerian_F F1 0.916
+   emb_lr                 fit     1.4s  loto__Nigerian_F F1 0.871
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4143.59it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+      distilbert-base-uncased epoch 1: {'epoch': 1, 'train_loss': 0.07643048824160825, 'val_logloss': 0.05548359448363357, 'val_acc': 0.9848749272833043}
+      distilbert-base-uncased epoch 2: {'epoch': 2, 'train_loss': 0.013199873646821361, 'val_logloss': 0.07452417826836415, 'val_acc': 0.9801564216921983} (early stop)
+   transformer            fit  1717.3s  loto__Nigerian_F F1 0.957
+   PACEX_full             fit   805.5s  loto__Nigerian_F F1 0.929
+   PACEX2                 fit   468.0s  loto__Nigerian_F F1 0.961
+   PACEX2_ID              fit   287.7s  loto__Nigerian_F F1 0.961
+complete

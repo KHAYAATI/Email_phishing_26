@@ -1,0 +1,13 @@
+test,model,AURC_mean,AURC_sd
+FUSED locked test,PACEX2,0.00064,3e-05
+FUSED locked test,transformer,0.00055,9e-05
+FUSED locked test,linsvm,0.00079,7e-05
+FUSED locked test,logreg,0.00083,2e-05
+FUSED modern test,PACEX2,0.00133,8e-05
+FUSED modern test,transformer,0.0032,0.00034
+FUSED modern test,linsvm,0.00346,0.00028
+FUSED modern test,logreg,0.00226,0.00022
+"Legacy-trained, modern test",PACEX2,0.01207,0.00349
+"Legacy-trained, modern test",transformer,0.01321,0.00741
+"Legacy-trained, modern test",linsvm,0.02883,0.00835
+"Legacy-trained, modern test",logreg,0.02336,0.00087

@@ -1,0 +1,13 @@
+
+=== github_phishing_pot
+   -> OK  (20 files)  
+
+=== github_phishfuzzer
+   -> OK  (84 files)  
+
+Summary:
+  github_phishing_pot        OK             20 files
+  github_phishfuzzer         OK             84 files
+report -> D:\KHAYATI26_Vishing\EMAIL_Full_version\PHISHGUARD-X\data\manifests\download_report.json
+Next: python run_all.py --phases C D   (provenance + complete leakage audit)
+      python tools/ingest_github.py   (parse + audit the GitHub sources against the development pool)

@@ -1,0 +1,62 @@
+{
+ "sources": [
+  {
+   "name": "phishing_pot",
+   "url": "https://github.com/rf-peixoto/phishing_pot.git",
+   "commit": "manual download (files dated 2026-12-20)",
+   "path": "/content/PHISHGUARD-X/data/raw/github/github_phishing_pot",
+   "n_files": 12864
+  },
+  {
+   "name": "PhishFuzzer",
+   "url": "https://github.com/DataPhish/PhishFuzzer.git",
+   "commit": "manual download (files dated 2026-12-20)",
+   "path": "/content/PHISHGUARD-X/data/raw/github/github_phishfuzzer",
+   "n_files": 18
+  }
+ ],
+ "counts": {
+  "PhishFuzzer_LLM": {
+   "raw": 19800,
+   "dup_within_source": 0,
+   "overlap_zenodo": 12,
+   "dup_zenodo_exact": 0,
+   "seed_in_development": 11094,
+   "usable": 8706,
+   "usable_by_class": {
+    "spam": 6150,
+    "phishing": 1920,
+    "legitimate": 636
+   }
+  },
+  "PhishFuzzer_human": {
+   "raw": 3300,
+   "dup_within_source": 51,
+   "overlap_zenodo": 1804,
+   "dup_zenodo_exact": 671,
+   "seed_in_development": 0,
+   "usable": 1450,
+   "usable_by_class": {
+    "spam": 1025,
+    "phishing": 319,
+    "legitimate": 106
+   }
+  },
+  "PhishingPot": {
+   "raw": 12864,
+   "dup_within_source": 1230,
+   "overlap_zenodo": 7,
+   "dup_zenodo_exact": 7,
+   "seed_in_development": 0,
+   "usable": 11559,
+   "usable_by_class": {
+    "phishing": 11559
+   }
+  }
+ },
+ "licence": {
+  "PhishingPot": "CC BY-NC 4.0",
+  "PhishFuzzer_human": "CC BY-NC 4.0 (seeds from third-party corpora keep their terms)",
+  "PhishFuzzer_LLM": "CC BY-NC 4.0"
+ }
+}

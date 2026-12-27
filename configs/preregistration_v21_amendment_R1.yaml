@@ -1,0 +1,84 @@
+# PACE-X v2.1 -- amendment R1 to the pre-registration (major revision, MLWA-D-26-02572)
+# The frozen file configs/preregistration_v21.yaml is NOT modified (its SHA-256 prefix d3bc0d0170c90b55 stays in every
+# result row). This file records what changes between the first confirmatory run (tag v21, 8-11 December 2026) and the
+# corrected re-execution (tag r1), why, and what does not change. It is written BEFORE the corrected run is executed.
+date_written: 2026-12-20
+status: written-before-corrected-run
+trigger: editorial decision of 2026-12 (Major Revision); defects reported by the Associate Editor and found while tracing them
+
+unchanged:
+  - hypotheses H1-H5 and the decision rule
+  - configurations of PACEX2 and PACEX2_ID, the eight ablations and the ten baselines (hyper-parameters, experts, gate)
+  - confirmatory seeds 3407, 777, 1234 and the training cap of 100000
+  - protocols within, fused, loco, temporal, campaign_holdout and their split rules
+  - the locked-test seed
+
+corrections_of_defects:        # none of these was chosen after comparing model results
+  D1_kaggle_labels:
+    defect: >
+      The Kaggle human/LLM corpus (Greco et al.) holds four files, {human-generated, llm-generated} x {legit.csv,
+      phishing.csv}. Ingestion took the class from the in-file label column: the 1,000 LLM-generated legitimate
+      e-mails were assigned to the malicious class, and llm-generated/phishing.csv (unquoted commas in the text) was
+      read with a standard CSV parser that dropped lines and kept text fragments (595 rows read, 203 kept).
+    correction: class from the file name, authorship from the folder (sources[].files); tolerant text/label reader;
+                the pipeline now stops when a file loses more than 5 % of its records or holds fewer rows than declared.
+    affects: every count of the audit, every "modern" test set, FUSED training, H3, H4, selective prediction
+  D2_modern_subset:
+    defect: the set described as "modern phishing vs modern legitimate, without SpaPhish" kept the legitimate SpaPhish messages.
+    correction: "the set is defined by the source only (fold modern_excl_spaphish), without any SpaPhish message of either class."
+    affects: second test set quoted for H3; Table of FUSED results
+  D3_batch_dependent_dates:
+    defect: >
+      Dates were parsed with pandas.to_datetime on a whole column, which infers one format from the first value and
+      returns NaT for the other formats. The date-derived metadata features (date present, hour, weekday), the rows
+      admitted to the temporal split and the year of external messages therefore depended on the composition and
+      order of the frame. The same legitimate messages received different scores in two FUSED test sets.
+    correction: row-wise parsing (RFC 2822, then ISO 8601), independent of the other rows (src/utils.parse_dates).
+    affects: every model that reads the dense metadata view (PACEX2*, PACEX v1, HGB, random forest, MLP); temporal split
+  D4_single_seed: LOCO, temporal and campaign hold-out are run with the pre-registered seed 3407 (the first run used 42
+                  because of a hard-coded seed; already disclosed in the first submission)
+
+audit_of_descriptions_against_code:   # added 2026-12-20 during the corrected run, before any of its results existed
+  note: >
+    Every protocol description of the manuscript was checked against the code (the editor reported "some
+    discrepancies"). Findings that change only the TEXT of the paper (the code ran as pre-registered): the ablation
+    PACEX2_wo_SCV removes the whole Cue-HGB expert (security cues + structure + URL + metadata), not the cue features
+    alone; the validation split is also used by PACE-X v1 (gate, early stopping, temperature, abstention) and by the
+    mean-fusion ablation (Platt scaling); H1 uses 2,000 bootstrap resamples (the paper said 1,000); the gbm baseline is
+    LightGBM (400 trees, learning rate 0.05, 63 leaves) whenever LightGBM is installed, as in the first run; the word
+    view and the cue features read the first 5,000 characters, the character view the first 1,200; the 100,000 cap is
+    drawn as whole campaign families; campaign hold-out takes a random 20 % of the multi-message families; FUSED
+    chronological splits put messages without a year in group halves and drop from training the earlier messages of a
+    group that reaches the test era; the gate-only-LOCO ablation uses up to five corpus folds.
+  h3_rule: >
+    As in the implementation of the first run, H3 is applied to every FUSED set of modern legitimate mail: modern_all
+    and modern_excl_spaphish (replacing the mis-specified subset). H3 is supported only if it holds on both.
+  h4_rule: >
+    The pre-registration says "modern sets"; the first run applied the AUROC > 0.70 criterion to every external set,
+    including drorrabin and phishing-IBM, which are not modern. This was noticed after the first-run results were known
+    (H4 failed only on drorrabin). Both readings are computed and reported: H4 (modern sets: the sets of the modern
+    sources of the FUSED split rules, ext_modern_all and ext_modern_excl_spaphish) and H4b (every external set).
+    Because the narrower reading would have turned the first-run verdict, H4 is counted as supported only if the
+    criterion holds under both readings.
+  environment: >
+    The corrected run is executed on Google Colab (NVIDIA L4) with PACEX_FORCE_FP32=1, i.e. with the FP32 numerics of
+    the first run (Quadro P6000). Library versions are recorded in results/reports/environment.json and reported.
+
+h3_test_sets:
+  sets: FPR on all modern legitimate mail of the FUSED test halves (fold modern_all) and on the subset without SpaPhish
+        (fold modern_excl_spaphish); supported only if the rule holds on both (see audit_of_descriptions_against_code)
+  added_statistics: exact paired McNemar test per seed on the same legitimate messages; exact 95 % intervals per source.
+                    The pre-registered verdict still follows the pre-registered rule (comparison of mean FPR).
+
+exploratory_additions:         # reported as exploratory, never as confirmatory
+  loto: >
+    leave-one-threat-corpus-out. Each single-class malicious corpus is held out together with one binary corpus fixed
+    here, before any run: Nazario (phishing) with SpamAssassin, Nigerian_Fraud (advance-fee fraud) with Enron.
+    Test = all messages of the threat corpus + the legitimate messages of the paired corpus; training = all other
+    corpora. Seed 3407, primary models only (no ablation).
+  per_class_reporting: one-threat-versus-legitimate metrics (ROC-AUC, PR-AUC, recall at FPR 1 % and 0.1 %), class
+                       make-up of every test set, coverage of the abstention rules per source and per class.
+
+status_of_the_first_run: >
+  The tables, figures and metadata of the first run stay in the repository under the tag v21 and are marked as
+  superseded. They are not used for any claim of the revised manuscript.

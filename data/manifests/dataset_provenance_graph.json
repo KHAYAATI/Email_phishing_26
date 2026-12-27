@@ -1,0 +1,279 @@
+{
+  "nodes": [
+    {
+      "id": "zenodo_champa",
+      "type": "collection",
+      "kind": "zenodo",
+      "url": "https://zenodo.org/records/8339691",
+      "licence": "CC BY 4.0",
+      "role": "development",
+      "independent_test_corpus": false
+    },
+    {
+      "id": "hf_puyang_seven",
+      "type": "collection",
+      "kind": "huggingface",
+      "url": "https://huggingface.co/datasets/puyang2025/seven-phishing-email-datasets",
+      "licence": "other (card: check each original source)",
+      "role": "derived_mirror",
+      "independent_test_corpus": false
+    },
+    {
+      "id": "hf_jmmrcp_ibm",
+      "type": "collection",
+      "kind": "huggingface",
+      "url": "https://huggingface.co/datasets/jmmrcp/phishing-IBM",
+      "licence": "NOT STATED",
+      "role": "external_test_unknown_provenance",
+      "independent_test_corpus": true
+    },
+    {
+      "id": "hf_drorrabin",
+      "type": "collection",
+      "kind": "huggingface",
+      "url": "https://huggingface.co/datasets/drorrabin/phishing_emails-data",
+      "licence": "NOT STATED (card: originates from Kaggle subhajournal/phishingemails)",
+      "role": "external_test_complementary",
+      "independent_test_corpus": true
+    },
+    {
+      "id": "kaggle_greco_human_llm",
+      "type": "collection",
+      "kind": "kaggle",
+      "url": "https://www.kaggle.com/datasets/francescogreco97/human-llm-generated-phishing-legitimate-emails",
+      "licence": "CC BY-NC-SA 4.0",
+      "role": "external_test_llm",
+      "independent_test_corpus": true
+    },
+    {
+      "id": "mendeley_spaphish",
+      "type": "collection",
+      "kind": "mendeley",
+      "url": "https://data.mendeley.com/datasets/hz2d6gz7pc/5",
+      "licence": "CC BY 4.0",
+      "role": "external_test_multilingual",
+      "independent_test_corpus": true
+    },
+    {
+      "id": "CEAS_08",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "Enron",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "Ling",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "Nazario",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "phishing",
+      "single_class": true,
+      "status": "OK"
+    },
+    {
+      "id": "Nazario_5",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "phishing",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "Nigerian_5",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "advance_fee_fraud",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "Nigerian_Fraud",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "advance_fee_fraud",
+      "single_class": true,
+      "status": "OK"
+    },
+    {
+      "id": "SpamAssasin",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "TREC_05",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "TREC_06",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "TREC_07",
+      "type": "corpus",
+      "group": "zenodo_champa",
+      "role": "development",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "hf_puyang_seven",
+      "type": "corpus",
+      "group": "hf_puyang_seven",
+      "role": "derived_mirror",
+      "label_semantics": "malicious_mixed",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "hf_jmmrcp_ibm",
+      "type": "corpus",
+      "group": "hf_jmmrcp_ibm",
+      "role": "external_test_unknown_provenance",
+      "label_semantics": "spam",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "hf_drorrabin",
+      "type": "corpus",
+      "group": "hf_drorrabin",
+      "role": "external_test_complementary",
+      "label_semantics": "phishing",
+      "single_class": false,
+      "status": "OK"
+    },
+    {
+      "id": "kaggle_greco_human_llm",
+      "type": "corpus",
+      "group": "kaggle_greco_human_llm",
+      "role": "external_test_llm",
+      "label_semantics": "phishing",
+      "single_class": true,
+      "status": "OK"
+    },
+    {
+      "id": "mendeley_spaphish",
+      "type": "corpus",
+      "group": "mendeley_spaphish",
+      "role": "external_test_multilingual",
+      "label_semantics": "phishing",
+      "single_class": false,
+      "status": "OK"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zenodo_champa",
+      "to": "CEAS_08",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Enron",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Ling",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Nazario",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Nazario_5",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Nigerian_5",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "Nigerian_Fraud",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "SpamAssasin",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "TREC_05",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "TREC_06",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "TREC_07",
+      "relation": "contains"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "hf_puyang_seven",
+      "relation": "derived_mirror (same constituent corpora; verified by contamination audit)"
+    },
+    {
+      "from": "zenodo_champa",
+      "to": "kaggle_greco_human_llm",
+      "relation": "partial_reuse (human phishing from Nazario + Nigerian Fraud per Greco et al. 2024)"
+    },
+    {
+      "from": "Nazario",
+      "to": "Nazario_5",
+      "relation": "derived_from (documented; verify by overlap audit)"
+    },
+    {
+      "from": "Nigerian_Fraud",
+      "to": "Nigerian_5",
+      "relation": "derived_from (documented; verify by overlap audit)"
+    }
+  ]
+}

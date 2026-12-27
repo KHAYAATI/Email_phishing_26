@@ -1,0 +1,23 @@
+{
+  "phases": {},
+  "experiments": {
+    "acquire|zenodo_champa": {
+      "status": "FAILED",
+      "detail": "[{\"file\": \"Nigerian_Fraud.csv\", \"path\": \"data\\\\raw\\\\zenodo_8339691\\\\Nigerian_Fraud.csv\", \"status\": \"present\", \"size_bytes\": 9168924, \"md5\": \"373bd0ffd9afc50380e6a489603777c4\", \"md5_expected\": \"65fd47ae7cb4ae762e4be42b11905d63\", \"md5_ok\": false, \"sha256\": \"97e82124acb5c214e19d84896210a07a6b15f16cf4b14599d358f00125bc3cdd\", \"source\": \"zenodo:8339691\", \"doi\": \"10.5281/zenodo.8339691\", \"license\": \"cc-by-4.0\", \"version\": null, \"download_utc\": \"2026-12-08T14:58:14Z\"}]",
+      "time_utc": "2026-12-08T14:58:18Z"
+    }
+  },
+  "failures": [
+    {
+      "section": "experiments",
+      "key": "acquire|zenodo_champa",
+      "detail": "[{\"file\": \"Nigerian_Fraud.csv\", \"path\": \"data\\\\raw\\\\zenodo_8339691\\\\Nigerian_Fraud.csv\", \"status\": \"downloaded\", \"size_bytes\": 9168924, \"md5\": \"373bd0ffd9afc50380e6a489603777c4\", \"md5_expected\": \"65fd47ae7cb4ae762e4be42b11905d63\", \"md5_ok\": false, \"sha256\": \"97e82124acb5c214e19d84896210a07a6b15f16cf4b14599d358f00125bc3cdd\", \"source\": \"zenodo:8339691\", \"doi\": \"10.5281/zenodo.8339691\", \"license\": \"cc-by-4.0\", \"version\": null, \"download_utc\": \"2026-12-08T13:13:28Z\"}]"
+    },
+    {
+      "section": "experiments",
+      "key": "acquire|zenodo_champa",
+      "detail": "[{\"file\": \"Nigerian_Fraud.csv\", \"path\": \"data\\\\raw\\\\zenodo_8339691\\\\Nigerian_Fraud.csv\", \"status\": \"present\", \"size_bytes\": 9168924, \"md5\": \"373bd0ffd9afc50380e6a489603777c4\", \"md5_expected\": \"65fd47ae7cb4ae762e4be42b11905d63\", \"md5_ok\": false, \"sha256\": \"97e82124acb5c214e19d84896210a07a6b15f16cf4b14599d358f00125bc3cdd\", \"source\": \"zenodo:8339691\", \"doi\": \"10.5281/zenodo.8339691\", \"license\": \"cc-by-4.0\", \"version\": null, \"download_utc\": \"2026-12-08T14:58:14Z\"}]"
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,433 @@
+[
+  {
+    "name": "zenodo_champa",
+    "kind": "zenodo",
+    "url": "https://zenodo.org/records/8339691",
+    "licence": "CC BY 4.0",
+    "role": "development",
+    "status": "OK",
+    "detail": "{\"bad_md5\": [], \"missing\": []}",
+    "time_utc": "2026-12-20T19:13:29Z",
+    "files": [
+      {
+        "file": "CEAS_08.csv",
+        "size_bytes": 67902056,
+        "sha256": "22375e7d5f5a8229dbe987914ee9b3705656c590038662a7df6054629b376074"
+      },
+      {
+        "file": "Enron.csv",
+        "size_bytes": 44837129,
+        "sha256": "11f28a5bdd3603f1829681ab6b55071b5f9af781b4e6694e39216b2996a96883"
+      },
+      {
+        "file": "Ling.csv",
+        "size_bytes": 9337509,
+        "sha256": "9407c9e022accc6c831e54c5226b99b30ac4ae07682e63f5d483ed0ec17ff23c"
+      },
+      {
+        "file": "Nazario.csv",
+        "size_bytes": 7811841,
+        "sha256": "b8fbc4158fbdfaff1ed98584c43d72e283c6352d7ade4d457d34c1d79488d184"
+      },
+      {
+        "file": "Nazario_5.csv",
+        "size_bytes": 11755517,
+        "sha256": "afef69828165619ced6661ca14a95444a1db82c7b25ae9c2619bbbb108844a44"
+      },
+      {
+        "file": "Nigerian_5.csv",
+        "size_bytes": 18253749,
+        "sha256": "3171eeb9bf560059e7f88458efde65c056fc939b842a5edc158f2d7bb887c8b7"
+      },
+      {
+        "file": "Nigerian_Fraud.csv",
+        "size_bytes": 9192393,
+        "sha256": "f5d6930763cae6feeae6484131c79655a7440abbb97d6f51eab757aea4e6ab4b"
+      },
+      {
+        "file": "SpamAssasin.csv",
+        "size_bytes": 14879195,
+        "sha256": "3bfe8f8abff89f69a98456be50413c2fcb20a476141116dd84ee1507b980c00e"
+      },
+      {
+        "file": "TREC_05.csv",
+        "size_bytes": 123130931,
+        "sha256": "cb93c37ff21a3ecc8ff71351b279850ff8698ae00399541c3599600639b60b8c"
+      },
+      {
+        "file": "TREC_06.csv",
+        "size_bytes": 41922386,
+        "sha256": "8ca6b1249f30f0a74790b8a34d4dbe248d526cfb0b13227b41970a1ebd638be5"
+      },
+      {
+        "file": "TREC_07.csv",
+        "size_bytes": 100246925,
+        "sha256": "48c79ed8bd173587a73d9171d1c315229c44b7ee201f83a95883feed241d6c4b"
+      }
+    ],
+    "local_dir": "/content/PHISHGUARD-X/data/raw/zenodo/zenodo_champa",
+    "checksums": [
+      {
+        "file": "CEAS_08.csv",
+        "md5": "1f0d59191eec892a709995d48cd8decb",
+        "md5_expected": "1f0d59191eec892a709995d48cd8decb",
+        "md5_ok": true
+      },
+      {
+        "file": "Enron.csv",
+        "md5": "10489e0fdcc8af6fe62135c689367d40",
+        "md5_expected": "10489e0fdcc8af6fe62135c689367d40",
+        "md5_ok": true
+      },
+      {
+        "file": "Ling.csv",
+        "md5": "eac6399dc0c7ae455aebb64423dadc8b",
+        "md5_expected": "eac6399dc0c7ae455aebb64423dadc8b",
+        "md5_ok": true
+      },
+      {
+        "file": "Nazario.csv",
+        "md5": "4022d055bb7cf8602f30f768f652e91e",
+        "md5_expected": "4022d055bb7cf8602f30f768f652e91e",
+        "md5_ok": true
+      },
+      {
+        "file": "Nazario_5.csv",
+        "md5": "45db8330ea4aabbf72f5199949ae03e5",
+        "md5_expected": "45db8330ea4aabbf72f5199949ae03e5",
+        "md5_ok": true
+      },
+      {
+        "file": "Nigerian_5.csv",
+        "md5": "edfbbb89c40e7447f47867bcc82e72f9",
+        "md5_expected": "edfbbb89c40e7447f47867bcc82e72f9",
+        "md5_ok": true
+      },
+      {
+        "file": "Nigerian_Fraud.csv",
+        "md5": "65fd47ae7cb4ae762e4be42b11905d63",
+        "md5_expected": "65fd47ae7cb4ae762e4be42b11905d63",
+        "md5_ok": true
+      },
+      {
+        "file": "SpamAssasin.csv",
+        "md5": "d921e0b2333bfaa058bd38193e6b3fbd",
+        "md5_expected": "d921e0b2333bfaa058bd38193e6b3fbd",
+        "md5_ok": true
+      },
+      {
+        "file": "TREC_05.csv",
+        "md5": "ef4023fa9e64247212487b77a4c7d98e",
+        "md5_expected": "ef4023fa9e64247212487b77a4c7d98e",
+        "md5_ok": true
+      },
+      {
+        "file": "TREC_06.csv",
+        "md5": "b840dc9477f86c098a71a0dfd25c928e",
+        "md5_expected": "b840dc9477f86c098a71a0dfd25c928e",
+        "md5_ok": true
+      },
+      {
+        "file": "TREC_07.csv",
+        "md5": "e5a5ae0de1580965191cb32806dc0dae",
+        "md5_expected": "e5a5ae0de1580965191cb32806dc0dae",
+        "md5_ok": true
+      }
+    ]
+  },
+  {
+    "name": "hf_puyang_seven",
+    "kind": "huggingface",
+    "url": "https://huggingface.co/datasets/puyang2025/seven-phishing-email-datasets",
+    "licence": "other (card: check each original source)",
+    "role": "derived_mirror",
+    "status": "OK (local copy)",
+    "detail": "",
+    "time_utc": "2026-12-20T19:13:31Z",
+    "files": [
+      {
+        "file": "default/test-00000.parquet",
+        "size_bytes": 22746160,
+        "sha256": "23b8544a3ca164d09e2de949cf3c7cbf9890afa40d5d80bd0736a68190432717"
+      },
+      {
+        "file": "default/test-00001.parquet",
+        "size_bytes": 22684493,
+        "sha256": "1e5c6e4d787143c99a154950e9f52610a944c8fa3b4cea4c0b6386c3caacfaef"
+      },
+      {
+        "file": "default/train-00000.parquet",
+        "size_bytes": 184408863,
+        "sha256": "fbd955e65c2ced6181e9f3177fffd0aff32fd51a80d70eb174071037b477ec5c"
+      }
+    ]
+  },
+  {
+    "name": "hf_jmmrcp_ibm",
+    "kind": "huggingface",
+    "url": "https://huggingface.co/datasets/jmmrcp/phishing-IBM",
+    "licence": "NOT STATED",
+    "role": "external_test_unknown_provenance",
+    "status": "OK (local copy)",
+    "detail": "",
+    "time_utc": "2026-12-20T19:13:31Z",
+    "files": [
+      {
+        "file": "default/test-00000.parquet",
+        "size_bytes": 496479,
+        "sha256": "894957417dd8b5d7cb8ad96b14fdb95aac268f4d6a64901394501d2a99f2eba0"
+      },
+      {
+        "file": "default/train-00000.parquet",
+        "size_bytes": 4462416,
+        "sha256": "08f900cdd6535912a3ce3e31816f8159d31667eaf1728812fc688f5a0b3b37b3"
+      }
+    ]
+  },
+  {
+    "name": "hf_drorrabin",
+    "kind": "huggingface",
+    "url": "https://huggingface.co/datasets/drorrabin/phishing_emails-data",
+    "licence": "NOT STATED (card: originates from Kaggle subhajournal/phishingemails)",
+    "role": "external_test_complementary",
+    "status": "OK (local copy)",
+    "detail": "",
+    "time_utc": "2026-12-20T19:13:31Z",
+    "files": [
+      {
+        "file": "default/test-00000.parquet",
+        "size_bytes": 1882229,
+        "sha256": "8e8557cfa9518be53fe8c985485ce5f9f01cfe60f1263fac2bf5143593d43164"
+      },
+      {
+        "file": "default/train-00000.parquet",
+        "size_bytes": 11019125,
+        "sha256": "99cc5595c57806d3827e2a4ded08cb52cee0564d552e82fa958372e0c70e7fb9"
+      }
+    ]
+  },
+  {
+    "name": "kaggle_greco_human_llm",
+    "kind": "kaggle",
+    "url": "https://www.kaggle.com/datasets/francescogreco97/human-llm-generated-phishing-legitimate-emails",
+    "licence": "CC BY-NC-SA 4.0",
+    "role": "external_test_llm",
+    "status": "OK",
+    "detail": "",
+    "time_utc": "2026-12-20T19:13:31Z",
+    "files": [
+      {
+        "file": "human-generated/legit.csv",
+        "size_bytes": 4371139,
+        "sha256": "74251c66921783a4848da401e0906915a233905bdfc08fe98469aae9d7fbb3d7"
+      },
+      {
+        "file": "human-generated/phishing.csv",
+        "size_bytes": 1337693,
+        "sha256": "73cd8a5cf2f6a73c60761e640284a05b05d1ac592001e5a872340364f170f24e"
+      },
+      {
+        "file": "llm-generated/legit.csv",
+        "size_bytes": 648934,
+        "sha256": "a38a826d00ae9491cc375d8e00879f6e31afd248838b5aee960b9b49cd1267b5"
+      },
+      {
+        "file": "llm-generated/phishing.csv",
+        "size_bytes": 661439,
+        "sha256": "ad265b449995aa07560b02af27dd03f5257fb9d98c264352ae82dc58ff9823c8"
+      }
+    ]
+  },
+  {
+    "name": "mendeley_spaphish",
+    "kind": "mendeley",
+    "url": "https://data.mendeley.com/datasets/hz2d6gz7pc/5",
+    "licence": "CC BY 4.0",
+    "role": "external_test_multilingual",
+    "status": "OK",
+    "detail": "",
+    "time_utc": "2026-12-20T19:13:31Z",
+    "files": [
+      {
+        "file": "README.txt",
+        "size_bytes": 3212,
+        "sha256": "ce44b6c86de0873f8b5d8baf4aaeb1a1710916e81966b97bbc549cfd294ab7ca"
+      },
+      {
+        "file": "SpaPhish_Dataset_Schema.pdf",
+        "size_bytes": 8823,
+        "sha256": "8c3691b894c5eace3986e7ff342a3df37325bdc4795cd55b296c0a30ea2a0c72"
+      },
+      {
+        "file": "SpaPhish_html_report.zip",
+        "size_bytes": 38810590,
+        "sha256": "a5391f6a430c9d846ffb877d723ed242a55ac4ea33d0f9df7242c19d48b65e84"
+      },
+      {
+        "file": "Spaphish dataset - DiB.csv",
+        "size_bytes": 5098917,
+        "sha256": "656b2245d58da72d640680e5c2a168673a130b38607f2a427c773bbb167e995e"
+      },
+      {
+        "file": "annotation_guidelines.pdf",
+        "size_bytes": 256271,
+        "sha256": "8f6230bdf67994c5125ee8230f84ba1a36dd6e25c9d52d6a6f285866897667aa"
+      },
+      {
+        "file": "dataset_schema.json",
+        "size_bytes": 17798,
+        "sha256": "51d501037e05f2dd117f8d46c4131d08971fa1f21b220bcc401670741605cdba"
+      },
+      {
+        "file": "tables/attachment_statistics.csv",
+        "size_bytes": 552,
+        "sha256": "625a7e98f209acf7cbde8c2bd3979dedbeca652d42c39a7b152eee37aa763b84"
+      },
+      {
+        "file": "tables/attachment_type_frequencies.csv",
+        "size_bytes": 743,
+        "sha256": "25003f0eb42b0527cab1e87061d2ad7ea53a9db1afe33f43891494c250a70b97"
+      },
+      {
+        "file": "tables/attachment_unit_size_statistics.csv",
+        "size_bytes": 156,
+        "sha256": "849dff00cdf7cbb20d2e0835ace8e6156703ea855fd942867299273ff87f2fd9"
+      },
+      {
+        "file": "tables/baseline_metrics.csv",
+        "size_bytes": 451,
+        "sha256": "05b19abd0cf650f69ece57dd5576a7ed86423aabad1ea5d5f28127840d596ed5"
+      },
+      {
+        "file": "tables/bias_bucket_chi2.csv",
+        "size_bytes": 209,
+        "sha256": "bcd6cd015db27bfb26c5cf70ff1d43fcb4459453718896945a1758e71e53b5c8"
+      },
+      {
+        "file": "tables/bias_effect_sizes_label_vs_rest.csv",
+        "size_bytes": 1585,
+        "sha256": "01afa8290da8a1a323cd43a41f33048ad7a310777e084055e22c3e0a173045d7"
+      },
+      {
+        "file": "tables/bias_feature_label_association.csv",
+        "size_bytes": 2619,
+        "sha256": "7597ad5ec08b21009b657de41d8114b859ef769ee553ee5b45b33fac366dc1fe"
+      },
+      {
+        "file": "tables/bias_temporal_label_distribution.csv",
+        "size_bytes": 1128,
+        "sha256": "cc879fa8092a3662b620b0df7f1b875ba3a89147351c992fb8a5ae77e706b7dc"
+      },
+      {
+        "file": "tables/bias_temporal_label_proportions.csv",
+        "size_bytes": 2288,
+        "sha256": "e265713cf1159a353cea06183913872659e3a6942fa55a5e3f3e7f8f9bb8ef1f"
+      },
+      {
+        "file": "tables/data_dictionary_auto.csv",
+        "size_bytes": 4268,
+        "sha256": "01ffb3a8ec13285d4f21ec114954e1308214231131f95dbc436d8499332df75e"
+      },
+      {
+        "file": "tables/dataset_schema_tabular.csv",
+        "size_bytes": 4544,
+        "sha256": "c3ff04ca6b64158f07cdae132567f94be99c26a110ac8b60dd81532650907b23"
+      },
+      {
+        "file": "tables/email_length_statistics.csv",
+        "size_bytes": 387,
+        "sha256": "91094f4365f9fe04c2629fb794966b850af3a3c221079f44251dbaab7f7da109"
+      },
+      {
+        "file": "tables/emails_over_time_year_month.csv",
+        "size_bytes": 973,
+        "sha256": "3801d08a353a49701eb4897182340981617f7b6a676cd1deb9c010079226d855"
+      },
+      {
+        "file": "tables/examples_by_label.csv",
+        "size_bytes": 8638,
+        "sha256": "3df808e52d5c12388dded1b220824a61f44bc38051ee6771dccf5b109a45fb4b"
+      },
+      {
+        "file": "tables/examples_high_pop.csv",
+        "size_bytes": 18606,
+        "sha256": "9767f504a8dfff21ba385ab21420f98b52029d3afacfc2684c4c065a3bc0107d"
+      },
+      {
+        "file": "tables/hops_statistics.csv",
+        "size_bytes": 125,
+        "sha256": "ad6dc6b89b81f1c6d4ee8c09e58073757e74bce4bc3de894978ec7f02c6a585f"
+      },
+      {
+        "file": "tables/label_distribution.csv",
+        "size_bytes": 112,
+        "sha256": "096f9d03deba0e482892c5b51a4e4381a7fe50a1754b2aa511a8bf40f79d9c4a"
+      },
+      {
+        "file": "tables/label_sanity_anomalies.csv",
+        "size_bytes": 20427,
+        "sha256": "752c5ea8979082dd451d9a29d212ddb6d6546c1c523cf2d602d2bb9064760a8b"
+      },
+      {
+        "file": "tables/label_sanity_check.csv",
+        "size_bytes": 2463,
+        "sha256": "5649b601132de05727d4d7acf5e33e47a1e7c4ed5b4d05f49df3c8ecaa5a00ce"
+      },
+      {
+        "file": "tables/missingness_summary.csv",
+        "size_bytes": 1429,
+        "sha256": "2f8a8167d9bc6fd05194b17d72ee7c9d017723a4cf0e9f930be5af61a2d9f100"
+      },
+      {
+        "file": "tables/outputs_manifest.csv",
+        "size_bytes": 10946,
+        "sha256": "ce3275b9e9d3a18e46178e5ec015070c0ac57bdcf62ffe2f989137c686dd5629"
+      },
+      {
+        "file": "tables/pop_descriptive_statistics_by_rater.csv",
+        "size_bytes": 1418,
+        "sha256": "612e9eeaf41401ad9744e4012232526bb9c07886a61f7647a17bee8d448fe196"
+      },
+      {
+        "file": "tables/pop_justifications_overview.csv",
+        "size_bytes": 2148,
+        "sha256": "e39ec4233f53e64d74c1a60fa7dac097c244bb522a8f68d2420458f40e3b64a5"
+      },
+      {
+        "file": "tables/pop_label_association_tests.csv",
+        "size_bytes": 606,
+        "sha256": "6188c522b12e31c9d2629cb3a19a59e11b31aaea5922a0aaa0699b67135052e0"
+      },
+      {
+        "file": "tables/pop_reliability_icc_and_correlations.csv",
+        "size_bytes": 591,
+        "sha256": "2833a5a2d6550f177f526cde41d6ee2874d5dd7e0a4823a0b1b39cc940487e05"
+      },
+      {
+        "file": "tables/univariate_categorical_summary.csv",
+        "size_bytes": 3085,
+        "sha256": "dedfc9957b6ccdffbbd4adf80ed414f8f8265b5e0afe5e3836dcd154d84a0a95"
+      },
+      {
+        "file": "tables/univariate_numeric_summary.csv",
+        "size_bytes": 4448,
+        "sha256": "d84dc529963e11a2e60e7fbf464defd5b0dac09b5ca2ba24177570fa1383dc05"
+      },
+      {
+        "file": "tables/url_domain_frequencies.csv",
+        "size_bytes": 44334,
+        "sha256": "3a9c0ff33ee95126684c75a43028404d0ebc567a5638ba2943126380a6359d40"
+      },
+      {
+        "file": "tables/url_scheme_frequencies.csv",
+        "size_bytes": 84,
+        "sha256": "fd357d4a3dd12a2d613ef5971a804fa88d9c3e710059588c73cb7e9435953a92"
+      },
+      {
+        "file": "tables/url_statistics.csv",
+        "size_bytes": 201,
+        "sha256": "2f4f1b2bffb4b2894ac0ae47c4c164db927b71f2cc65c8606f0e84062034333b"
+      }
+    ]
+  }
+]

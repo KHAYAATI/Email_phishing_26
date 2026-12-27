@@ -1,0 +1,30 @@
+2026-12-21 11:44:14,492 | INFO | run_all | === PHASE D: Complete leakage audit (L1-L6) + role policy + usable counts. Gate for every training phase.
+2026-12-21 11:45:19,954 | INFO | leakage |   normalised + hashed 20000 / 473032 e-mails (17945 unique)
+2026-12-21 11:45:53,815 | INFO | leakage |   normalised + hashed 40000 / 473032 e-mails (36836 unique)
+2026-12-21 11:46:35,388 | INFO | leakage |   normalised + hashed 60000 / 473032 e-mails (56585 unique)
+2026-12-21 11:47:21,978 | INFO | leakage |   normalised + hashed 80000 / 473032 e-mails (73793 unique)
+2026-12-21 11:47:59,482 | INFO | leakage |   normalised + hashed 100000 / 473032 e-mails (88280 unique)
+2026-12-21 11:48:42,847 | INFO | leakage |   normalised + hashed 120000 / 473032 e-mails (108201 unique)
+2026-12-21 11:49:23,568 | INFO | leakage |   normalised + hashed 140000 / 473032 e-mails (128088 unique)
+2026-12-21 11:50:01,631 | INFO | leakage |   normalised + hashed 160000 / 473032 e-mails (147307 unique)
+2026-12-21 11:50:46,822 | INFO | leakage |   normalised + hashed 180000 / 473032 e-mails (166577 unique)
+2026-12-21 11:51:37,671 | INFO | leakage |   normalised + hashed 200000 / 473032 e-mails (186408 unique)
+2026-12-21 11:52:21,227 | INFO | leakage |   normalised + hashed 220000 / 473032 e-mails (203707 unique)
+2026-12-21 11:52:27,382 | INFO | leakage |   normalised + hashed 240000 / 473032 e-mails (204833 unique)
+2026-12-21 11:52:33,331 | INFO | leakage |   normalised + hashed 260000 / 473032 e-mails (205906 unique)
+2026-12-21 11:52:39,465 | INFO | leakage |   normalised + hashed 280000 / 473032 e-mails (207013 unique)
+2026-12-21 11:52:45,476 | INFO | leakage |   normalised + hashed 300000 / 473032 e-mails (208107 unique)
+2026-12-21 11:52:51,630 | INFO | leakage |   normalised + hashed 320000 / 473032 e-mails (209214 unique)
+2026-12-21 11:52:57,770 | INFO | leakage |   normalised + hashed 340000 / 473032 e-mails (210312 unique)
+2026-12-21 11:53:03,941 | INFO | leakage |   normalised + hashed 360000 / 473032 e-mails (211438 unique)
+2026-12-21 11:53:09,879 | INFO | leakage |   normalised + hashed 380000 / 473032 e-mails (212524 unique)
+2026-12-21 11:53:16,172 | INFO | leakage |   normalised + hashed 400000 / 473032 e-mails (213668 unique)
+2026-12-21 11:53:22,268 | INFO | leakage |   normalised + hashed 420000 / 473032 e-mails (214777 unique)
+2026-12-21 11:53:29,470 | INFO | leakage |   normalised + hashed 440000 / 473032 e-mails (219674 unique)
+2026-12-21 11:53:54,098 | INFO | leakage |   normalised + hashed 460000 / 473032 e-mails (239255 unique)
+2026-12-21 11:54:14,494 | INFO | leakage | L1/L2: {'L1_exact_raw': {'groups': 196947, 'rows_in_groups': 399053, 'redundant_rows': 202106, 'label_conflict_groups': 0}, 'L1_exact_body': {'groups': 197557, 'rows_in_groups': 400295, 'redundant_rows': 202738, 'label_conflict_groups': 0}, 'L1_exact_urlset': {'groups': 34931, 'rows_in_groups': 190422, 'redundant_rows': 155491, 'label_conflict_groups': 70}, 'L2_normalised': {'groups': 193505, 'rows_in_groups': 416477, 'redundant_rows': 222972, 'label_conflict_groups': 1}}
+2026-12-21 11:56:04,595 | INFO | leakage | L3: 4755153 verified links (Jaccard >= 0.50), 1685214 near-duplicate pairs (>= 0.80), 478 oversized buckets chunked
+2026-12-21 12:08:36,005 | INFO | leakage | leakage audit written to /content/PHISHGUARD-X/results/reports/leakage_report.json
+2026-12-21 12:10:32,631 | INFO | policy | usable e-mails: {'development': 203554, 'external_test_complementary': 8623, 'external_test_llm': 1989, 'external_test_multilingual': 1361, 'external_test_unknown_provenance': 308} | exclusions: {'kept': 215835, 'derived_mirror': 203010, 'external_overlap_direct_link': 17671, 'external_overlap_h_norm': 15929, 'dev_duplicate': 13747, 'external_overlap_near_dup_cluster': 6261, 'external_internal_duplicate': 573, 'label_conflict': 6}
+2026-12-21 12:10:36,864 | INFO | run_all | SLCI = 0.054 ; usable e-mails = 215835
+2026-12-21 12:10:36,969 | INFO | run_all | === PHASE E: 

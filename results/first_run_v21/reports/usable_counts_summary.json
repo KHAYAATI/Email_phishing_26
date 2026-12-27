@@ -1,0 +1,37 @@
+{
+  "by_role": {
+    "development": 203554,
+    "external_test_complementary": 8623,
+    "external_test_llm": 1161,
+    "external_test_multilingual": 1361,
+    "external_test_unknown_provenance": 308
+  },
+  "by_role_task": {
+    "phishing_strict": {
+      "development": 109755,
+      "external_test_complementary": 8623,
+      "external_test_llm": 1161,
+      "external_test_multilingual": 1361,
+      "external_test_unknown_provenance": 50
+    },
+    "malicious_any": {
+      "development": 203554,
+      "external_test_complementary": 8623,
+      "external_test_llm": 1161,
+      "external_test_multilingual": 1361,
+      "external_test_unknown_provenance": 308
+    }
+  },
+  "exclusion_reasons": {
+    "kept": 215007,
+    "derived_mirror": 203010,
+    "external_overlap_direct_link": 17661,
+    "external_overlap_h_norm": 15929,
+    "dev_duplicate": 13737,
+    "external_overlap_near_dup_cluster": 6262,
+    "external_internal_duplicate": 613,
+    "label_conflict": 6
+  },
+  "total_usable": 215007,
+  "total_valid": 472225
+}

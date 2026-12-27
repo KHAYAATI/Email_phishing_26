@@ -1,0 +1,1891 @@
+{
+ "apache_download": [
+  {
+   "list": "user@spark.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 31713065,
+   "sha256": "f49f599a88204f6b87f6e443a643c13644933a998891d6f845722aea76f6ac3b",
+   "file": "user_at_spark.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 42100631,
+   "sha256": "9ebcf5eaafc8989353b2454a262e2e5463ec4ca44b76fa9b2f755d7984dfe499",
+   "file": "user_at_spark.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 30018480,
+   "sha256": "43cc0cae1301ad3926e149e648fdca96690ae89a91b8534e58095d26ad97bb4b",
+   "file": "user_at_spark.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 14406355,
+   "sha256": "44813e9ba5d54d26e57e389caecdbfcdf4c529bc3e37fdfb58d0fb437536978b",
+   "file": "user_at_spark.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 8155590,
+   "sha256": "454617e67f9bead4e8e14e75e2a474c83b287e993905f4b527c900d9cfd5f12d",
+   "file": "user_at_spark.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 9660166,
+   "sha256": "2b0f2d7abab2f813fd3ceb8b95bd9080730072339bf6f0aa1d7586d28ab10c04",
+   "file": "user_at_spark.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 3788283,
+   "sha256": "3cdb942fae665616cfe3a8e082e8cacd27f273f4b3542a61cce2f8a71f5aeb9d",
+   "file": "user_at_spark.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 3973840,
+   "sha256": "06a4a17a50e6d3b0c91db806a5c3036c2abf1d224a121e71955762aa1f0c294b",
+   "file": "user_at_spark.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 8191212,
+   "sha256": "4ad6afb6721442c961eef3d5f98ad109356298eb1f568bb8802511419e62ebb8",
+   "file": "user_at_spark.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 6244467,
+   "sha256": "2414cb0cd6cf4aa65b1b1894a58e605071d4fde5b12d38e26f26e4df7034cacf",
+   "file": "user_at_spark.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 8846795,
+   "sha256": "e731dbc4aca16afe12e2992a357e5334749fcc21242d0e7a37ed35f498c38b1d",
+   "file": "user_at_spark.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 4364855,
+   "sha256": "f1af591fd3362aa27362af73dbc124345460a53ddbc757d90d6fbc90a0bcd0d5",
+   "file": "user_at_spark.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 20726226,
+   "sha256": "9a0847e716e4708b3d2e9ae7150138cb1ff68f0018a10b3fa7375ef564ce42b6",
+   "file": "user_at_spark.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 9144930,
+   "sha256": "eff68cc2424fd02e8381ad78ab606a23c926e35f1505500f99ee1d3aae0e129a",
+   "file": "user_at_spark.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 16235478,
+   "sha256": "ee42d365038e7968d196bbef7797c236bbd1f3f45e95ed5590ce5e4bd390930a",
+   "file": "user_at_spark.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 13659363,
+   "sha256": "457d985882f4051c428d060149eab2f6f5bdf90e1eff0563e2e40e7d217eea48",
+   "file": "user_at_spark.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 3604175,
+   "sha256": "be5cddf4db07bc4baa6ed431fed02a5cc70abd9661eddd43ddb586cda39f4b52",
+   "file": "user_at_spark.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 2282596,
+   "sha256": "c848afc671f26f5c1082e606fcdb9e4d798841fbff2c096fe8c1ca1178ff387c",
+   "file": "user_at_spark.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 56692821,
+   "sha256": "7b56a0cf58731bb29ffa017b091717dd4583328023f2e435c52f33cf1ce42c99",
+   "file": "user_at_spark.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 296465,
+   "sha256": "6d0ce3f2b5dd23482350af95e0719ee9a39b1d57279c40f56e978d595d335706",
+   "file": "user_at_spark.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 146433,
+   "sha256": "694d6927452c68679fbb05b94f9134bae7fbaf99aab0e227dc0561a809b76215",
+   "file": "user_at_spark.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "user@spark.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 94015,
+   "sha256": "ce95ae0e93aff25b3a8310dbfa14d275408582be1fc79fa932b0989d192d3670",
+   "file": "user_at_spark.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 3980388,
+   "sha256": "fdcddeebb5f77d6e1e80e978e2d8b0605b634b1eb84e9fc0e7af95ece6a33554",
+   "file": "users_at_kafka.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 4536869,
+   "sha256": "d9bdd92ded60d717d7af2cd187bb24d54213e0b0c430a2b4d5d95de8eacc8041",
+   "file": "users_at_kafka.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 4944424,
+   "sha256": "3951b055b9df502b2a10601dc6b7e5a1c0da66ed6a17cb426d37a9554875d88a",
+   "file": "users_at_kafka.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 6485814,
+   "sha256": "d5fb10cdd63f7d9768c7fb31820ae14ee0000245be180343a5bb596a7069c2ce",
+   "file": "users_at_kafka.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 3306819,
+   "sha256": "6f371901ec60ba41b0f8dc7b7d7505094308e42e804f65016f6b8065d9433c05",
+   "file": "users_at_kafka.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 3677002,
+   "sha256": "95f7fac43e972b1ac14e3192dea7cbf0e7b245b6a017540227fa50692aba119f",
+   "file": "users_at_kafka.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 2478316,
+   "sha256": "242110c8720ab9eefeafcfe3206ccdbbeec4e1044a0f7647997a02c94aedf91c",
+   "file": "users_at_kafka.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 4036852,
+   "sha256": "1c80bb9e609ae195a329fc4a2a27095bc1894598fa1f64f865c36c2c1b1fead5",
+   "file": "users_at_kafka.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 2255101,
+   "sha256": "b9043f968f43591637e793ec795151361b2b942bf8c274ca6dab25e57c171abe",
+   "file": "users_at_kafka.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 1876613,
+   "sha256": "8933ac108bf3d668515bae2b69c6a8467206046fa2af7198fbd5d393fa64fbd3",
+   "file": "users_at_kafka.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 854514,
+   "sha256": "843d49644dc564241e58293ea4ba174aa8abc5f95e8a356d9030ba404c4c3185",
+   "file": "users_at_kafka.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 1109873,
+   "sha256": "8524ed2448ed98fcb7f13b8b2e8a5085180d2ea75925b49f4473d95f440a7849",
+   "file": "users_at_kafka.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 1728936,
+   "sha256": "8235314efad969adfcd217541c0b85cd1677cbfd1b03533fdf6d53a5b0ff0758",
+   "file": "users_at_kafka.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 482677,
+   "sha256": "549f7466e620abfed335ccc05f076d368e41a0e4cffdf8ded8baaf834150e42b",
+   "file": "users_at_kafka.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 623353,
+   "sha256": "97247d22cf0d7bf0974cb6b32e1c92bc81a62c076ff395a28fd0628ecbd4fbfb",
+   "file": "users_at_kafka.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 723429,
+   "sha256": "b56afd859d85c8638dda0529d848c3bd23353579adc7de2a07fbdb80316bdc76",
+   "file": "users_at_kafka.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 1074799,
+   "sha256": "4aa7931069267d27529cc30cf0b300ff9b47ae03ca500bb3afaeacd5ab01d1d3",
+   "file": "users_at_kafka.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 752074,
+   "sha256": "d5f9e3e7d3025c025f5abf449014e12e3ad879dfbd7a45341c77f9280ff12e41",
+   "file": "users_at_kafka.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 536184,
+   "sha256": "75c654a992d80be2e5e5c669b56574ecb4c38718aa8df11162717248272f1def",
+   "file": "users_at_kafka.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 524464,
+   "sha256": "31665a4ac37694da92f55824b28bfbd19fcbcc7e92a550e5a4a16f0082612760",
+   "file": "users_at_kafka.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 381961,
+   "sha256": "55a9061576e0e7539519650b50cf4cf0eab05956875a9d1d38d4cfd6a7f4ec5d",
+   "file": "users_at_kafka.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "users@kafka.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 130949,
+   "sha256": "ed5ccb2137ebd43ef0b681193a2f9ecfb6f43709f2e99f60263912934a614f2a",
+   "file": "users_at_kafka.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 8411308,
+   "sha256": "e6fbb4b69df61129f53685411b5898beae2db02fcc876a650804b2e50c01f510",
+   "file": "user_at_flink.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 13996543,
+   "sha256": "ed22bc2e05ce0334e088b09e388cf44e0b4c1a493873caf0bb90dddcb5c1d968",
+   "file": "user_at_flink.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 10407930,
+   "sha256": "2553e434a35562dfa043307febf6b3c44b4e3f007f4997c6ef241f7c5dc06203",
+   "file": "user_at_flink.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 19742588,
+   "sha256": "dd8d30e0f9a9af55123ae1d9d86e5cd669413972505dd92d069473b014487458",
+   "file": "user_at_flink.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 11890768,
+   "sha256": "2ce32c66c713baeda1d1e8be0b2cdfc4e67a9603374b6b4f4395c83ae1266b67",
+   "file": "user_at_flink.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 31920478,
+   "sha256": "dd238c29cf684497aec655c7cb29638b02d1f5f9cf6a1dac009c40fad65c4e44",
+   "file": "user_at_flink.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 28277819,
+   "sha256": "83c1b6895d1f50c36e00fdee9b93e0288a0ffaf0a562f9c395d21db00ad6f212",
+   "file": "user_at_flink.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 20761960,
+   "sha256": "74a99654e0f7701b64465a7f1cb91b661fa651a026eaf5e13df722f128fc1e16",
+   "file": "user_at_flink.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 26927419,
+   "sha256": "7313ab8ecb34a0b29b811274cd34f4872afd86b5dc78137315a1feba8a31a484",
+   "file": "user_at_flink.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 57997057,
+   "sha256": "7e951a7a1877df29f30a25ab1110b9a56e490c06eb34f4701b3ddd28bb40e59b",
+   "file": "user_at_flink.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 42901931,
+   "sha256": "7981914b9836d47516238b4c857d0bdf019eb8ef8a2fa1768433278294980af1",
+   "file": "user_at_flink.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 41096485,
+   "sha256": "a25180dd146b6ff1551b98cc1b4b06537235e4cc3b8cff080bebc0c3b9a3bf25",
+   "file": "user_at_flink.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 21362698,
+   "sha256": "75384d2749024ca8d4903637e6c429a0fdb0dc244906f5bde5b66e68fe1c2781",
+   "file": "user_at_flink.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 97628771,
+   "sha256": "55a2db10b987cd7a8088a2cf45e0ce0a598f20774cf1a3d50cbace5e5e3cb107",
+   "file": "user_at_flink.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 8803209,
+   "sha256": "b07263824319f1860cf0f04e066ac2590d823298426dfd496753da6572501cd2",
+   "file": "user_at_flink.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 14213376,
+   "sha256": "2ff8f9ffd9d9dc48cc65cab4269a219957831a089a2aeb19209d3d055fa15483",
+   "file": "user_at_flink.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 2757048,
+   "sha256": "7726201a5dd0dc3a759efadd6a29a6bdb62ae4c3c1fad3eadba93a0f3515c13a",
+   "file": "user_at_flink.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 16439881,
+   "sha256": "ad25cf7f8ba5daf2b062bc955183e6f9757707b3abdf150dfad65ff94afd32f3",
+   "file": "user_at_flink.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 5353277,
+   "sha256": "0e6dc261c5fa68341e1005e72b8901ca554b7badc3aaae7fe03a9bb6e79e8034",
+   "file": "user_at_flink.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 4720566,
+   "sha256": "2a0180d2f45130379c69c5f054a2fc45934542fb8db523f22a7b614a90a175c8",
+   "file": "user_at_flink.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 465188,
+   "sha256": "86f4312a5bd62f5d9c705ad8179ff8a9e1c7dfd715599ff0e60e93477b18b97f",
+   "file": "user_at_flink.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "user@flink.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 149834,
+   "sha256": "a37a9746eaf910c1eec6f876099a410503e7a76a902c6e54a50da6ae3b6ef6ed",
+   "file": "user_at_flink.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "file": "users_at_airflow.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 4867,
+   "sha256": "cd63757e56bf1deae04cd669cd783edfa9d6dbaeeb3bd142e8863bd53c9670a2",
+   "file": "users_at_airflow.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 3684232,
+   "sha256": "d57e240b4daf437f95b4f0b61562d7bb6ec6ea5463c596485987ea616bf39d77",
+   "file": "users_at_airflow.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 722764,
+   "sha256": "99f690ef685217024da9d2b152d8fa00a985e35d9a447055e6fb8124ccd527fa",
+   "file": "users_at_airflow.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 135332,
+   "sha256": "13bb673fc4720c98b1f8119b2bee80e8e97b80389cee527bcce066b78f455a99",
+   "file": "users_at_airflow.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 1169682,
+   "sha256": "824f9d8e693bf6d77ce41ef410e30b539ddf229f0c4083a9ad449c9b29db9c8d",
+   "file": "users_at_airflow.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 159615,
+   "sha256": "75babbcd34aed338463b707fb69ed08ccaf65ea8f593c45027179059a5ee60f5",
+   "file": "users_at_airflow.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 300154,
+   "sha256": "9990af74966ea397ee8fc3a8c00201be3837595b039235c3d3b298ae912bf37d",
+   "file": "users_at_airflow.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 424271,
+   "sha256": "82647c4d07bbf89d660d8acd4f0cd961d311fa188735e23388dc81e098401d16",
+   "file": "users_at_airflow.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 357748,
+   "sha256": "4bfe0e4643accc1c4c3ca4d86013d74202bf4873d3db89602f88472061fe868a",
+   "file": "users_at_airflow.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 75403,
+   "sha256": "7939ca76e14a460f1201ecf7f47c6783b7d3cf3a8d2a07c3eba4d712809e292b",
+   "file": "users_at_airflow.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 125556,
+   "sha256": "d7b091ce3929aa6ba234daf3c7a6f548577511d0e52c00803589332953102f30",
+   "file": "users_at_airflow.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 13959,
+   "sha256": "a73d03d9d71be2c9405c4a738c367883f8a7039462661742f9aa05f75050aa73",
+   "file": "users_at_airflow.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 146629,
+   "sha256": "28d70a5c9f83db8e441f263571a2968300f3f4b60f8c137ce04ea0a107a27059",
+   "file": "users_at_airflow.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 105060,
+   "sha256": "8be23bfcb2aff9b29291606cceae4c042d45f07ad8b57c01b482f46868dc020a",
+   "file": "users_at_airflow.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "users@airflow.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 197849,
+   "sha256": "0d089e3a4a770293fd9a6885afeb43bf86bbb3fb260f2505a2278f3bb26bc9bb",
+   "file": "users_at_airflow.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 2433973,
+   "sha256": "fae3c9f54365c87cab4dde70415541b7293477d73a2142de6ff61942e5569b87",
+   "file": "users_at_tomcat.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 3873462,
+   "sha256": "abdf385d49135c05417aa399d99d7ad4923efde60ed40c8ca75fafb802d2aede",
+   "file": "users_at_tomcat.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 3168432,
+   "sha256": "ee307013abbe6dadda0a5ac41df2b24aefaf42c9c999ad683dcdcc529f86c618",
+   "file": "users_at_tomcat.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 2546627,
+   "sha256": "83ae62a4c544087ac0cea5feabd9c4ca5756b2dc4e3a821966fc87a355a1fc3f",
+   "file": "users_at_tomcat.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 2778411,
+   "sha256": "e0b373a93b793b56091cdac918247ac6d0b49af57ea5aebdf9dd85d52cd8b541",
+   "file": "users_at_tomcat.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 1677297,
+   "sha256": "7d4d02c7eafe7d8f8de5088a8047ec498282b09deab1eb4a594baea77cd21ea5",
+   "file": "users_at_tomcat.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 2825041,
+   "sha256": "335a60d24811adede4a63a256b3eb0ea98699604ee662756a5b4e58e347dab4c",
+   "file": "users_at_tomcat.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 2267798,
+   "sha256": "f817dac156d280c8f2f218c122ce9b544768cf9024b8b94d33af06d00da326e1",
+   "file": "users_at_tomcat.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 3150122,
+   "sha256": "41c8b3bffac763626335520c95c348a589b5d667ce1369503fc0790c200ca254",
+   "file": "users_at_tomcat.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 3815927,
+   "sha256": "0c36fc8210815112ccd6db46e3dc8e427e51517f988b613ea7b20897a259bcdf",
+   "file": "users_at_tomcat.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 1494272,
+   "sha256": "ab7ceff2e4c40378bdd5aa69823503adcf090f8c3f5b2a92734177329b3511b6",
+   "file": "users_at_tomcat.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 1042605,
+   "sha256": "cabef555bf8f2c7479e430ab05b77643185bc689323bd7806af7999a8ae406b6",
+   "file": "users_at_tomcat.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 1524689,
+   "sha256": "65cf3c62213bf8fbc84ef9140cb55185eb0e8dd8aaf02ce480a06f40a94746c3",
+   "file": "users_at_tomcat.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 1240766,
+   "sha256": "c480383ed1b23991a4a991b2f82befcd070e3a71df780454205ce46d97d39a50",
+   "file": "users_at_tomcat.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 1980785,
+   "sha256": "3314b1cae0337345f76093d61f3ad9a15305aedbe55f94d971b31fb9a15d04d8",
+   "file": "users_at_tomcat.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 1958379,
+   "sha256": "8ddd00b16a8c5f8d82e972a370695385f47318d5283513cb29c0cd09c90670cd",
+   "file": "users_at_tomcat.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 1180201,
+   "sha256": "55cb5aa1ba195600a06b4fb55338cf75a6bfa76a309ef4bb26119f9962c8614e",
+   "file": "users_at_tomcat.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 1713080,
+   "sha256": "0320c6854844cc71ca875c176ede4a535763c1eb37138a5aefe1f7a13985ecf4",
+   "file": "users_at_tomcat.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 1439764,
+   "sha256": "800a4bdb0d9f36c03bb26c8f932bf6c9b1fd71c693fc532f04d96d7c3bccdda4",
+   "file": "users_at_tomcat.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 1117071,
+   "sha256": "f7fed5b6b294192c8fc0d22ec8561a4e1bd8a3b07e6e93df286db72a714f1b9f",
+   "file": "users_at_tomcat.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 697441,
+   "sha256": "6d110f5846ba6e5657bc5447a40725f973687eb4a969235bb7de2d3cc379d262",
+   "file": "users_at_tomcat.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "users@tomcat.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 798831,
+   "sha256": "f2e20ae65b2af327b1042f3e08f9572cadda79c280e2ff066556a4df83231994",
+   "file": "users_at_tomcat.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 1693354,
+   "sha256": "7cb1c0ff8f1384ccfb874f89e981c00fe330ceaf914f52abe278518669b605c6",
+   "file": "users_at_httpd.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 2355893,
+   "sha256": "3e64150c6f2c0e06a203ac020cea91a7f1a5bee1f3c723474088a046ac71b030",
+   "file": "users_at_httpd.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 2407754,
+   "sha256": "972715cf43ba36bbebd540c64fb4ec3533d2ef0f62087cf1f2040129939c7af2",
+   "file": "users_at_httpd.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 8982744,
+   "sha256": "07d75fc27046a79e3ed80259b8e0af3dd9b1aacc495f6ffd3fa778c7128d5e82",
+   "file": "users_at_httpd.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 2129190,
+   "sha256": "96c6e3c5ab32232332ba41c979a2e4b2b558584903f973754cf2674de6d34ffb",
+   "file": "users_at_httpd.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 1175728,
+   "sha256": "f60ed0fabf1f5ac1efd9135f21793831036feab5b907deb87a24981d9e5a6208",
+   "file": "users_at_httpd.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 1604553,
+   "sha256": "c06d198cb576154975b82bd47e6cee905f71227fd11dbdb66c68a2cf3749e884",
+   "file": "users_at_httpd.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 384689,
+   "sha256": "e69117dd40d12137ce7462b61c9173e11f043a45f31aa0d9d26f107f98ec8607",
+   "file": "users_at_httpd.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 7042946,
+   "sha256": "9e1f97f19d7e38b4ef0633cbdc9436d443068edbcfb92802874e9441e8601277",
+   "file": "users_at_httpd.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 1053143,
+   "sha256": "917fd449f65b5b640635a57cb101631d3ac95362f401694cbd22f451350c3252",
+   "file": "users_at_httpd.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 1450481,
+   "sha256": "4718b74895aaed62cf1f2a40aca03228976a8c56c7a27b7c7adb28c90d0751fc",
+   "file": "users_at_httpd.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 565196,
+   "sha256": "ccabd291c518c1b8f0e58e1bebaefb9022fd424c5bfc70260c264ee6ca73d2a9",
+   "file": "users_at_httpd.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 482030,
+   "sha256": "07347392db7298f27fe718689dec612b839e3c4cf5b16d20ff4c816ed64394ab",
+   "file": "users_at_httpd.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 1089129,
+   "sha256": "1ca677c9e623fe88b2d0fcd1adb91553f1b8126dd89eac435824033bd03667c9",
+   "file": "users_at_httpd.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 469302,
+   "sha256": "6b037cbc02b79364212f9b245da13a0ffa9e39dc4c02c0fabf31ac111d283a23",
+   "file": "users_at_httpd.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 3516671,
+   "sha256": "fed85009fe3866b1349bbf38543360c8237d1c47da63311af1e64fa70fd0bf11",
+   "file": "users_at_httpd.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 851994,
+   "sha256": "fddc4b9b8628a8254139ab053a513ff12c27a2753e0bd965dab0727e766f2451",
+   "file": "users_at_httpd.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 1963077,
+   "sha256": "b23c951fb57a43a716a9717a27088de2e4439cfcc63eeecfceff900f097dbe96",
+   "file": "users_at_httpd.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 174380,
+   "sha256": "aecf96d9e595ed92daefc768eb150f61c24eb4234601b0ad825be8e62dda7aef",
+   "file": "users_at_httpd.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 300755,
+   "sha256": "11454758ec5609ced46dab9d68af73797926b94136a1fc35dad8a7e53b300192",
+   "file": "users_at_httpd.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 43782,
+   "sha256": "23c5ffbeb6e654a3d21c807c4885bea2df80452ec8126faea27521413cb21f48",
+   "file": "users_at_httpd.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "users@httpd.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 222704,
+   "sha256": "a6596fdd0e2cbe0911e9edff1ddf81e42cc2199929db48146ea7691809ba3232",
+   "file": "users_at_httpd.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 16684470,
+   "sha256": "f99ca896d6674ce2d06c1f11aa5826708e5c35455cb38bd77b011d50ebab1ff1",
+   "file": "user_at_cassandra.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 4317844,
+   "sha256": "b8f48f6fdcd53e0997bc1041acf9969bcb66ecbc11acf16bd310d1984ce130e5",
+   "file": "user_at_cassandra.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 6109128,
+   "sha256": "f5e840799eea6028dc0352f897e28c58d8a49b369999c7f35477a72dc40a28b5",
+   "file": "user_at_cassandra.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 7754529,
+   "sha256": "6e52fdafdfc3ad66ee0beb9ea424d9d839ecb03d3dc7d91ea9f09fb6c83e93c2",
+   "file": "user_at_cassandra.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 6505694,
+   "sha256": "b54add93943ad962bb9d1a3c942fc4ed5e72cd9efde6cd7b1e5b060038d341c3",
+   "file": "user_at_cassandra.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 6114343,
+   "sha256": "cc160d2b4f37a50c646b219e778dc44d6e4f5d42bcb76de3dda009483731e355",
+   "file": "user_at_cassandra.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 2510219,
+   "sha256": "d9da3eeeb9f1aac0857aca4fd0206ae328fdb2d01c4e854ccbd72897dda0ba88",
+   "file": "user_at_cassandra.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 10703751,
+   "sha256": "bf4211a402072d2ab78e33340da7a5f39eb8092d2c0d9c79ae783075c8fae01a",
+   "file": "user_at_cassandra.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 2692935,
+   "sha256": "a76acd35bd0a640ee0f6afeade5719ff83dd96654a8d3a01ba11551dc198813f",
+   "file": "user_at_cassandra.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 1412415,
+   "sha256": "0c75da7617167004298486b399acb2054a82d916cbf0afbfb7f52284542f3292",
+   "file": "user_at_cassandra.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 796493,
+   "sha256": "91205d489843c5974000dc4844e7680cd91d41a85e7a24e72abce2d29e06fe38",
+   "file": "user_at_cassandra.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 1725575,
+   "sha256": "5ede0cddd041c3a0f472ee22f0ff33931055924deab75aa8505ab28463e711f4",
+   "file": "user_at_cassandra.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 3211458,
+   "sha256": "982ae131d9fa6911fb7c5ed039de79c9c19b6422a254337c53c069e28efe0c95",
+   "file": "user_at_cassandra.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 2765628,
+   "sha256": "ae97ce36b85cbfac514f79ca549b3ec2db202bb8a8cfb97175a73a931d5485a3",
+   "file": "user_at_cassandra.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 852628,
+   "sha256": "20c695b400f6ce9c50dc45fa521ea64564eb3116d3bccd1fc0d8a7612e3bf80a",
+   "file": "user_at_cassandra.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 1434372,
+   "sha256": "06931ed5cbaf80163a3bf4b7c4f946a67c52c007f7e462ce1ef1c17c6660eb1d",
+   "file": "user_at_cassandra.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 14292761,
+   "sha256": "b1b864d3c32c2c14555e1d296564fcfa7777d9f062dfdcb61fa90018828ae9c0",
+   "file": "user_at_cassandra.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 101709,
+   "sha256": "5b481ec2ca1ec8654c22a360caa8e3b8180acf4e0755cfc7af4e42859be456ba",
+   "file": "user_at_cassandra.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 2840869,
+   "sha256": "67a517785a3c51a64abbd2021979119f2fd778826f077632f02753fbeba74c82",
+   "file": "user_at_cassandra.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 596737,
+   "sha256": "720aaec7b698b543607dd08930a0c8bdc44fff920203946b675c39ab3f865716",
+   "file": "user_at_cassandra.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 1221181,
+   "sha256": "d605febfcf4accd8444ff982343734f1dc5a8e363f0c231542444d5ff55a4a34",
+   "file": "user_at_cassandra.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "user@cassandra.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 466056,
+   "sha256": "6370075a0c47d857047e248706805e716d2864abb482ab38a23ce32eaa0956f1",
+   "file": "user_at_cassandra.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 1006412,
+   "sha256": "e1679ebf241ba1353ba2fc4476d253d03b9a2d055069846ae75496a2187fc90f",
+   "file": "users_at_maven.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 909948,
+   "sha256": "d684cea02e42b583d45590af37d50296fa5495ba01cc66f71dd726969d93be66",
+   "file": "users_at_maven.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 1616926,
+   "sha256": "58184d4b680c6d67b2b53ce9f4e2ed540e169c9a81b59779ae730c6d2c55021e",
+   "file": "users_at_maven.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 355118,
+   "sha256": "cd7a21309d360e84995fa37412074c1c2ac97aef02c4880e6f24656e81d5ba9d",
+   "file": "users_at_maven.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 542967,
+   "sha256": "0b72d7f04b0f2be57128094bacb10c13f6309c3075f725f3544745e4090c035b",
+   "file": "users_at_maven.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 639459,
+   "sha256": "30c7c304e98e7dc39c097f1584344f952240996c5bc803c111f343a08c9dee1e",
+   "file": "users_at_maven.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 535060,
+   "sha256": "e2fe76dadc77a16c563b29e909ca25e57b8e5553bec561a6fdfe1ac9007a0a7e",
+   "file": "users_at_maven.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 81417,
+   "sha256": "59c3cbea565edfb6a109b0cab124430cd9358ee8a59366871741294aa87fecc2",
+   "file": "users_at_maven.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 824877,
+   "sha256": "01c0bfa5535ea62f8b4a02449dfa4a2a2891bd06ff4857f857ed54bb40de067b",
+   "file": "users_at_maven.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 1228827,
+   "sha256": "fe7ea7ce06199dc0a062adc60fc4a71335f953a70a3c15fed211f019e24cf2e7",
+   "file": "users_at_maven.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 166247,
+   "sha256": "07c72a86cc3d0571290ae6a96f39e3e765b58605bfc0eaffa843db60139dc0bb",
+   "file": "users_at_maven.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 438105,
+   "sha256": "aaa0779bc42ae38bcf475382b7ac607a0c54a817a12df0aaa467cae39c0e5d60",
+   "file": "users_at_maven.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 779626,
+   "sha256": "cbac99122ab573a234cc20e4e343561d89e469065f2e1b2183ff8553bb8c0f59",
+   "file": "users_at_maven.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 786445,
+   "sha256": "4ddf21f5c0cd453e77b6223c52c958e98a3ae3cedc07155986775222d65a2e23",
+   "file": "users_at_maven.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 329578,
+   "sha256": "08d285d71fd3609f4b17a6a4c171a00e8c32100576d269b221bebe4641835f98",
+   "file": "users_at_maven.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 2459725,
+   "sha256": "fe3d56ce159bd4154faf987e8c0274537bc1b32eb3ab920109b9fab5486790e3",
+   "file": "users_at_maven.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 716852,
+   "sha256": "9b91ce82ec754a59c0e8873d54c86e4ded558bae9aee503061e7d300595ce6a4",
+   "file": "users_at_maven.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 208701,
+   "sha256": "cf4793af92b7ae63cac7a43d404f12ed5e30b790bbdedac8527b4e8ffa3d0ee4",
+   "file": "users_at_maven.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 414083,
+   "sha256": "52b81a9735e40a16b24a18c52ba95c86a3b5c794e86d13e921391dd829f327dd",
+   "file": "users_at_maven.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 293669,
+   "sha256": "fd82da757ff630cfbaab7a3c39cd048403732a782fba1177ea23733f6370654d",
+   "file": "users_at_maven.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 376348,
+   "sha256": "a89531ff26471fefc853e58792544d2548f45b4d2d328b3a70baab60d8866133",
+   "file": "users_at_maven.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "users@maven.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 126932,
+   "sha256": "010fe82eacb3ef32348c760b3b5c0d84c0f92d5f71e1f13a911eb17a3eb25dd4",
+   "file": "users_at_maven.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 764174,
+   "sha256": "e5278da1c7be06c2f7b8e6ab2f9f1b62e9179a289dc7cbfa6c835206fa365d71",
+   "file": "dev_at_community.apache.org_2016-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 378113,
+   "sha256": "e7b907aa875115e2130ff3f8fe30bc46e530e516bb569365270dc4584f8b08c6",
+   "file": "dev_at_community.apache.org_2016-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 1002495,
+   "sha256": "47417430c251e3087c1b16f3407eeb679ed8289296088cb55e6b309838003f67",
+   "file": "dev_at_community.apache.org_2017-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 819582,
+   "sha256": "4395e7a61888b1ed96ec014ec75ac4fc80b8b5d0a4d16b74e2f68dfa56cdf289",
+   "file": "dev_at_community.apache.org_2017-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 1360834,
+   "sha256": "bed242dc069baecebdd4e1ae90de504a5e32b33d575e4458c43b42fe566d444d",
+   "file": "dev_at_community.apache.org_2018-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 991534,
+   "sha256": "342e76b7d5d30511a5c346f97332c6e73725afc1f1ef3137a8f3814c116e7ee4",
+   "file": "dev_at_community.apache.org_2018-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 1162197,
+   "sha256": "d6ff02a6ace29b64e54662b5f79030df133c2bd1115a0eee3b672c2aff45f15a",
+   "file": "dev_at_community.apache.org_2019-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 562111,
+   "sha256": "ff0a1d9bb77dd6ef9dc07e603e5fdbdcb9d4aecdc6183aa7c50abae9e2f96bf5",
+   "file": "dev_at_community.apache.org_2019-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 355573,
+   "sha256": "97d5e89e84af903e59e60c3c8042787e2b35fd0d06e8f76bc0a0832b0c508976",
+   "file": "dev_at_community.apache.org_2020-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 605482,
+   "sha256": "b5797d310f85f9f16522df73fe0383af2b205c139cadb8fab2c0daa35cbb3e8f",
+   "file": "dev_at_community.apache.org_2020-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 328075,
+   "sha256": "608844aaae8abc6b02ae6e7494e9feeda74fa8174dba8288035cb4fcc449d77b",
+   "file": "dev_at_community.apache.org_2021-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 507991,
+   "sha256": "19b2bb30dab033fb32590d3e0ae43cc4da42cbb50f9b3f2e80314e64072f34f7",
+   "file": "dev_at_community.apache.org_2021-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 672132,
+   "sha256": "e547de1d1e5d6579a31f5d9a7b29824819b10bae199e0ac7af7043cb23917a41",
+   "file": "dev_at_community.apache.org_2022-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 488876,
+   "sha256": "8d88314dc8def56240c65ac546a903975200d401258eaf54f29975536777fb48",
+   "file": "dev_at_community.apache.org_2022-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 250213,
+   "sha256": "965ef98774e88bf9155fc28db07e3d83a9b36f3b71aac680f7120d1fd593cd93",
+   "file": "dev_at_community.apache.org_2023-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 971038,
+   "sha256": "f10a118d720b77e3e576416fee1a7b23b1beb41de1e1dfd55d689a1b47592ba3",
+   "file": "dev_at_community.apache.org_2023-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 141448,
+   "sha256": "066f48877bb96976f382a8fcae992905ca4cbf292bcf081cd325a8b19fb89596",
+   "file": "dev_at_community.apache.org_2024-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 107537,
+   "sha256": "96e774a3bf8e2d2357898ee0af056da77101fff888217ba8259c10b7eb15c814",
+   "file": "dev_at_community.apache.org_2024-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 308440,
+   "sha256": "c4cd88f1072f92efe15daaedfb6b2f607872ea1f854cb2da8d349b04949d80ae",
+   "file": "dev_at_community.apache.org_2025-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 10828,
+   "sha256": "f4097acecb5248a039f158649a44be6ddad98021a7da8641f5fc324675355299",
+   "file": "dev_at_community.apache.org_2025-07.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 359695,
+   "sha256": "c181bf3d2a01b18890c48bf5ee7059b8cb3bf55da1bb7a22d919b0bbc3a75f80",
+   "file": "dev_at_community.apache.org_2026-01.mbox"
+  },
+  {
+   "list": "dev@community.apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 690821,
+   "sha256": "9648d401063aab88d9e61439bf833834c73b2d81753a4861d66108a27bbecafe",
+   "file": "dev_at_community.apache.org_2026-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2016-01",
+   "status": "OK",
+   "bytes": 312323,
+   "sha256": "7b7bb942b3298030792df8ea3d0f983144278a8ed1afacef4a8553a81f700402",
+   "file": "announce_at_apache.org_2016-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2016-07",
+   "status": "OK",
+   "bytes": 329914,
+   "sha256": "d0a5c95c1999c3c1317940e20017f4c6820557de30a7ed84281b6af96bc9d85c",
+   "file": "announce_at_apache.org_2016-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2017-01",
+   "status": "OK",
+   "bytes": 429515,
+   "sha256": "d847d89ef120f14162b631dd4fce48fa594bbd3cba5392e52a6470cdbd84d897",
+   "file": "announce_at_apache.org_2017-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2017-07",
+   "status": "OK",
+   "bytes": 331899,
+   "sha256": "d707c4f5920e22881294e43c92e9230b0c4f75fafeb83e366f47305b3586f83c",
+   "file": "announce_at_apache.org_2017-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2018-01",
+   "status": "OK",
+   "bytes": 441448,
+   "sha256": "5fe0a0c0f4ce6b6bf1da6edd91d95f5bfe5051ff5292d5bdf77c6ac559977b91",
+   "file": "announce_at_apache.org_2018-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2018-07",
+   "status": "OK",
+   "bytes": 382581,
+   "sha256": "625374840d293c8ebbcebe3ffdecb094329542df9eb0ef69f614d244f5375fff",
+   "file": "announce_at_apache.org_2018-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2019-01",
+   "status": "OK",
+   "bytes": 310670,
+   "sha256": "2b0f324a35ed981dcd21bb59a7887adb99504c755758fe512ba0608e12b43357",
+   "file": "announce_at_apache.org_2019-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2019-07",
+   "status": "OK",
+   "bytes": 954549,
+   "sha256": "931a8e83c74ba8529537ef4cf7fb83757f3104c73776ee6d9d39c6821bf3ef8f",
+   "file": "announce_at_apache.org_2019-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2020-01",
+   "status": "OK",
+   "bytes": 303478,
+   "sha256": "6d5287ba6248986563933d94451f5a66bb8cb3770820f95c73860b1a2c186d28",
+   "file": "announce_at_apache.org_2020-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2020-07",
+   "status": "OK",
+   "bytes": 427773,
+   "sha256": "b2d90a2a4cb88c83d19e7132b40f0c926207bb2df981a1ef82de26247b3ef173",
+   "file": "announce_at_apache.org_2020-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2021-01",
+   "status": "OK",
+   "bytes": 313799,
+   "sha256": "ee2c85d5498992276823d14ab89f76cc2ba85e23d249596822edfab2bd7e4576",
+   "file": "announce_at_apache.org_2021-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2021-07",
+   "status": "OK",
+   "bytes": 291734,
+   "sha256": "38cdcb92f53738294f02857810fd73a1304f09f89d87d66a81e38a0b65fe88e8",
+   "file": "announce_at_apache.org_2021-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2022-01",
+   "status": "OK",
+   "bytes": 296323,
+   "sha256": "72388a9d76e69f135db741268cf77322c8fce75abd45e5502973f2cc90f60763",
+   "file": "announce_at_apache.org_2022-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2022-07",
+   "status": "OK",
+   "bytes": 265960,
+   "sha256": "3b100a8cb7979bb0cc7d92c94a145376031a894c42da655b8051bcbb388019b5",
+   "file": "announce_at_apache.org_2022-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2023-01",
+   "status": "OK",
+   "bytes": 322092,
+   "sha256": "86e199e2833de98101f76046641e2bb4098b74d42f274ed0d0036752d94209c5",
+   "file": "announce_at_apache.org_2023-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2023-07",
+   "status": "OK",
+   "bytes": 296591,
+   "sha256": "e4e7876816452e27fc6e74a6653f15d31636bcbcfeae8d7c469de104f8b866ff",
+   "file": "announce_at_apache.org_2023-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2024-01",
+   "status": "OK",
+   "bytes": 268786,
+   "sha256": "1d6ff49cb74019c9c53b254bc170a7ad20b4be7c01e7f13c2e712262d45b3e74",
+   "file": "announce_at_apache.org_2024-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2024-07",
+   "status": "OK",
+   "bytes": 360385,
+   "sha256": "5aab1aff450940a917e5cb80b724085fce7347cc2509e934e94323d975f4f197",
+   "file": "announce_at_apache.org_2024-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2025-01",
+   "status": "OK",
+   "bytes": 314222,
+   "sha256": "9ad102ac36040a851593fbc19bb3c9fd89dcfeb0969238c0a9f46f08cd06fc8f",
+   "file": "announce_at_apache.org_2025-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2025-07",
+   "status": "OK",
+   "bytes": 308151,
+   "sha256": "171c8d2943df528eb01acd0259a01659944a33790adee88da8c69eb612d5e276",
+   "file": "announce_at_apache.org_2025-07.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2026-01",
+   "status": "OK",
+   "bytes": 226144,
+   "sha256": "edfb1d275337b27792f449fa7fca347b407657bb7fc381ff4d27e59e90361a1e",
+   "file": "announce_at_apache.org_2026-01.mbox"
+  },
+  {
+   "list": "announce@apache.org",
+   "month": "2026-07",
+   "status": "OK",
+   "bytes": 1046029,
+   "sha256": "ed1ecde9c8b1e405e1dbdb7ecf14a49a34fdfab56aed37ba251ec64b07d94cbc",
+   "file": "announce_at_apache.org_2026-07.mbox"
+  }
+ ],
+ "counts": {
+  "ApacheLists": {
+   "rows": 18026,
+   "usable": 17885,
+   "modern": true,
+   "by_class": {
+    "legitimate": 17885
+   },
+   "by_origin_and_label": {
+    "human|label=0": 17885
+   },
+   "years": [
+    2015,
+    2026
+   ]
+  },
+  "PhishFuzzer_LLM": {
+   "rows": 19800,
+   "usable": 8706,
+   "modern": true,
+   "by_class": {
+    "spam": 6150,
+    "phishing": 1920,
+    "legitimate": 636
+   },
+   "by_origin_and_label": {
+    "llm|label=0": 636,
+    "llm|label=1": 8070
+   },
+   "years": [
+    2026,
+    2026
+   ]
+  },
+  "PhishFuzzer_human": {
+   "rows": 3300,
+   "usable": 1450,
+   "modern": true,
+   "by_class": {
+    "spam": 1025,
+    "phishing": 319,
+    "legitimate": 106
+   },
+   "by_origin_and_label": {
+    "human|label=0": 106,
+    "human|label=1": 1344
+   },
+   "years": [
+    2002,
+    2026
+   ]
+  },
+  "PhishingPot": {
+   "rows": 12864,
+   "usable": 11559,
+   "modern": true,
+   "by_class": {
+    "phishing": 11559
+   },
+   "by_origin_and_label": {
+    "human|label=1": 11559
+   },
+   "years": [
+    2019,
+    2026
+   ]
+  },
+  "hf_drorrabin": {
+   "rows": 8623,
+   "usable": 8623,
+   "modern": false,
+   "by_class": {
+    "legitimate": 5696,
+    "phishing": 2927
+   },
+   "by_origin_and_label": {},
+   "years": [
+    null,
+    null
+   ]
+  },
+  "hf_jmmrcp_ibm": {
+   "rows": 308,
+   "usable": 308,
+   "modern": false,
+   "by_class": {
+    "spam": 258,
+    "legitimate": 50
+   },
+   "by_origin_and_label": {},
+   "years": [
+    null,
+    null
+   ]
+  },
+  "kaggle_greco_human_llm": {
+   "rows": 1989,
+   "usable": 1989,
+   "modern": true,
+   "by_class": {
+    "legitimate": 998,
+    "phishing": 991
+   },
+   "by_origin_and_label": {
+    "llm|label=0": 998,
+    "llm|label=1": 991
+   },
+   "years": [
+    null,
+    null
+   ]
+  },
+  "mendeley_spaphish": {
+   "rows": 1361,
+   "usable": 1361,
+   "modern": true,
+   "by_class": {
+    "phishing": 726,
+    "legitimate": 635
+   },
+   "by_origin_and_label": {},
+   "years": [
+    2014,
+    2025
+   ]
+  }
+ }
+}

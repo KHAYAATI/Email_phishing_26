@@ -1,0 +1,30 @@
+{
+  "time_utc": "2026-12-08T15:44:56Z",
+  "harmonised_mtime": 1796741979.381265,
+  "sources": [
+    "CEAS_08",
+    "Enron",
+    "Ling",
+    "Nazario",
+    "Nazario_5",
+    "Nigerian_5",
+    "Nigerian_Fraud",
+    "SpamAssasin",
+    "TREC_05",
+    "TREC_06",
+    "TREC_07",
+    "hf_drorrabin",
+    "hf_jmmrcp_ibm",
+    "hf_puyang_seven:Assassin",
+    "hf_puyang_seven:CEAS-08",
+    "hf_puyang_seven:Enron",
+    "hf_puyang_seven:Ling",
+    "hf_puyang_seven:TREC-05",
+    "hf_puyang_seven:TREC-06",
+    "hf_puyang_seven:TREC-07",
+    "kaggle_greco_human_llm",
+    "mendeley_spaphish"
+  ],
+  "n_usable": 215007,
+  "SLCI_all_development": 0.053538663251176066
+}

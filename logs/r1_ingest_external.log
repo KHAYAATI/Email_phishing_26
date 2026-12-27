@@ -1,0 +1,127 @@
+{
+ "ApacheLists": {
+  "rows": 18026,
+  "usable": 17885,
+  "modern": true,
+  "by_class": {
+   "legitimate": 17885
+  },
+  "by_origin_and_label": {
+   "human|label=0": 17885
+  },
+  "years": [
+   2015,
+   2026
+  ]
+ },
+ "PhishFuzzer_LLM": {
+  "rows": 19800,
+  "usable": 8706,
+  "modern": true,
+  "by_class": {
+   "spam": 6150,
+   "phishing": 1920,
+   "legitimate": 636
+  },
+  "by_origin_and_label": {
+   "llm|label=0": 636,
+   "llm|label=1": 8070
+  },
+  "years": [
+   2026,
+   2026
+  ]
+ },
+ "PhishFuzzer_human": {
+  "rows": 3300,
+  "usable": 1450,
+  "modern": true,
+  "by_class": {
+   "spam": 1025,
+   "phishing": 319,
+   "legitimate": 106
+  },
+  "by_origin_and_label": {
+   "human|label=0": 106,
+   "human|label=1": 1344
+  },
+  "years": [
+   2002,
+   2026
+  ]
+ },
+ "PhishingPot": {
+  "rows": 12864,
+  "usable": 11559,
+  "modern": true,
+  "by_class": {
+   "phishing": 11559
+  },
+  "by_origin_and_label": {
+   "human|label=1": 11559
+  },
+  "years": [
+   2019,
+   2026
+  ]
+ },
+ "hf_drorrabin": {
+  "rows": 8623,
+  "usable": 8623,
+  "modern": false,
+  "by_class": {
+   "legitimate": 5696,
+   "phishing": 2927
+  },
+  "by_origin_and_label": {},
+  "years": [
+   null,
+   null
+  ]
+ },
+ "hf_jmmrcp_ibm": {
+  "rows": 308,
+  "usable": 308,
+  "modern": false,
+  "by_class": {
+   "spam": 258,
+   "legitimate": 50
+  },
+  "by_origin_and_label": {},
+  "years": [
+   null,
+   null
+  ]
+ },
+ "kaggle_greco_human_llm": {
+  "rows": 1989,
+  "usable": 1989,
+  "modern": true,
+  "by_class": {
+   "legitimate": 998,
+   "phishing": 991
+  },
+  "by_origin_and_label": {
+   "llm|label=0": 998,
+   "llm|label=1": 991
+  },
+  "years": [
+   null,
+   null
+  ]
+ },
+ "mendeley_spaphish": {
+  "rows": 1361,
+  "usable": 1361,
+  "modern": true,
+  "by_class": {
+   "phishing": 726,
+   "legitimate": 635
+  },
+  "by_origin_and_label": {},
+  "years": [
+   2014,
+   2025
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+source,legitimate,phishing,spam,total,years
+ApacheLists,17885,0,0,17885,2015-2026
+PhishFuzzer_LLM,636,1920,6150,8706,2026-2026
+PhishFuzzer_human,106,319,1025,1450,2002-2026
+PhishingPot,0,11559,0,11559,2019-2026
+hf_drorrabin,5696,2927,0,8623,n/a
+hf_jmmrcp_ibm,50,0,258,308,n/a
+kaggle_greco_human_llm,998,991,0,1989,n/a
+mendeley_spaphish,635,726,0,1361,2014-2025

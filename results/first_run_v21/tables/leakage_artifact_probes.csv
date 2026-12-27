@@ -1,0 +1,6 @@
+probe,balanced_accuracy,macro_f1,chance,roc_auc,SLCI,mutual_information_bits,label_entropy_bits,single_class_sources
+source_from_text,0.6143172830349158,0.6038926504724371,0.09090909090909091,,,,,
+source_from_format_and_missingness,0.3882023239160816,0.3677562599861183,0.09090909090909091,,,,,
+label_from_missingness_only,,,0.5,0.5304154375471376,,,,
+label_from_source_only,,,,,0.053538663251176066,0.05347105945216392,0.998737290120693,"['Nazario', 'Nigerian_Fraud']"
+period_from_text,0.9059265634302834,,0.3333333333333333,,,,,

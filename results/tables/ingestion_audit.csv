@@ -1,0 +1,54 @@
+dataset,group,role,rel_path,reader,label_rule,rows_raw,skipped_lines,rows_valid,parse_loss,n_pos,n_neg,status
+CEAS_08,zenodo_champa,development,ceas_08.csv,pandas,in-file label column,39154,0,39154.0,0.0,21842.0,17312.0,OK
+Enron,zenodo_champa,development,enron.csv,pandas,in-file label column,29767,0,29767.0,0.0,13976.0,15791.0,OK
+Ling,zenodo_champa,development,ling.csv,pandas,in-file label column,2859,0,2859.0,0.0,458.0,2401.0,OK
+Nazario,zenodo_champa,development,nazario.csv,pandas,in-file label column,1565,0,1563.0,0.0013,1563.0,0.0,OK
+Nazario_5,zenodo_champa,development,nazario_5.csv,pandas,in-file label column,3065,0,3063.0,0.0007,1563.0,1500.0,OK
+Nigerian_5,zenodo_champa,development,nigerian_5.csv,pandas,in-file label column,6331,0,6330.0,0.0002,3331.0,2999.0,OK
+Nigerian_Fraud,zenodo_champa,development,nigerian_fraud.csv,pandas,in-file label column,3332,0,3331.0,0.0003,3331.0,0.0,OK
+SpamAssasin,zenodo_champa,development,spamassasin.csv,pandas,in-file label column,5809,0,5807.0,0.0003,1716.0,4091.0,OK
+TREC_05,zenodo_champa,development,trec_05.csv,pandas,in-file label column,55990,0,55274.0,0.0128,22945.0,32329.0,OK
+TREC_06,zenodo_champa,development,trec_06.csv,pandas,in-file label column,16457,0,16399.0,0.0035,3988.0,12411.0,OK
+TREC_07,zenodo_champa,development,trec_07.csv,pandas,in-file label column,53757,0,53757.0,0.0,29399.0,24358.0,OK
+hf_puyang_seven,hf_puyang_seven,derived_mirror,default/test-00000.parquet,pandas,in-file label column,20304,0,20304.0,0.0,9434.0,10870.0,OK
+hf_puyang_seven,hf_puyang_seven,derived_mirror,default/test-00001.parquet,pandas,in-file label column,20300,0,20300.0,0.0,9432.0,10868.0,OK
+hf_puyang_seven,hf_puyang_seven,derived_mirror,default/train-00000.parquet,pandas,in-file label column,162413,0,162409.0,0.0,75458.0,86951.0,OK
+hf_jmmrcp_ibm,hf_jmmrcp_ibm,external_test_unknown_provenance,default/test-00000.parquet,pandas,in-file label column,1668,0,1668.0,0.0,867.0,801.0,OK
+hf_jmmrcp_ibm,hf_jmmrcp_ibm,external_test_unknown_provenance,default/train-00000.parquet,pandas,in-file label column,15004,0,15003.0,0.0001,7468.0,7535.0,OK
+hf_drorrabin,hf_drorrabin,external_test_complementary,default/test-00000.parquet,pandas,in-file label column,3705,0,3705.0,0.0,336.0,3369.0,OK
+hf_drorrabin,hf_drorrabin,external_test_complementary,default/train-00000.parquet,pandas,in-file label column,26946,0,26946.0,0.0,13473.0,13473.0,OK
+kaggle_greco_human_llm,kaggle_greco_human_llm,external_test_llm,human-generated/legit.csv,pandas,file rule 'human-generated/legit.csv' -> label 0,1000,0,1000.0,0.0,0.0,1000.0,OK
+kaggle_greco_human_llm,kaggle_greco_human_llm,external_test_llm,human-generated/phishing.csv,pandas,file rule 'human-generated/phishing.csv' -> label 1,1000,0,998.0,0.002,998.0,0.0,OK
+kaggle_greco_human_llm,kaggle_greco_human_llm,external_test_llm,llm-generated/legit.csv,text_label/csv_last_field,file rule 'llm-generated/legit.csv' -> label 0,1000,0,1000.0,0.0,0.0,1000.0,OK
+kaggle_greco_human_llm,kaggle_greco_human_llm,external_test_llm,llm-generated/phishing.csv,text_label/csv_last_field,file rule 'llm-generated/phishing.csv' -> label 1,1000,0,1000.0,0.0,1000.0,0.0,OK
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,spaphish dataset - dib.csv,pandas,in-file label column,1395,0,1395.0,0.0,731.0,664.0,OK
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/attachment_statistics.csv,pandas,,2,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/attachment_type_frequencies.csv,pandas,,25,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/attachment_unit_size_statistics.csv,pandas,,8,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/baseline_metrics.csv,pandas,,2,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/bias_bucket_chi2.csv,pandas,,3,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/bias_effect_sizes_label_vs_rest.csv,pandas,,12,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/bias_feature_label_association.csv,pandas,,24,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/bias_temporal_label_distribution.csv,pandas,,82,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/bias_temporal_label_proportions.csv,pandas,,82,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/data_dictionary_auto.csv,pandas,,47,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/dataset_schema_tabular.csv,pandas,,47,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/email_length_statistics.csv,pandas,,4,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/emails_over_time_year_month.csv,pandas,,82,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/examples_by_label.csv,pandas,,16,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/examples_high_pop.csv,pandas,,32,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/hops_statistics.csv,pandas,,8,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/label_distribution.csv,pandas,,2,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/label_sanity_anomalies.csv,pandas,,288,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/label_sanity_check.csv,pandas,,4,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/missingness_summary.csv,pandas,,47,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/outputs_manifest.csv,pandas,,113,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/pop_descriptive_statistics_by_rater.csv,pandas,,15,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/pop_justifications_overview.csv,pandas,,15,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/pop_label_association_tests.csv,pandas,,5,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/pop_reliability_icc_and_correlations.csv,pandas,,5,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/univariate_categorical_summary.csv,pandas,,22,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/univariate_numeric_summary.csv,pandas,,25,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/url_domain_frequencies.csv,pandas,,973,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/url_scheme_frequencies.csv,pandas,,2,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)
+mendeley_spaphish,mendeley_spaphish,external_test_multilingual,tables/url_statistics.csv,pandas,,11,0,,,,,EXCLUDED: no body/text column (add sources[].columns mapping)

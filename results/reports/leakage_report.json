@@ -1,0 +1,86 @@
+{
+  "L1_exact_raw": {
+    "groups": 196947,
+    "rows_in_groups": 399053,
+    "redundant_rows": 202106,
+    "label_conflict_groups": 0
+  },
+  "L1_exact_body": {
+    "groups": 197557,
+    "rows_in_groups": 400295,
+    "redundant_rows": 202738,
+    "label_conflict_groups": 0
+  },
+  "L1_exact_urlset": {
+    "groups": 34931,
+    "rows_in_groups": 190422,
+    "redundant_rows": 155491,
+    "label_conflict_groups": 70
+  },
+  "L2_normalised": {
+    "groups": 193505,
+    "rows_in_groups": 416477,
+    "redundant_rows": 222972,
+    "label_conflict_groups": 1
+  },
+  "L3_near_duplicates": {
+    "verified_links_campaign_threshold": 4755153,
+    "near_dup_pairs": 1685214,
+    "oversized_buckets_chunked": 478,
+    "rows_in_near_dup_clusters": 448931,
+    "tfidf_char_cosine_mean": 0.9272878872609644,
+    "tfidf_cosine_agreement": 0.6785
+  },
+  "L4_campaigns": {
+    "n_campaign_ids": 112738,
+    "multi_email_campaigns": 107277,
+    "largest_campaign": 38171,
+    "campaigns_spanning_sources": 106267,
+    "campaigns_with_mixed_labels": 127
+  },
+  "L6_artifacts": {
+    "probes": [
+      {
+        "probe": "source_from_text",
+        "balanced_accuracy": 0.6142542341196596,
+        "macro_f1": 0.604009681481132,
+        "chance": 0.09090909090909091
+      },
+      {
+        "probe": "source_from_format_and_missingness",
+        "balanced_accuracy": 0.3876617550799274,
+        "macro_f1": 0.3670722267705537,
+        "chance": 0.09090909090909091
+      },
+      {
+        "probe": "label_from_missingness_only",
+        "roc_auc": 0.5302693414391568,
+        "chance": 0.5
+      },
+      {
+        "probe": "label_from_source_only",
+        "SLCI": 0.05358495988959197,
+        "mutual_information_bits": 0.05351745268007144,
+        "label_entropy_bits": 0.9987401836325038,
+        "single_class_sources": [
+          "Nazario",
+          "Nigerian_Fraud"
+        ]
+      },
+      {
+        "probe": "period_from_text",
+        "balanced_accuracy": 0.9055092669297693,
+        "chance": 0.3333333333333333
+      }
+    ],
+    "source_label_confound": {
+      "SLCI": 0.05358495988959197,
+      "mutual_information_bits": 0.05351745268007144,
+      "label_entropy_bits": 0.9987401836325038,
+      "single_class_sources": [
+        "Nazario",
+        "Nigerian_Fraud"
+      ]
+    }
+  }
+}

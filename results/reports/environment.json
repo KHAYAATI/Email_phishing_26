@@ -1,0 +1,22 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 12,
+  "time_utc": "2026-12-21T11:44:07Z",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.16.3",
+  "matplotlib": "3.10.0",
+  "seaborn": "0.13.2",
+  "networkx": "3.7",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "lightgbm": "4.6.0",
+  "xgboost": "3.4.1",
+  "datasketch": null,
+  "pyarrow": "23.0.1",
+  "ram_gb": 56.9,
+  "cuda": true
+}

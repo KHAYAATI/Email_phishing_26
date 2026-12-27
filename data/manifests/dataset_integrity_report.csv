@@ -1,0 +1,24 @@
+dataset,file,reader,skipped_lines,rows,invalid_labels,empty_body,constant_columns,missing_subject,missing_body,missing_sender,missing_receiver,missing_date,missing_urls,label_missing_rate_pos,label_missing_rate_neg,parse_loss
+CEAS_08,ceas_08.csv,pandas,0,39154,0,0,,0.0007,0.0,0.0,0.0118,0.0,0.0,0.0,0.0066,0.0
+Enron,enron.csv,pandas,0,29767,0,0,,0.0067,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Ling,ling.csv,pandas,0,2859,0,0,,0.0217,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Nazario,nazario.csv,pandas,0,1565,0,2,label,0.0026,0.0,0.0,0.0613,0.0006,0.0,0.0155,,0.0013
+Nazario_5,nazario_5.csv,pandas,0,3065,0,2,,0.0163,0.0,0.0007,0.0369,0.001,0.0,0.0155,0.0035,0.0007
+Nigerian_5,nigerian_5.csv,pandas,0,6331,0,1,,0.0167,0.0,0.0534,0.2139,0.0774,0.0,0.1603,0.0038,0.0002
+Nigerian_Fraud,nigerian_fraud.csv,pandas,0,3332,0,1,label,0.0117,0.0,0.0993,0.3974,0.1447,0.0,0.1603,,0.0003
+SpamAssasin,spamassasin.csv,pandas,0,5809,0,2,,0.0028,0.0002,0.0,0.0362,0.0,0.0,0.0068,0.01,0.0003
+TREC_05,trec_05.csv,pandas,0,55990,715,577,,0.0339,0.0103,0.0003,0.0396,0.0321,0.0128,0.0288,0.0038,0.0128
+TREC_06,trec_06.csv,pandas,0,16457,57,42,,0.0229,0.0026,0.0163,0.0326,0.03,0.0035,0.029,0.0158,0.0035
+TREC_07,trec_07.csv,pandas,0,53757,0,0,,0.0084,0.0,0.0,0.006,0.0004,0.0,0.0028,0.0002,0.0
+hf_puyang_seven,default/test-00000.parquet,pandas,0,20304,0,0,,0.0,0.0,0.1657,0.1657,0.1825,0.1657,0.164,0.175,0.0
+hf_puyang_seven,default/test-00001.parquet,pandas,0,20300,0,0,,0.0,0.0,0.1538,0.1538,0.1715,0.1538,0.1517,0.1639,0.0
+hf_puyang_seven,default/train-00000.parquet,pandas,0,162413,0,4,,0.0,0.0,0.1609,0.1609,0.1779,0.1609,0.1595,0.1702,0.0
+hf_jmmrcp_ibm,default/test-00000.parquet,pandas,0,1668,0,0,,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+hf_jmmrcp_ibm,default/train-00000.parquet,pandas,0,15004,0,1,,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0001
+hf_drorrabin,default/test-00000.parquet,pandas,0,3705,0,0,,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+hf_drorrabin,default/train-00000.parquet,pandas,0,26946,0,0,,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+kaggle_greco_human_llm,human-generated/legit.csv,pandas,0,1000,0,0,label,0.0,0.0,0.0,0.016,0.0,0.0,,0.004,0.0
+kaggle_greco_human_llm,human-generated/phishing.csv,pandas,0,1000,0,2,label,0.002,0.0,0.0,0.022,0.0,0.0,0.0055,,0.002
+kaggle_greco_human_llm,llm-generated/legit.csv,text_label/csv_last_field,0,1000,0,0,label,1.0,0.0,1.0,1.0,1.0,1.0,,1.0,0.0
+kaggle_greco_human_llm,llm-generated/phishing.csv,text_label/csv_last_field,0,1000,0,0,label,1.0,0.0,1.0,1.0,1.0,1.0,1.0,,0.0
+mendeley_spaphish,spaphish dataset - dib.csv,pandas,0,1395,0,0,,0.0022,0.0,1.0,1.0,0.0172,0.1398,0.5178,0.5629,0.0

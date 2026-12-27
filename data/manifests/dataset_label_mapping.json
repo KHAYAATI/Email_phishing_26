@@ -1,0 +1,225 @@
+{
+  "CEAS_08|CEAS_08.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 21842,
+      "0": 17312
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  },
+  "Enron|Enron.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 15791,
+      "1": 13976
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "Ling|Ling.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 2401,
+      "1": 458
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "Nazario|Nazario.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 1565
+    },
+    "mapping": {
+      "1": 1
+    }
+  },
+  "Nazario_5|Nazario_5.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 1565,
+      "0": 1500
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  },
+  "Nigerian_5|Nigerian_5.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 3332,
+      "0": 2999
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  },
+  "Nigerian_Fraud|Nigerian_Fraud.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 3332
+    },
+    "mapping": {
+      "1": 1
+    }
+  },
+  "SpamAssasin|SpamAssasin.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 4091,
+      "1": 1718
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "TREC_05|TREC_05.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "0.0": 32329,
+      "1.0": 22946,
+      "nan": 715
+    },
+    "mapping": {
+      "0.0": 0,
+      "1.0": 1,
+      "nan": "INVALID"
+    }
+  },
+  "TREC_06|TREC_06.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "0.0": 12411,
+      "1.0": 3989,
+      "nan": 57
+    },
+    "mapping": {
+      "0.0": 0,
+      "1.0": 1,
+      "nan": "INVALID"
+    }
+  },
+  "TREC_07|TREC_07.csv": {
+    "label_column": "label",
+    "observed_counts": {
+      "1": 29399,
+      "0": 24358
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  },
+  "hf_puyang_seven|test-00000.parquet": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 10870,
+      "1": 9434
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "hf_puyang_seven|test-00001.parquet": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 10868,
+      "1": 9432
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "hf_puyang_seven|train-00000.parquet": {
+    "label_column": "label",
+    "observed_counts": {
+      "0": 86951,
+      "1": 75462
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "hf_jmmrcp_ibm|test-00000.parquet": {
+    "label_column": "target",
+    "observed_counts": {
+      "1": 867,
+      "0": 801
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  },
+  "hf_jmmrcp_ibm|train-00000.parquet": {
+    "label_column": "target",
+    "observed_counts": {
+      "0": 7535,
+      "1": 7469
+    },
+    "mapping": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "hf_drorrabin|test-00000.parquet": {
+    "label_column": "email_type",
+    "observed_counts": {
+      "safe email": 3369,
+      "phishing email": 336
+    },
+    "mapping": {
+      "safe email": 0,
+      "phishing email": 1
+    }
+  },
+  "hf_drorrabin|train-00000.parquet": {
+    "label_column": "email_type",
+    "observed_counts": {
+      "phishing email": 13473,
+      "safe email": 13473
+    },
+    "mapping": {
+      "phishing email": 1,
+      "safe email": 0
+    }
+  },
+  "kaggle_greco_human_llm|legit.csv": {
+    "label_column": "label",
+    "rule": "label 0 and origin llm from file rule 'llm-generated/legit.csv'",
+    "in_file_label_counts": {
+      "1": 1000
+    }
+  },
+  "kaggle_greco_human_llm|phishing.csv": {
+    "label_column": "label",
+    "rule": "label 1 and origin llm from file rule 'llm-generated/phishing.csv'",
+    "in_file_label_counts": {
+      "1": 1000
+    }
+  },
+  "mendeley_spaphish|Spaphish dataset - DiB.csv": {
+    "label_column": "Label",
+    "observed_counts": {
+      "1": 731,
+      "0": 664
+    },
+    "mapping": {
+      "1": 1,
+      "0": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+model,novelty_kind,external_set,auroc_in_vs_ext
+PACEX2,knn,ext_PhishFuzzer_LLM,0.7537559066596347
+PACEX2,knn,ext_PhishFuzzer_human,0.7432340792425138
+PACEX2,knn,ext_hf_drorrabin,0.5301092222211248
+PACEX2,knn,ext_hf_jmmrcp_ibm,0.8242351174005851
+PACEX2,knn,ext_kaggle_greco_human_llm,0.6636123433626608
+PACEX2,knn,ext_mendeley_spaphish,0.8194090478633159
+PACEX2,knn,ext_modern_all,0.8571731890357361
+PACEX2,knn,ext_modern_excl_spaphish,0.8584090205329029

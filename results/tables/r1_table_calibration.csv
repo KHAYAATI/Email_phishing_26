@@ -1,0 +1,13 @@
+model,ECE
+PACE-X v2.1,0.0041
+PACE-X v2.1-ID,0.0024
+PACE-X v1,0.0112
+DistilBERT,0.0095
+MiniLM+LR,0.0061
+Linear SVM,0.0087
+Log. reg.,0.0141
+MLP,0.012
+HGB,0.0066
+TF-IDF LR,0.0264
+Random forest,0.0867
+Multin. NB,0.0224

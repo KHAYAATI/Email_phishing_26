@@ -1,0 +1,8 @@
+protocol,test,n,errors,auroc_uncertainty,auroc_novelty,auroc_combined
+within,within_pooled,39754.0,514.333,0.962,0.778,0.946
+within,ext_hf_drorrabin,8623.0,1764.333,0.823,0.552,0.762
+within,ext_hf_jmmrcp_ibm,308.0,19.0,0.903,0.615,0.875
+within,ext_mendeley_spaphish,1361.0,616.667,0.698,0.357,0.738
+within,ext_modern_all,42950.0,4759.333,0.817,0.324,0.827
+fused,zenodo_locked_test,39754.0,586.667,0.96,0.771,0.952
+fused,modern_all,14048.0,459.0,0.922,0.643,0.918

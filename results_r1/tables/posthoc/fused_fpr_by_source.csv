@@ -1,0 +1,337 @@
+model,seed,source,n_legitimate,false_positives,fpr,fpr_lo95,fpr_hi95,n_malicious,recall
+PACEX2_ID,1234,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+PACEX2_ID,1234,PhishFuzzer_LLM,336,187,0.55655,0.50164,0.61045,4014,0.99278
+PACEX2_ID,1234,PhishFuzzer_human,57,30,0.52632,0.38965,0.66015,668,0.96856
+PACEX2_ID,1234,PhishingPot,0,0,,,,5678,0.99472
+PACEX2_ID,1234,kaggle_greco_human_llm,490,9,0.01837,0.00843,0.03458,504,0.97421
+PACEX2_ID,1234,mendeley_spaphish,186,23,0.12366,0.08003,0.17975,622,0.80707
+PACEX2_ID,1234,ALL modern sources,2561,255,0.09957,0.08824,0.11182,11486,0.98146
+PACEX2_ID,3407,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+PACEX2_ID,3407,PhishFuzzer_LLM,294,162,0.55102,0.49219,0.60881,4056,0.99186
+PACEX2_ID,3407,PhishFuzzer_human,54,28,0.51852,0.37837,0.65657,671,0.96572
+PACEX2_ID,3407,PhishingPot,0,0,,,,5677,0.99366
+PACEX2_ID,3407,kaggle_greco_human_llm,491,9,0.01833,0.00842,0.03451,503,0.95626
+PACEX2_ID,3407,mendeley_spaphish,186,25,0.13441,0.08891,0.19199,623,0.82825
+PACEX2_ID,3407,ALL modern sources,2517,230,0.09138,0.0804,0.10331,11530,0.98083
+PACEX2_ID,777,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+PACEX2_ID,777,PhishFuzzer_LLM,354,207,0.58475,0.53147,0.63659,3996,0.99299
+PACEX2_ID,777,PhishFuzzer_human,58,27,0.46552,0.3334,0.60128,667,0.96252
+PACEX2_ID,777,PhishingPot,0,0,,,,5679,0.99437
+PACEX2_ID,777,kaggle_greco_human_llm,504,13,0.02579,0.0138,0.0437,490,0.98367
+PACEX2_ID,777,mendeley_spaphish,186,24,0.12903,0.08445,0.18588,624,0.80128
+PACEX2_ID,777,ALL modern sources,2594,277,0.10678,0.09516,0.11931,11456,0.98106
+PACEX2,1234,ApacheLists,1492,4,0.00268,0.00073,0.00685,0,
+PACEX2,1234,PhishFuzzer_LLM,336,131,0.38988,0.33742,0.4443,4014,0.98281
+PACEX2,1234,PhishFuzzer_human,57,17,0.29825,0.18429,0.43403,668,0.94461
+PACEX2,1234,PhishingPot,0,0,,,,5678,0.99419
+PACEX2,1234,kaggle_greco_human_llm,490,6,0.01224,0.00451,0.02646,504,0.97817
+PACEX2,1234,mendeley_spaphish,186,22,0.11828,0.07563,0.17359,622,0.80707
+PACEX2,1234,ALL modern sources,2561,180,0.07029,0.06069,0.08088,11486,0.97649
+PACEX2,3407,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+PACEX2,3407,PhishFuzzer_LLM,294,114,0.38776,0.33174,0.44606,4056,0.98077
+PACEX2,3407,PhishFuzzer_human,54,19,0.35185,0.22681,0.49376,671,0.95678
+PACEX2,3407,PhishingPot,0,0,,,,5677,0.99472
+PACEX2,3407,kaggle_greco_human_llm,491,11,0.0224,0.01124,0.03973,503,0.97217
+PACEX2,3407,mendeley_spaphish,186,23,0.12366,0.08003,0.17975,623,0.79936
+PACEX2,3407,ALL modern sources,2517,172,0.06834,0.05879,0.0789,11530,0.97606
+PACEX2,777,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+PACEX2,777,PhishFuzzer_LLM,354,140,0.39548,0.3442,0.44853,3996,0.98273
+PACEX2,777,PhishFuzzer_human,58,19,0.32759,0.21005,0.46341,667,0.94453
+PACEX2,777,PhishingPot,0,0,,,,5679,0.99331
+PACEX2,777,kaggle_greco_human_llm,504,8,0.01587,0.00688,0.03104,490,0.98367
+PACEX2,777,mendeley_spaphish,186,21,0.1129,0.07126,0.1674,624,0.78526
+PACEX2,777,ALL modern sources,2594,193,0.0744,0.0646,0.08518,11456,0.97503
+PACEX_full,1234,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+PACEX_full,1234,PhishFuzzer_LLM,336,248,0.7381,0.68762,0.78431,4014,0.99352
+PACEX_full,1234,PhishFuzzer_human,57,36,0.63158,0.49345,0.75554,668,0.96108
+PACEX_full,1234,PhishingPot,0,0,,,,5678,0.99207
+PACEX_full,1234,kaggle_greco_human_llm,490,36,0.07347,0.05198,0.10026,504,0.97619
+PACEX_full,1234,mendeley_spaphish,186,15,0.08065,0.04584,0.12952,622,0.60772
+PACEX_full,1234,ALL modern sources,2561,340,0.13276,0.11985,0.14652,11486,0.96927
+PACEX_full,3407,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+PACEX_full,3407,PhishFuzzer_LLM,294,183,0.62245,0.56432,0.67808,4056,0.9894
+PACEX_full,3407,PhishFuzzer_human,54,32,0.59259,0.45034,0.72432,671,0.96721
+PACEX_full,3407,PhishingPot,0,0,,,,5677,0.99243
+PACEX_full,3407,kaggle_greco_human_llm,491,71,0.1446,0.11469,0.17887,503,0.96223
+PACEX_full,3407,mendeley_spaphish,186,20,0.10753,0.06693,0.16117,623,0.5634
+PACEX_full,3407,ALL modern sources,2517,312,0.12396,0.11133,0.13747,11530,0.96539
+PACEX_full,777,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+PACEX_full,777,PhishFuzzer_LLM,354,255,0.72034,0.67046,0.76649,3996,0.99174
+PACEX_full,777,PhishFuzzer_human,58,32,0.55172,0.41542,0.68256,667,0.95802
+PACEX_full,777,PhishingPot,0,0,,,,5679,0.98979
+PACEX_full,777,kaggle_greco_human_llm,504,39,0.07738,0.0556,0.10427,490,0.96939
+PACEX_full,777,mendeley_spaphish,186,25,0.13441,0.08891,0.19199,624,0.79647
+PACEX_full,777,ALL modern sources,2594,356,0.13724,0.12422,0.15108,11456,0.97722
+emb_lr,1234,ApacheLists,1492,10,0.0067,0.00322,0.01229,0,
+emb_lr,1234,PhishFuzzer_LLM,336,269,0.8006,0.75381,0.84199,4014,0.8712
+emb_lr,1234,PhishFuzzer_human,57,39,0.68421,0.54757,0.80095,668,0.71407
+emb_lr,1234,PhishingPot,0,0,,,,5678,0.96566
+emb_lr,1234,kaggle_greco_human_llm,490,351,0.71633,0.67417,0.75585,504,0.87698
+emb_lr,1234,mendeley_spaphish,186,123,0.66129,0.58842,0.72892,622,0.76849
+emb_lr,1234,ALL modern sources,2561,792,0.30925,0.29139,0.32756,11486,0.90345
+emb_lr,3407,ApacheLists,1492,14,0.00938,0.00514,0.01569,0,
+emb_lr,3407,PhishFuzzer_LLM,294,233,0.79252,0.74162,0.83741,4056,0.85207
+emb_lr,3407,PhishFuzzer_human,54,34,0.62963,0.48742,0.75709,671,0.72578
+emb_lr,3407,PhishingPot,0,0,,,,5677,0.96142
+emb_lr,3407,kaggle_greco_human_llm,491,356,0.72505,0.68326,0.7641,503,0.85288
+emb_lr,3407,mendeley_spaphish,186,127,0.6828,0.6107,0.74896,623,0.78331
+emb_lr,3407,ALL modern sources,2517,764,0.30354,0.28561,0.32192,11530,0.89488
+emb_lr,777,ApacheLists,1492,11,0.00737,0.00369,0.01315,0,
+emb_lr,777,PhishFuzzer_LLM,354,271,0.76554,0.71787,0.8087,3996,0.88764
+emb_lr,777,PhishFuzzer_human,58,40,0.68966,0.55456,0.80461,667,0.73313
+emb_lr,777,PhishingPot,0,0,,,,5679,0.9514
+emb_lr,777,kaggle_greco_human_llm,504,375,0.74405,0.70359,0.78161,490,0.89388
+emb_lr,777,mendeley_spaphish,186,132,0.70968,0.63876,0.77377,624,0.81731
+emb_lr,777,ALL modern sources,2594,829,0.31958,0.30166,0.33792,11456,0.90669
+gbm,1234,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+gbm,1234,PhishFuzzer_LLM,336,208,0.61905,0.56477,0.67121,4014,0.99253
+gbm,1234,PhishFuzzer_human,57,42,0.73684,0.60337,0.84462,668,0.98054
+gbm,1234,PhishingPot,0,0,,,,5678,0.99119
+gbm,1234,kaggle_greco_human_llm,490,39,0.07959,0.05721,0.1072,504,0.94048
+gbm,1234,mendeley_spaphish,186,16,0.08602,0.04997,0.13593,622,0.44051
+gbm,1234,ALL modern sources,2561,310,0.12105,0.10866,0.13431,11486,0.95899
+gbm,3407,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+gbm,3407,PhishFuzzer_LLM,294,184,0.62585,0.56779,0.68135,4056,0.99137
+gbm,3407,PhishFuzzer_human,54,37,0.68519,0.54448,0.80476,671,0.98063
+gbm,3407,PhishingPot,0,0,,,,5677,0.99119
+gbm,3407,kaggle_greco_human_llm,491,27,0.05499,0.03655,0.079,503,0.93638
+gbm,3407,mendeley_spaphish,186,16,0.08602,0.04997,0.13593,623,0.28571
+gbm,3407,ALL modern sources,2517,270,0.10727,0.09544,0.12002,11530,0.95013
+gbm,777,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+gbm,777,PhishFuzzer_LLM,354,209,0.5904,0.53718,0.64209,3996,0.99099
+gbm,777,PhishFuzzer_human,58,38,0.65517,0.5188,0.7751,667,0.98201
+gbm,777,PhishingPot,0,0,,,,5679,0.99014
+gbm,777,kaggle_greco_human_llm,504,28,0.05556,0.03723,0.0793,490,0.94898
+gbm,777,mendeley_spaphish,186,20,0.10753,0.06693,0.16117,624,0.42308
+gbm,777,ALL modern sources,2594,300,0.11565,0.10359,0.12859,11456,0.95731
+linsvm,1234,ApacheLists,1492,7,0.00469,0.00189,0.00964,0,
+linsvm,1234,PhishFuzzer_LLM,336,202,0.60119,0.54664,0.65394,4014,0.99028
+linsvm,1234,PhishFuzzer_human,57,25,0.4386,0.30742,0.57638,668,0.9491
+linsvm,1234,PhishingPot,0,0,,,,5678,0.99278
+linsvm,1234,kaggle_greco_human_llm,490,22,0.0449,0.02835,0.06719,504,0.98611
+linsvm,1234,mendeley_spaphish,186,35,0.18817,0.13471,0.25186,622,0.85691
+linsvm,1234,ALL modern sources,2561,291,0.11363,0.10159,0.12656,11486,0.98172
+linsvm,3407,ApacheLists,1492,5,0.00335,0.00109,0.0078,0,
+linsvm,3407,PhishFuzzer_LLM,294,161,0.54762,0.48879,0.60548,4056,0.97461
+linsvm,3407,PhishFuzzer_human,54,26,0.48148,0.34343,0.62163,671,0.93592
+linsvm,3407,PhishingPot,0,0,,,,5677,0.99225
+linsvm,3407,kaggle_greco_human_llm,491,23,0.04684,0.02992,0.06946,503,0.96024
+linsvm,3407,mendeley_spaphish,186,34,0.1828,0.13004,0.24596,623,0.86998
+linsvm,3407,ALL modern sources,2517,249,0.09893,0.08754,0.11126,11530,0.97476
+linsvm,777,ApacheLists,1492,8,0.00536,0.00232,0.01054,0,
+linsvm,777,PhishFuzzer_LLM,354,219,0.61864,0.56581,0.66947,3996,0.98624
+linsvm,777,PhishFuzzer_human,58,25,0.43103,0.30162,0.56773,667,0.94153
+linsvm,777,PhishingPot,0,0,,,,5679,0.99208
+linsvm,777,kaggle_greco_human_llm,504,23,0.04563,0.02915,0.06769,490,0.97551
+linsvm,777,mendeley_spaphish,186,40,0.21505,0.1583,0.28112,624,0.86699
+linsvm,777,ALL modern sources,2594,315,0.12143,0.1091,0.13463,11456,0.97957
+logreg,1234,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+logreg,1234,PhishFuzzer_LLM,336,234,0.69643,0.6442,0.74516,4014,0.98979
+logreg,1234,PhishFuzzer_human,57,29,0.50877,0.3729,0.6437,668,0.94611
+logreg,1234,PhishingPot,0,0,,,,5678,0.99331
+logreg,1234,kaggle_greco_human_llm,490,39,0.07959,0.05721,0.1072,504,0.97619
+logreg,1234,mendeley_spaphish,186,38,0.2043,0.14882,0.26946,622,0.78457
+logreg,1234,ALL modern sources,2561,346,0.1351,0.12209,0.14896,11486,0.97728
+logreg,3407,ApacheLists,1492,8,0.00536,0.00232,0.01054,0,
+logreg,3407,PhishFuzzer_LLM,294,169,0.57483,0.5161,0.63203,4056,0.97781
+logreg,3407,PhishFuzzer_human,54,29,0.53704,0.39609,0.67378,671,0.94635
+logreg,3407,PhishingPot,0,0,,,,5677,0.99313
+logreg,3407,kaggle_greco_human_llm,491,45,0.09165,0.06764,0.12071,503,0.96024
+logreg,3407,mendeley_spaphish,186,35,0.18817,0.13471,0.25186,623,0.71589
+logreg,3407,ALL modern sources,2517,286,0.11363,0.10149,0.12668,11530,0.9686
+logreg,777,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+logreg,777,PhishFuzzer_LLM,354,253,0.71469,0.66457,0.76117,3996,0.99024
+logreg,777,PhishFuzzer_human,58,33,0.56897,0.43227,0.69838,667,0.95652
+logreg,777,PhishingPot,0,0,,,,5679,0.99313
+logreg,777,kaggle_greco_human_llm,504,27,0.05357,0.0356,0.07699,490,0.96327
+logreg,777,mendeley_spaphish,186,37,0.19892,0.1441,0.26361,624,0.83173
+logreg,777,ALL modern sources,2594,356,0.13724,0.12422,0.15108,11456,0.97992
+mlp,1234,ApacheLists,1492,4,0.00268,0.00073,0.00685,0,
+mlp,1234,PhishFuzzer_LLM,336,193,0.5744,0.51959,0.6279,4014,0.99053
+mlp,1234,PhishFuzzer_human,57,30,0.52632,0.38965,0.66015,668,0.98054
+mlp,1234,PhishingPot,0,0,,,,5678,0.99489
+mlp,1234,kaggle_greco_human_llm,490,18,0.03673,0.02191,0.05744,504,0.96032
+mlp,1234,mendeley_spaphish,186,17,0.0914,0.05415,0.1423,622,0.3328
+mlp,1234,ALL modern sources,2561,262,0.1023,0.09083,0.11469,11486,0.95516
+mlp,3407,ApacheLists,1492,10,0.0067,0.00322,0.01229,0,
+mlp,3407,PhishFuzzer_LLM,294,119,0.40476,0.34817,0.4633,4056,0.97707
+mlp,3407,PhishFuzzer_human,54,25,0.46296,0.32622,0.60391,671,0.98361
+mlp,3407,PhishingPot,0,0,,,,5677,0.99154
+mlp,3407,kaggle_greco_human_llm,491,47,0.09572,0.07118,0.12526,503,0.95427
+mlp,3407,mendeley_spaphish,186,42,0.22581,0.16785,0.29272,623,0.66292
+mlp,3407,ALL modern sources,2517,243,0.09654,0.08528,0.10875,11530,0.96661
+mlp,777,ApacheLists,1492,8,0.00536,0.00232,0.01054,0,
+mlp,777,PhishFuzzer_LLM,354,165,0.4661,0.4132,0.51958,3996,0.98298
+mlp,777,PhishFuzzer_human,58,29,0.5,0.36577,0.63423,667,0.97451
+mlp,777,PhishingPot,0,0,,,,5679,0.99049
+mlp,777,kaggle_greco_human_llm,504,20,0.03968,0.0244,0.06062,490,0.93878
+mlp,777,mendeley_spaphish,186,13,0.06989,0.03774,0.11655,624,0.28205
+mlp,777,ALL modern sources,2594,235,0.09059,0.07982,0.1023,11456,0.94614
+mnb,1234,ApacheLists,1492,2,0.00134,0.00016,0.00483,0,
+mnb,1234,PhishFuzzer_LLM,336,303,0.90179,0.86484,0.93143,4014,0.98804
+mnb,1234,PhishFuzzer_human,57,41,0.7193,0.58457,0.83027,668,0.8982
+mnb,1234,PhishingPot,0,0,,,,5678,0.98591
+mnb,1234,kaggle_greco_human_llm,490,413,0.84286,0.80756,0.87395,504,0.99008
+mnb,1234,mendeley_spaphish,186,143,0.76882,0.7015,0.82736,622,0.97106
+mnb,1234,ALL modern sources,2561,902,0.35221,0.33369,0.37106,11486,0.98093
+mnb,3407,ApacheLists,1492,1,0.00067,2e-05,0.00373,0,
+mnb,3407,PhishFuzzer_LLM,294,262,0.89116,0.84983,0.92435,4056,0.97239
+mnb,3407,PhishFuzzer_human,54,39,0.72222,0.58356,0.83545,671,0.88077
+mnb,3407,PhishingPot,0,0,,,,5677,0.98961
+mnb,3407,kaggle_greco_human_llm,491,458,0.93279,0.9069,0.95329,503,0.99404
+mnb,3407,mendeley_spaphish,186,140,0.75269,0.68425,0.81289,623,0.95827
+mnb,3407,ALL modern sources,2517,900,0.35757,0.33882,0.37665,11530,0.97572
+mnb,777,ApacheLists,1492,1,0.00067,2e-05,0.00373,0,
+mnb,777,PhishFuzzer_LLM,354,323,0.91243,0.878,0.93972,3996,0.98749
+mnb,777,PhishFuzzer_human,58,41,0.7069,0.5727,0.81909,667,0.89055
+mnb,777,PhishingPot,0,0,,,,5679,0.98838
+mnb,777,kaggle_greco_human_llm,504,480,0.95238,0.92997,0.96925,490,0.99796
+mnb,777,mendeley_spaphish,186,147,0.79032,0.7247,0.84645,624,0.96474
+mnb,777,ALL modern sources,2594,992,0.38242,0.36367,0.40144,11456,0.98149
+rf,1234,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+rf,1234,PhishFuzzer_LLM,336,297,0.88393,0.84476,0.91615,4014,0.99552
+rf,1234,PhishFuzzer_human,57,55,0.96491,0.87893,0.99572,668,0.96407
+rf,1234,PhishingPot,0,0,,,,5678,0.99225
+rf,1234,kaggle_greco_human_llm,490,59,0.12041,0.09294,0.15256,504,0.9623
+rf,1234,mendeley_spaphish,186,20,0.10753,0.06693,0.16117,622,0.27331
+rf,1234,ALL modern sources,2561,437,0.17064,0.15625,0.18578,11486,0.95151
+rf,3407,ApacheLists,1492,3,0.00201,0.00041,0.00586,0,
+rf,3407,PhishFuzzer_LLM,294,275,0.93537,0.90092,0.96065,4056,0.99458
+rf,3407,PhishFuzzer_human,54,45,0.83333,0.70706,0.92085,671,0.98212
+rf,3407,PhishingPot,0,0,,,,5677,0.98996
+rf,3407,kaggle_greco_human_llm,491,43,0.08758,0.0641,0.11615,503,0.96421
+rf,3407,mendeley_spaphish,186,17,0.0914,0.05415,0.1423,623,0.18138
+rf,3407,ALL modern sources,2517,383,0.15217,0.13835,0.1668,11530,0.94631
+rf,777,ApacheLists,1492,8,0.00536,0.00232,0.01054,0,
+rf,777,PhishFuzzer_LLM,354,340,0.96045,0.93453,0.97821,3996,0.99875
+rf,777,PhishFuzzer_human,58,55,0.94828,0.8562,0.9892,667,0.98351
+rf,777,PhishingPot,0,0,,,,5679,0.98803
+rf,777,kaggle_greco_human_llm,504,64,0.12698,0.09918,0.15925,490,0.97755
+rf,777,mendeley_spaphish,186,17,0.0914,0.05415,0.1423,624,0.27724
+rf,777,ALL modern sources,2594,484,0.18658,0.17176,0.20212,11456,0.95234
+tfidf_word,1234,ApacheLists,1492,8,0.00536,0.00232,0.01054,0,
+tfidf_word,1234,PhishFuzzer_LLM,336,203,0.60417,0.54966,0.65682,4014,0.98356
+tfidf_word,1234,PhishFuzzer_human,57,25,0.4386,0.30742,0.57638,668,0.92814
+tfidf_word,1234,PhishingPot,0,0,,,,5678,0.98732
+tfidf_word,1234,kaggle_greco_human_llm,490,31,0.06327,0.04339,0.0886,504,0.93452
+tfidf_word,1234,mendeley_spaphish,186,41,0.22043,0.16307,0.28693,622,0.89711
+tfidf_word,1234,ALL modern sources,2561,308,0.12027,0.10791,0.13349,11486,0.97536
+tfidf_word,3407,ApacheLists,1492,6,0.00402,0.00148,0.00873,0,
+tfidf_word,3407,PhishFuzzer_LLM,294,180,0.61224,0.55394,0.66826,4056,0.98299
+tfidf_word,3407,PhishFuzzer_human,54,32,0.59259,0.45034,0.72432,671,0.94337
+tfidf_word,3407,PhishingPot,0,0,,,,5677,0.99154
+tfidf_word,3407,kaggle_greco_human_llm,491,35,0.07128,0.05015,0.09775,503,0.96024
+tfidf_word,3407,mendeley_spaphish,186,38,0.2043,0.14882,0.26946,623,0.82183
+tfidf_word,3407,ALL modern sources,2517,291,0.11561,0.10338,0.12875,11530,0.9752
+tfidf_word,777,ApacheLists,1492,12,0.00804,0.00416,0.01401,0,
+tfidf_word,777,PhishFuzzer_LLM,354,273,0.77119,0.72384,0.81393,3996,0.98799
+tfidf_word,777,PhishFuzzer_human,58,33,0.56897,0.43227,0.69838,667,0.92204
+tfidf_word,777,PhishingPot,0,0,,,,5679,0.9801
+tfidf_word,777,kaggle_greco_human_llm,504,60,0.11905,0.09209,0.15057,490,0.98571
+tfidf_word,777,mendeley_spaphish,186,71,0.38172,0.31161,0.45566,624,0.92147
+tfidf_word,777,ALL modern sources,2594,449,0.17309,0.15872,0.18821,11456,0.97652
+transformer,1234,ApacheLists,1492,4,0.00268,0.00073,0.00685,0,
+transformer,1234,PhishFuzzer_LLM,336,145,0.43155,0.37791,0.4864,4014,0.9716
+transformer,1234,PhishFuzzer_human,57,17,0.29825,0.18429,0.43403,668,0.94162
+transformer,1234,PhishingPot,0,0,,,,5678,0.98133
+transformer,1234,kaggle_greco_human_llm,490,4,0.00816,0.00223,0.02077,504,0.98016
+transformer,1234,mendeley_spaphish,186,34,0.1828,0.13004,0.24596,622,0.68006
+transformer,1234,ALL modern sources,2561,204,0.07966,0.06946,0.09083,11486,0.95925
+transformer,3407,ApacheLists,1492,2,0.00134,0.00016,0.00483,0,
+transformer,3407,PhishFuzzer_LLM,294,138,0.46939,0.4112,0.5282,4056,0.97756
+transformer,3407,PhishFuzzer_human,54,23,0.42593,0.29235,0.56792,671,0.95976
+transformer,3407,PhishingPot,0,0,,,,5677,0.9919
+transformer,3407,kaggle_greco_human_llm,491,5,0.01018,0.00331,0.0236,503,0.9841
+transformer,3407,mendeley_spaphish,186,29,0.15591,0.10697,0.21618,623,0.66132
+transformer,3407,ALL modern sources,2517,197,0.07827,0.06807,0.08946,11530,0.96678
+transformer,777,ApacheLists,1492,3,0.00201,0.00041,0.00586,0,
+transformer,777,PhishFuzzer_LLM,354,129,0.36441,0.31418,0.41692,3996,0.97297
+transformer,777,PhishFuzzer_human,58,26,0.44828,0.31744,0.58458,667,0.93853
+transformer,777,PhishingPot,0,0,,,,5679,0.9926
+transformer,777,kaggle_greco_human_llm,504,3,0.00595,0.00123,0.0173,490,0.96327
+transformer,777,mendeley_spaphish,186,25,0.13441,0.08891,0.19199,624,0.65545
+transformer,777,ALL modern sources,2594,186,0.0717,0.06207,0.08232,11456,0.96299
+PACEX2_ID,pooled,ApacheLists,4476,18,0.00402,0.00239,0.00635,0,
+PACEX2_ID,pooled,PhishFuzzer_LLM,984,556,0.56504,0.5334,0.59629,12066,
+PACEX2_ID,pooled,PhishFuzzer_human,169,85,0.50296,0.42515,0.58066,2006,
+PACEX2_ID,pooled,PhishingPot,0,0,,,,17034,
+PACEX2_ID,pooled,kaggle_greco_human_llm,1485,31,0.02088,0.01423,0.0295,1497,
+PACEX2_ID,pooled,mendeley_spaphish,558,72,0.12903,0.10235,0.15972,1869,
+PACEX2_ID,pooled,ALL modern sources,7672,762,0.09932,0.09272,0.10623,34472,
+PACEX2,pooled,ApacheLists,4476,14,0.00313,0.00171,0.00524,0,
+PACEX2,pooled,PhishFuzzer_LLM,984,385,0.39126,0.36062,0.42255,12066,
+PACEX2,pooled,PhishFuzzer_human,169,55,0.32544,0.25549,0.40165,2006,
+PACEX2,pooled,PhishingPot,0,0,,,,17034,
+PACEX2,pooled,kaggle_greco_human_llm,1485,25,0.01684,0.01092,0.02475,1497,
+PACEX2,pooled,mendeley_spaphish,558,66,0.11828,0.09267,0.14801,1869,
+PACEX2,pooled,ALL modern sources,7672,545,0.07104,0.06539,0.07702,34472,
+PACEX_full,pooled,ApacheLists,4476,16,0.00357,0.00204,0.0058,0,
+PACEX_full,pooled,PhishFuzzer_LLM,984,686,0.69715,0.66738,0.72575,12066,
+PACEX_full,pooled,PhishFuzzer_human,169,100,0.59172,0.51358,0.66657,2006,
+PACEX_full,pooled,PhishingPot,0,0,,,,17034,
+PACEX_full,pooled,kaggle_greco_human_llm,1485,146,0.09832,0.08364,0.1146,1497,
+PACEX_full,pooled,mendeley_spaphish,558,60,0.10753,0.08306,0.13624,1869,
+PACEX_full,pooled,ALL modern sources,7672,1008,0.13139,0.1239,0.13915,34472,
+emb_lr,pooled,ApacheLists,4476,35,0.00782,0.00545,0.01086,0,
+emb_lr,pooled,PhishFuzzer_LLM,984,773,0.78557,0.75858,0.81084,12066,
+emb_lr,pooled,PhishFuzzer_human,169,113,0.66864,0.59222,0.73902,2006,
+emb_lr,pooled,PhishingPot,0,0,,,,17034,
+emb_lr,pooled,kaggle_greco_human_llm,1485,1082,0.72862,0.70523,0.7511,1497,
+emb_lr,pooled,mendeley_spaphish,558,382,0.68459,0.64423,0.72297,1869,
+emb_lr,pooled,ALL modern sources,7672,2385,0.31087,0.30052,0.32136,34472,
+gbm,pooled,ApacheLists,4476,16,0.00357,0.00204,0.0058,0,
+gbm,pooled,PhishFuzzer_LLM,984,601,0.61077,0.57951,0.64137,12066,
+gbm,pooled,PhishFuzzer_human,169,117,0.69231,0.61682,0.76091,2006,
+gbm,pooled,PhishingPot,0,0,,,,17034,
+gbm,pooled,kaggle_greco_human_llm,1485,94,0.0633,0.05145,0.07691,1497,
+gbm,pooled,mendeley_spaphish,558,52,0.09319,0.07038,0.12041,1869,
+gbm,pooled,ALL modern sources,7672,880,0.1147,0.10765,0.12205,34472,
+linsvm,pooled,ApacheLists,4476,20,0.00447,0.00273,0.00689,0,
+linsvm,pooled,PhishFuzzer_LLM,984,582,0.59146,0.56001,0.62237,12066,
+linsvm,pooled,PhishFuzzer_human,169,76,0.4497,0.37322,0.52798,2006,
+linsvm,pooled,PhishingPot,0,0,,,,17034,
+linsvm,pooled,kaggle_greco_human_llm,1485,68,0.04579,0.03573,0.05769,1497,
+linsvm,pooled,mendeley_spaphish,558,109,0.19534,0.16323,0.23071,1869,
+linsvm,pooled,ALL modern sources,7672,855,0.11144,0.10449,0.1187,34472,
+logreg,pooled,ApacheLists,4476,20,0.00447,0.00273,0.00689,0,
+logreg,pooled,PhishFuzzer_LLM,984,656,0.66667,0.63624,0.69609,12066,
+logreg,pooled,PhishFuzzer_human,169,91,0.53846,0.46024,0.61531,2006,
+logreg,pooled,PhishingPot,0,0,,,,17034,
+logreg,pooled,kaggle_greco_human_llm,1485,111,0.07475,0.06189,0.08932,1497,
+logreg,pooled,mendeley_spaphish,558,110,0.19713,0.1649,0.23261,1869,
+logreg,pooled,ALL modern sources,7672,988,0.12878,0.12136,0.13648,34472,
+mlp,pooled,ApacheLists,4476,22,0.00492,0.00308,0.00743,0,
+mlp,pooled,PhishFuzzer_LLM,984,477,0.48476,0.45311,0.5165,12066,
+mlp,pooled,PhishFuzzer_human,169,84,0.49704,0.41934,0.57485,2006,
+mlp,pooled,PhishingPot,0,0,,,,17034,
+mlp,pooled,kaggle_greco_human_llm,1485,85,0.05724,0.04597,0.07029,1497,
+mlp,pooled,mendeley_spaphish,558,72,0.12903,0.10235,0.15972,1869,
+mlp,pooled,ALL modern sources,7672,740,0.09645,0.08994,0.10328,34472,
+mnb,pooled,ApacheLists,4476,4,0.00089,0.00024,0.00229,0,
+mnb,pooled,PhishFuzzer_LLM,984,888,0.90244,0.88217,0.92026,12066,
+mnb,pooled,PhishFuzzer_human,169,121,0.71598,0.64163,0.78257,2006,
+mnb,pooled,PhishingPot,0,0,,,,17034,
+mnb,pooled,kaggle_greco_human_llm,1485,1351,0.90976,0.89403,0.92385,1497,
+mnb,pooled,mendeley_spaphish,558,430,0.77061,0.73344,0.80488,1869,
+mnb,pooled,ALL modern sources,7672,2794,0.36418,0.3534,0.37506,34472,
+rf,pooled,ApacheLists,4476,17,0.0038,0.00221,0.00607,0,
+rf,pooled,PhishFuzzer_LLM,984,912,0.92683,0.90874,0.94231,12066,
+rf,pooled,PhishFuzzer_human,169,155,0.91716,0.86491,0.95397,2006,
+rf,pooled,PhishingPot,0,0,,,,17034,
+rf,pooled,kaggle_greco_human_llm,1485,166,0.11178,0.0962,0.12892,1497,
+rf,pooled,mendeley_spaphish,558,54,0.09677,0.07354,0.12438,1869,
+rf,pooled,ALL modern sources,7672,1304,0.16997,0.16163,0.17856,34472,
+tfidf_word,pooled,ApacheLists,4476,26,0.00581,0.0038,0.0085,0,
+tfidf_word,pooled,PhishFuzzer_LLM,984,656,0.66667,0.63624,0.69609,12066,
+tfidf_word,pooled,PhishFuzzer_human,169,90,0.53254,0.45437,0.60956,2006,
+tfidf_word,pooled,PhishingPot,0,0,,,,17034,
+tfidf_word,pooled,kaggle_greco_human_llm,1485,126,0.08485,0.07117,0.10019,1497,
+tfidf_word,pooled,mendeley_spaphish,558,150,0.26882,0.23244,0.30766,1869,
+tfidf_word,pooled,ALL modern sources,7672,1048,0.1366,0.12899,0.14449,34472,
+transformer,pooled,ApacheLists,4476,9,0.00201,0.00092,0.00381,0,
+transformer,pooled,PhishFuzzer_LLM,984,412,0.4187,0.38765,0.45024,12066,
+transformer,pooled,PhishFuzzer_human,169,66,0.39053,0.31654,0.46844,2006,
+transformer,pooled,PhishingPot,0,0,,,,17034,
+transformer,pooled,kaggle_greco_human_llm,1485,12,0.00808,0.00418,0.01407,1497,
+transformer,pooled,mendeley_spaphish,558,88,0.15771,0.12845,0.19064,1869,
+transformer,pooled,ALL modern sources,7672,587,0.07651,0.07066,0.08269,34472,

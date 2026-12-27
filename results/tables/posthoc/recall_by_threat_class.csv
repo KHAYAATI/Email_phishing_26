@@ -1,0 +1,19 @@
+protocol,model,phishing,advance_fee_fraud,spam,FPR_legit,n_phishing,n_advance_fee_fraud,n_spam,n_legit
+Grouped locked test (3 seeds),PACEX2,0.9897,0.9983,0.989,0.0148,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),PACEX2,,,0.9358,0.0463,0.0,0.0,90518.0,108101.0
+Temporal,PACEX2,0.7894,1.0,0.9097,0.0447,964.0,2.0,17035.0,15358.0
+Grouped locked test (3 seeds),PACEX2_ID,0.9825,0.9991,0.9905,0.0116,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),PACEX2_ID,,,0.9343,0.0546,0.0,0.0,90518.0,108101.0
+Temporal,PACEX2_ID,0.7967,1.0,0.9085,0.055,964.0,2.0,17035.0,15358.0
+Grouped locked test (3 seeds),transformer,0.969,0.9974,0.9876,0.0147,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),transformer,,,0.9289,0.0305,0.0,0.0,90518.0,108101.0
+Temporal,transformer,0.749,1.0,0.9091,0.0485,964.0,2.0,17035.0,15358.0
+Grouped locked test (3 seeds),mnb,0.8875,0.9948,0.9678,0.0156,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),mnb,,,0.9238,0.044,0.0,0.0,90518.0,108101.0
+Temporal,mnb,0.5176,1.0,0.9088,0.06,964.0,2.0,17035.0,15358.0
+Grouped locked test (3 seeds),logreg,0.9649,0.9965,0.9876,0.0163,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),logreg,,,0.9396,0.0596,0.0,0.0,90518.0,108101.0
+Temporal,logreg,0.7573,1.0,0.9086,0.0704,964.0,2.0,17035.0,15358.0
+Grouped locked test (3 seeds),linsvm,0.9773,0.9991,0.9891,0.0196,323.0,385.0,21196.0,18842.0
+LOCO pooled (7 folds),linsvm,,,0.9386,0.0618,0.0,0.0,90518.0,108101.0
+Temporal,linsvm,0.7085,1.0,0.8973,0.0558,964.0,2.0,17035.0,15358.0

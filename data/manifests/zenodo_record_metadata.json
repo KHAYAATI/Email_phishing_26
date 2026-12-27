@@ -1,0 +1,83 @@
+{
+  "source": "zenodo",
+  "record": "8339691",
+  "doi": "10.5281/zenodo.8339691",
+  "title": "Phishing Email Curated Datasets",
+  "creators": [
+    "Arifa Islam, Champa"
+  ],
+  "publication_date": "2023-09-13",
+  "version": null,
+  "license": "cc-by-4.0",
+  "revision": 7,
+  "updated": "2024-09-25T16:08:53.962069+00:00",
+  "files": [
+    {
+      "key": "Nigerian_5.csv",
+      "size": 18253749,
+      "checksum": "md5:edfbbb89c40e7447f47867bcc82e72f9",
+      "url": "https://zenodo.org/api/records/8339691/files/Nigerian_5.csv/content"
+    },
+    {
+      "key": "Enron.csv",
+      "size": 44837129,
+      "checksum": "md5:10489e0fdcc8af6fe62135c689367d40",
+      "url": "https://zenodo.org/api/records/8339691/files/Enron.csv/content"
+    },
+    {
+      "key": "SpamAssasin.csv",
+      "size": 14879195,
+      "checksum": "md5:d921e0b2333bfaa058bd38193e6b3fbd",
+      "url": "https://zenodo.org/api/records/8339691/files/SpamAssasin.csv/content"
+    },
+    {
+      "key": "TREC_07.csv",
+      "size": 100246925,
+      "checksum": "md5:e5a5ae0de1580965191cb32806dc0dae",
+      "url": "https://zenodo.org/api/records/8339691/files/TREC_07.csv/content"
+    },
+    {
+      "key": "TREC_05.csv",
+      "size": 123130931,
+      "checksum": "md5:ef4023fa9e64247212487b77a4c7d98e",
+      "url": "https://zenodo.org/api/records/8339691/files/TREC_05.csv/content"
+    },
+    {
+      "key": "CEAS_08.csv",
+      "size": 67902056,
+      "checksum": "md5:1f0d59191eec892a709995d48cd8decb",
+      "url": "https://zenodo.org/api/records/8339691/files/CEAS_08.csv/content"
+    },
+    {
+      "key": "Nazario.csv",
+      "size": 7811841,
+      "checksum": "md5:4022d055bb7cf8602f30f768f652e91e",
+      "url": "https://zenodo.org/api/records/8339691/files/Nazario.csv/content"
+    },
+    {
+      "key": "Ling.csv",
+      "size": 9337509,
+      "checksum": "md5:eac6399dc0c7ae455aebb64423dadc8b",
+      "url": "https://zenodo.org/api/records/8339691/files/Ling.csv/content"
+    },
+    {
+      "key": "Nazario_5.csv",
+      "size": 11755517,
+      "checksum": "md5:45db8330ea4aabbf72f5199949ae03e5",
+      "url": "https://zenodo.org/api/records/8339691/files/Nazario_5.csv/content"
+    },
+    {
+      "key": "TREC_06.csv",
+      "size": 41922386,
+      "checksum": "md5:b840dc9477f86c098a71a0dfd25c928e",
+      "url": "https://zenodo.org/api/records/8339691/files/TREC_06.csv/content"
+    },
+    {
+      "key": "Nigerian_Fraud.csv",
+      "size": 9192393,
+      "checksum": "md5:65fd47ae7cb4ae762e4be42b11905d63",
+      "url": "https://zenodo.org/api/records/8339691/files/Nigerian_Fraud.csv/content"
+    }
+  ],
+  "queried_utc": "2026-12-20T19:13:28Z"
+}

@@ -1,0 +1,17 @@
+16 figures:
+   v21_fig01_pies_development_pool.png
+   v21_fig02_bars_corpus_class.png
+   v21_fig03_hist_length_urls.png
+   v21_fig04_external_sources.png
+   v21_fig05_bars_main_metrics.png
+   v21_fig06_heatmap_within_f1.png
+   v21_fig07_heatmap_within_fpr.png
+   v21_fig08_heatmap_within_roc_auc.png
+   v21_fig09_heatmap_fused_f1.png
+   v21_fig10_heatmap_fused_fpr.png
+   v21_fig11_heatmap_fused_roc_auc.png
+   v21_fig12_training_curves_distilbert.png
+   v21_fig13_bars_loco_per_corpus.png
+   v21_fig14_bars_shift_protocols.png
+   v21_fig15_ablation.png
+   v21_fig16_computational_cost.png
