@@ -1,0 +1,6 @@
+check,statement,outcome
+F1,"average of the two models above DistilBERT, grouped split",met
+F2,average of the two models best on the worst LOCO corpus,not met
+F3,PACE-X v2.1 below every reweighted linear model on modern FPR,met
+F4,"batch test detects every external set, not two halves of the reference",met
+F5,novelty term improves LOCO mean F1,met

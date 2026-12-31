@@ -1,0 +1,82 @@
+   cues, structure, URL, metadata: 118 s
+   embeddings: 246504 from the r1 cache, 0 to encode
+   embeddings: 51881 from the r1 cache, 0 to encode
+   embeddings: 3 s
+   n-grams (word): 58 s
+   n-grams (char): 162 s
+   n-grams (base): 53 s
+[CPU] ready in 6.7 min | 8 cores, 37 GB free, 7 processes
+[CPU] fused fused s3407: 3.3 min (features 19 s, neighbours 33 s, models 144 s) | PACEX2 0.9805 G_both_static 0.9798 linsvm_cbr 0.9803
+   cues, structure, URL, metadata: 71 s
+   embeddings: 246504 from the r1 cache, 0 to encode
+   embeddings: 51881 from the r1 cache, 0 to encode
+   embeddings: 3 s
+   n-grams (word): 44 s
+   n-grams (char): 102 s
+   n-grams (base): 46 s
+[CPU] ready in 4.5 min | 12 cores, 39 GB free, 11 processes
+[CPU] temporal temporal s3407: 1.7 min (features 13 s, neighbours 10 s, models 74 s) | PACEX2 0.9284 G_both_static 0.9281 linsvm_cbr 0.9221
+[CPU] campaign_holdout campaign_holdout s3407: 1.7 min (features 14 s, neighbours 10 s, models 71 s) | PACEX2 0.9595 G_both_static 0.9590 linsvm_cbr 0.9578
+[CPU] loco loco__CEAS_08 s3407: 1.7 min (features 13 s, neighbours 10 s, models 74 s) | PACEX2 0.9299 G_both_static 0.9285 linsvm_cbr 0.9232
+[CPU] loco loco__Enron s3407: 1.7 min (features 13 s, neighbours 10 s, models 77 s) | PACEX2 0.9754 G_both_static 0.9762 linsvm_cbr 0.9759
+[CPU] loco loco__Ling s3407: 1.7 min (features 11 s, neighbours 9 s, models 77 s) | PACEX2 0.9232 G_both_static 0.8712 linsvm_cbr 0.8330
+[CPU] loco loco__SpamAssasin s3407: 1.6 min (features 12 s, neighbours 5 s, models 75 s) | PACEX2 0.8673 G_both_static 0.8547 linsvm_cbr 0.8545
+[CPU] loco loco__TREC_05 s3407: 1.7 min (features 15 s, neighbours 10 s, models 75 s) | PACEX2 0.9471 G_both_static 0.9384 linsvm_cbr 0.9404
+[CPU] loco loco__TREC_06 s3407: 1.6 min (features 12 s, neighbours 9 s, models 73 s) | PACEX2 0.9459 G_both_static 0.9424 linsvm_cbr 0.9235
+[CPU] loco loco__TREC_07 s3407: 1.6 min (features 15 s, neighbours 11 s, models 69 s) | PACEX2 0.9324 G_both_static 0.9348 linsvm_cbr 0.9305
+[CPU] within within_pooled s3407: 1.7 min (features 15 s, neighbours 10 s, models 75 s) | PACEX2 0.9874 G_both_static 0.9879 linsvm_cbr 0.9852
+[CPU] loto loto__Nazario s3407: 1.6 min (features 11 s, neighbours 9 s, models 74 s) | PACEX2 0.7471 G_both_static 0.7032 linsvm_cbr 0.6930
+[CPU] loto loto__Nigerian_Fraud s3407: 1.7 min (features 12 s, neighbours 10 s, models 78 s) | PACEX2 0.9607 G_both_static 0.9588 linsvm_cbr 0.9298
+[CPU] fused fused s777: 2.4 min (features 19 s, neighbours 16 s, models 102 s) | PACEX2 0.9788 G_both_static 0.9778 linsvm_cbr 0.9789
+[CPU] within within_pooled s777: 1.7 min (features 15 s, neighbours 10 s, models 76 s) | PACEX2 0.9881 G_both_static 0.9879 linsvm_cbr 0.9864
+[CPU] fused fused s1234: 2.2 min (features 18 s, neighbours 16 s, models 94 s) | PACEX2 0.9803 G_both_static 0.9792 linsvm_cbr 0.9803
+[CPU] within within_pooled s1234: 1.7 min (features 14 s, neighbours 10 s, models 75 s) | PACEX2 0.9887 G_both_static 0.9890 linsvm_cbr 0.9871
+[CPU] temporal temporal s777: 2.0 min (features 13 s, neighbours 9 s, models 93 s) | PACEX2 0.9247 G_both_static 0.9249 PACEX2_ID 0.9209 linsvm_cbr 0.9205 linsvm 0.9173
+[CPU] campaign_holdout campaign_holdout s777: 2.1 min (features 13 s, neighbours 9 s, models 102 s) | PACEX2 0.8964 G_both_static 0.8964 PACEX2_ID 0.8893 linsvm_cbr 0.8955 linsvm 0.8948
+[CPU] loco loco__CEAS_08 s777: 2.1 min (features 14 s, neighbours 5 s, models 103 s) | PACEX2 0.9248 G_both_static 0.9265 PACEX2_ID 0.9175 linsvm_cbr 0.9178 linsvm 0.9179
+[CPU] loco loco__Enron s777: 2.0 min (features 13 s, neighbours 5 s, models 100 s) | PACEX2 0.9753 G_both_static 0.9749 PACEX2_ID 0.9674 linsvm_cbr 0.9752 linsvm 0.9768
+[CPU] loco loco__Ling s777: 2.0 min (features 12 s, neighbours 5 s, models 102 s) | PACEX2 0.9306 G_both_static 0.9064 PACEX2_ID 0.8832 linsvm_cbr 0.8612 linsvm 0.8537
+[CPU] loco loco__SpamAssasin s777: 2.1 min (features 12 s, neighbours 9 s, models 102 s) | PACEX2 0.8764 G_both_static 0.8603 PACEX2_ID 0.8307 linsvm_cbr 0.8457 linsvm 0.8449
+[CPU] loco loco__TREC_05 s777: 2.2 min (features 15 s, neighbours 11 s, models 103 s) | PACEX2 0.9478 G_both_static 0.9401 PACEX2_ID 0.9388 linsvm_cbr 0.9443 linsvm 0.9450
+[CPU] loco loco__TREC_06 s777: 2.0 min (features 12 s, neighbours 9 s, models 98 s) | PACEX2 0.9401 G_both_static 0.9219 PACEX2_ID 0.9143 linsvm_cbr 0.9103 linsvm 0.9120
+[CPU] loco loco__TREC_07 s777: 2.0 min (features 15 s, neighbours 10 s, models 91 s) | PACEX2 0.9331 G_both_static 0.9351 PACEX2_ID 0.9321 linsvm_cbr 0.9282 linsvm 0.9250
+[CPU] temporal temporal s1234: 2.1 min (features 13 s, neighbours 9 s, models 99 s) | PACEX2 0.9289 G_both_static 0.9293 PACEX2_ID 0.9272 linsvm_cbr 0.9219 linsvm 0.9188
+[CPU] campaign_holdout campaign_holdout s1234: 2.0 min (features 12 s, neighbours 10 s, models 97 s) | PACEX2 0.9165 G_both_static 0.9153 PACEX2_ID 0.9163 linsvm_cbr 0.9162 linsvm 0.9160
+[CPU] loco loco__CEAS_08 s1234: 2.1 min (features 13 s, neighbours 10 s, models 100 s) | PACEX2 0.9284 G_both_static 0.9288 PACEX2_ID 0.9227 linsvm_cbr 0.9206 linsvm 0.9203
+[CPU] loco loco__Enron s1234: 2.2 min (features 13 s, neighbours 10 s, models 103 s) | PACEX2 0.9747 G_both_static 0.9748 PACEX2_ID 0.9695 linsvm_cbr 0.9725 linsvm 0.9737
+[CPU] loco loco__Ling s1234: 2.0 min (features 11 s, neighbours 9 s, models 95 s) | PACEX2 0.9173 G_both_static 0.8961 PACEX2_ID 0.8778 linsvm_cbr 0.8626 linsvm 0.8551
+[CPU] loco loco__SpamAssasin s1234: 2.2 min (features 12 s, neighbours 9 s, models 105 s) | PACEX2 0.8762 G_both_static 0.8523 PACEX2_ID 0.8426 linsvm_cbr 0.8451 linsvm 0.8466
+[CPU] loco loco__TREC_05 s1234: 2.3 min (features 15 s, neighbours 11 s, models 106 s) | PACEX2 0.9481 G_both_static 0.9380 PACEX2_ID 0.9389 linsvm_cbr 0.9407 linsvm 0.9411
+[CPU] loco loco__TREC_06 s1234: 2.1 min (features 13 s, neighbours 10 s, models 100 s) | PACEX2 0.9402 G_both_static 0.9368 PACEX2_ID 0.9146 linsvm_cbr 0.9239 linsvm 0.9246
+[CPU] loco loco__TREC_07 s1234: 2.1 min (features 15 s, neighbours 11 s, models 94 s) | PACEX2 0.9334 G_both_static 0.9357 PACEX2_ID 0.9342 linsvm_cbr 0.9273 linsvm 0.9243
+[CPU] loto_pairs loto__Nazario__CEAS_08 s3407: 1.7 min (features 13 s, neighbours 9 s, models 79 s) | PACEX2 0.6501 G_both_static 0.6380 linsvm_cbr 0.5693 linsvm 0.5596
+[CPU] loto_pairs loto__Nazario__Enron s3407: 1.8 min (features 12 s, neighbours 9 s, models 82 s) | PACEX2 0.7839 G_both_static 0.7642 linsvm_cbr 0.7245 linsvm 0.7330
+[CPU] loto_pairs loto__Nazario__Ling s3407: 1.6 min (features 11 s, neighbours 9 s, models 73 s) | PACEX2 0.8418 G_both_static 0.8240 linsvm_cbr 0.8042 linsvm 0.7926
+[CPU] loto_pairs loto__Nazario__TREC_05 s3407: 1.9 min (features 14 s, neighbours 10 s, models 84 s) | PACEX2 0.6772 G_both_static 0.6641 linsvm_cbr 0.5902 linsvm 0.5915
+[CPU] loto_pairs loto__Nazario__TREC_06 s3407: 1.7 min (features 12 s, neighbours 10 s, models 78 s) | PACEX2 0.7726 G_both_static 0.7544 linsvm_cbr 0.6947 linsvm 0.6910
+[CPU] loto_pairs loto__Nazario__TREC_07 s3407: 1.7 min (features 13 s, neighbours 9 s, models 78 s) | PACEX2 0.5766 G_both_static 0.5961 linsvm_cbr 0.4842 linsvm 0.4763
+[CPU] within within_pooled s101: 2.1 min (features 15 s, neighbours 10 s, models 94 s) | PACEX2 0.9883 G_both_static 0.9888 PACEX2_ID 0.9903 linsvm 0.9867
+[CPU] within within_pooled s2027: 2.1 min (features 15 s, neighbours 10 s, models 98 s) | PACEX2 0.9881 G_both_static 0.9893 PACEX2_ID 0.9901 linsvm 0.9864
+[CPU] loto loto__Nazario s777: 2.0 min (features 12 s, neighbours 9 s, models 95 s) | PACEX2 0.7713 G_both_static 0.7552 PACEX2_ID 0.7243 linsvm_cbr 0.7233 linsvm 0.7148
+[CPU] loto loto__Nigerian_Fraud s777: 2.1 min (features 12 s, neighbours 9 s, models 103 s) | PACEX2 0.9587 G_both_static 0.9561 PACEX2_ID 0.9457 linsvm_cbr 0.9100 linsvm 0.9255
+[CPU] loto loto__Nazario s1234: 2.0 min (features 12 s, neighbours 5 s, models 99 s) | PACEX2 0.7837 G_both_static 0.7453 PACEX2_ID 0.7197 linsvm_cbr 0.7076 linsvm 0.7012
+[CPU] loto loto__Nigerian_Fraud s1234: 2.1 min (features 13 s, neighbours 5 s, models 102 s) | PACEX2 0.9559 G_both_static 0.9532 PACEX2_ID 0.9593 linsvm_cbr 0.9159 linsvm 0.9255
+[CPU] temporal temporal s101: 2.0 min (features 14 s, neighbours 5 s, models 98 s) | PACEX2 0.9273 G_both_static 0.9278 PACEX2_ID 0.9217 linsvm_cbr 0.9211 linsvm 0.9188
+[CPU] campaign_holdout campaign_holdout s101: 2.1 min (features 13 s, neighbours 5 s, models 105 s) | PACEX2 0.9861 G_both_static 0.9873 PACEX2_ID 0.9880 linsvm_cbr 0.9826 linsvm 0.9843
+[CPU] loco loco__CEAS_08 s101: 2.1 min (features 14 s, neighbours 10 s, models 98 s) | PACEX2 0.9249 G_both_static 0.9261 PACEX2_ID 0.9182 linsvm_cbr 0.9168 linsvm 0.9165
+[CPU] loco loco__Enron s101: 2.2 min (features 13 s, neighbours 10 s, models 105 s) | PACEX2 0.9753 G_both_static 0.9751 PACEX2_ID 0.9667 linsvm_cbr 0.9744 linsvm 0.9751
+[CPU] loco loco__Ling s101: 2.0 min (features 11 s, neighbours 9 s, models 97 s) | PACEX2 0.9083 G_both_static 0.8891 PACEX2_ID 0.8636 linsvm_cbr 0.8269 linsvm 0.8196
+[CPU] loco loco__SpamAssasin s101: 2.1 min (features 11 s, neighbours 9 s, models 100 s) | PACEX2 0.8691 G_both_static 0.8396 PACEX2_ID 0.8361 linsvm_cbr 0.8436 linsvm 0.8467
+[CPU] loco loco__TREC_05 s101: 2.1 min (features 15 s, neighbours 10 s, models 98 s) | PACEX2 0.9484 G_both_static 0.9422 PACEX2_ID 0.9408 linsvm_cbr 0.9416 linsvm 0.9417
+[CPU] loco loco__TREC_06 s101: 2.0 min (features 12 s, neighbours 9 s, models 96 s) | PACEX2 0.9455 G_both_static 0.9226 PACEX2_ID 0.9178 linsvm_cbr 0.9050 linsvm 0.9043
+[CPU] loco loco__TREC_07 s101: 2.0 min (features 15 s, neighbours 10 s, models 91 s) | PACEX2 0.9322 G_both_static 0.9343 PACEX2_ID 0.9333 linsvm_cbr 0.9281 linsvm 0.9245
+[CPU] temporal temporal s2027: 2.0 min (features 13 s, neighbours 10 s, models 96 s) | PACEX2 0.9285 G_both_static 0.9287 PACEX2_ID 0.9250 linsvm_cbr 0.9202 linsvm 0.9166
+[CPU] campaign_holdout campaign_holdout s2027: 2.1 min (features 14 s, neighbours 10 s, models 101 s) | PACEX2 0.9630 G_both_static 0.9634 PACEX2_ID 0.9665 linsvm_cbr 0.9567 linsvm 0.9573
+[CPU] loco loco__CEAS_08 s2027: 2.3 min (features 14 s, neighbours 10 s, models 108 s) | PACEX2 0.9276 G_both_static 0.9288 PACEX2_ID 0.9214 linsvm_cbr 0.9196 linsvm 0.9192
+[CPU] loco loco__Enron s2027: 2.2 min (features 13 s, neighbours 10 s, models 105 s) | PACEX2 0.9744 G_both_static 0.9739 PACEX2_ID 0.9713 linsvm_cbr 0.9742 linsvm 0.9757
+[CPU] loco loco__Ling s2027: 2.0 min (features 12 s, neighbours 9 s, models 99 s) | PACEX2 0.9158 G_both_static 0.9097 PACEX2_ID 0.8767 linsvm_cbr 0.8529 linsvm 0.8514
+[CPU] loco loco__SpamAssasin s2027: 2.1 min (features 12 s, neighbours 9 s, models 102 s) | PACEX2 0.8800 G_both_static 0.8602 PACEX2_ID 0.8436 linsvm_cbr 0.8442 linsvm 0.8449
+[CPU] loco loco__TREC_05 s2027: 2.2 min (features 15 s, neighbours 10 s, models 100 s) | PACEX2 0.9471 G_both_static 0.9422 PACEX2_ID 0.9380 linsvm_cbr 0.9428 linsvm 0.9443
+[CPU] loco loco__TREC_06 s2027: 2.1 min (features 12 s, neighbours 9 s, models 100 s) | PACEX2 0.9384 G_both_static 0.9351 PACEX2_ID 0.9060 linsvm_cbr 0.9171 linsvm 0.9185
+[CPU] loco loco__TREC_07 s2027: 2.1 min (features 15 s, neighbours 10 s, models 95 s) | PACEX2 0.9343 G_both_static 0.9358 PACEX2_ID 0.9365 linsvm_cbr 0.9311 linsvm 0.9296
+[CPU] queue finished in 3.4 h, 0 failed folds

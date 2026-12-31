@@ -1,0 +1,1 @@
+{"prereg": "376e1b9f1221dcfb", "engine": "fast", "fit_s": 576.2, "train_n": 100000, "backend": "distilbert-base-uncased", "precision": "bf16", "epochs": [{"epoch": 1, "train_loss": 0.07868048828125, "val_logloss": 0.044411224272393704, "seconds": 291}, {"epoch": 2, "train_loss": 0.014519281005859376, "val_logloss": 0.03903515966436572, "seconds": 284}]}

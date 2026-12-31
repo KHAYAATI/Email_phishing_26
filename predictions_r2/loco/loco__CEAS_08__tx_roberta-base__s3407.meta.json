@@ -1,0 +1,1 @@
+{"prereg": "376e1b9f1221dcfb", "engine": "fast", "fit_s": 1095.9, "train_n": 100000, "backend": "roberta-base", "precision": "bf16", "epochs": [{"epoch": 1, "train_loss": 0.0786134326171875, "val_logloss": 0.03844679905414893, "seconds": 546}, {"epoch": 2, "train_loss": 0.015861002197265626, "val_logloss": 0.044855255264446975, "seconds": 549}]}

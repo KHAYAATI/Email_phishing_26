@@ -1,0 +1,32 @@
+# Follow-up checks of the extension (tag r2). Written before any r2 model was trained on the real data.
+# They are exploratory. The verdicts of H1-H4 come from the pre-registered run (tag r1) and do not change, whatever the
+# outcome below. Every check is reported, met or not. The test corpora are those of r1, so these checks measure whether a
+# finding holds for other training seeds or for a stronger comparator; they are not new test data.
+written: "2026-12-29"
+checks:
+  F1:
+    follows: "H1 (not supported): no in-distribution advantage over DistilBERT"
+    question: "Does the average of PACE-X v2.1 and DistilBERT, with equal weights, beat DistilBERT alone on the grouped split?"
+    seeds: [101, 2027]           # never used before in this project
+    rule: "F1 difference > 0 and 95% interval by campaign family above 0, on both seeds"
+  F2:
+    follows: "H2 (not supported): worst held-out corpus"
+    question: "Is the worst-corpus LOCO F1 of the same average above that of DistilBERT and above that of PACE-X v2.1?"
+    seeds: [777, 1234]           # never used for LOCO
+    rule: "higher than both models on both seeds"
+  F3:
+    follows: "H3 (supported): is the reduction of false positives due to corpus-balanced reweighting alone?"
+    question: "Is the FPR of PACE-X v2.1 on modern legitimate mail below that of the linear models trained with the same weights?"
+    seeds: [3407, 777, 1234]
+    rule: "mean FPR below that of every reweighted linear model, on the modern set with and without SpaPhish"
+  F4:
+    follows: "H4 (not supported): the novelty score misses the Kaggle and drorrabin sets"
+    question: "Does a classifier that separates a batch of recent mail from reference mail detect the shift that kNN novelty misses?"
+    reference: "locked test of the grouped split"
+    score: "AUROC of a logistic regression on the MiniLM embeddings, 5 folds by campaign or thread, 200 messages per side, 20 draws"
+    rule: "mean AUROC > 0.70 on every external set, and 95th percentile < 0.70 for two halves of the reference"
+  F5:
+    follows: "novelty term of the gate (not isolated in the pre-registered ablation)"
+    question: "Does the novelty-conditioned gate beat a static gate with the same experts, weights and regimes?"
+    seeds: [3407, 777, 1234]
+    rule: "LOCO mean F1 difference > 0 on every seed, with a 95% interval by campaign family above 0 on at least two"

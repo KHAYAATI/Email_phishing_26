@@ -1,5 +1,49 @@
 # Changelog
 
+## 2026-12-31 — cost of a first execution
+
+* `tools/cost_first_run.py` derives the computational cost of a first execution, in which no sentence embedding is read
+  from the cache, from `results/tables/r1_results.csv` and `logs/r1_run.log`. It writes
+  `results/tables/r1_table_cost_first_run.csv` and `results/figures/r1_cost_first_run.png`. Training time is given for
+  the model fit and from raw text (fit of the feature extractors as recorded, plus the transformation of the training and
+  validation messages, which the runner does not time, at the rate recorded on the locked test set). Inference time is
+  that of the first job; for PACE-X v2.1 and v2.1-ID, which were only evaluated with cached embeddings, it is the feature
+  extraction of the first job plus the model's own prediction time.
+* `results/tables/r1_table_computational_cost.csv` and `results/figures/r1_fig23_computational_cost.png` are unchanged.
+  They average the recorded times over seeds and test sets: the training time is that of the model fit on extracted
+  views, and part of the inference times were recorded with cached embeddings.
+
+## 2026-12-31 — follow-up runs (tag `r2`, exploratory)
+
+* New code, which writes only `r2` outputs: `src/fast/` (n-gram counts computed once, per-fold TF-IDF weights identical to
+  those of `TfidfVectorizer`; shared pool and folds), `src/models/pacex2_gates.py` (nine gates on one set of out-of-fold
+  expert scores), `tools/run_fast.py` (launcher with a time limit, resumes when run again), `tools/fast_cpu.py`,
+  `tools/fast_gpu.py`, `tools/fast_knn.py`, `tools/analyze_ext.py`, `tools/followup.py`, and `tools/run_ext.py` (slower
+  reference runner). Tests: `tests/test_fast.py`, `tests/test_extension.py` (11 tests; 51 with `tests/test_pipeline.py`).
+* `configs/extension_r2_plan.yaml` — five follow-up checks (F1 to F5) and their decision rules, written on 29 December
+  before any `r2` model was trained on the real data.
+* Runs (30 December 2026): seeds 777 and 1234 on LOCO, temporal, campaign hold-out and LOTO; seeds 101 and 2027 on the
+  grouped split, LOCO, temporal and campaign hold-out; linear baselines with corpus-balanced weights; DistilBERT with the new seeds;
+  RoBERTa-base with seed 3407. Both queues finished without a failed job (`logs/r2_fast_CPU.log`, `logs/r2_fast_GPU.log`).
+  The transformers were trained in mixed precision (bfloat16) on an NVIDIA L4.
+* Outputs: `results_r2/tables/*.csv`, `results_r2/FOLLOWUP.md`, `results_r2/REPORT.md`, `results_r2/figures/`. Four checks
+  are met (F1, F3, F4, F5) and one is not (F2). The outcomes of H1 to H4 are unchanged.
+* `tools/cluster_bootstrap.py` — `compare` takes the resampling levels as an argument; its default output is unchanged.
+* `notebooks/PACE-X_R2_colab.ipynb` — launcher of these runs.
+* `predictions_r2/` — one `*.meta.json` per prediction file of these runs (1,149 files; no e-mail text).
+* Notebooks — the titles of the cells are shortened; code and outputs are unchanged.
+
+## 2026-12-29 — R1: intervals by campaign family, recall of the near-duplicate search (no retraining)
+
+* `tools/cluster_bootstrap.py` — paired bootstrap of the stored predictions that resamples whole campaign families instead of
+  single messages. Output: `results_r1/tables/posthoc/campaign_bootstrap.csv` (both intervals side by side),
+  `campaign_holdout_without_largest_family.csv` and `results_r1/figures/fig_forest_campaign.png`. The point estimates are
+  those of `bootstrap_ci_shift.csv`; the intervals are wider. The temporal advantage over DistilBERT, its LOCO advantage over
+  PACE-X v2.1 and the campaign hold-out ranking are no longer stated as established. H1, H2 and H3 are unchanged.
+* `tools/minhash_sensitivity.py` — recall of the banded MinHash search against an exhaustive comparison, residual similarity
+  between the locked test and the development pool, and grouping under other thresholds. Output: `minhash_recall.csv`,
+  `residual_similarity_locked_test.csv`.
+
 ## 2026-12-20 — R1 (major revision): ingestion, protocol and determinism corrections
 
 **The results under the tag `v21` are superseded.** They were produced before the corrections below and must not be

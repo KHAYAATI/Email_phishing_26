@@ -1,0 +1,13 @@
+model,key,fit_s,feature_extraction_s,train_from_raw_s,infer_first_ms,feature_ms,own_ms,infer_basis
+PACE-X v2.1,PACEX2,459.673,907.439,1367.112,5.568,4.138,1.43,feature extraction of the first job + own prediction time
+PACE-X v2.1-ID,PACEX2_ID,272.25,907.439,1179.689,5.57,4.138,1.433,feature extraction of the first job + own prediction time
+PACE-X v1,PACEX_full,838.537,422.413,1260.95,6.839,,,mean of the fits (no cached views)
+DistilBERT,transformer,1795.367,0.0,1795.367,3.02,,,mean of the fits (no cached views)
+MiniLM+LR,emb_lr,1.12,907.439,908.559,4.138,4.138,0.0,recorded in the first job
+Linear SVM,linsvm,17.06,907.439,924.499,4.152,4.138,0.015,recorded in the first job
+Log. reg.,logreg,15.3,907.439,922.739,4.141,4.138,0.003,recorded in the first job
+TF-IDF LR,tfidf_word,56.68,907.439,964.119,4.417,4.138,0.279,recorded in the first job
+MLP,mlp,72.593,907.439,980.032,4.139,4.138,0.001,recorded in the first job
+LightGBM,gbm,23.703,907.439,931.142,4.144,4.138,0.006,recorded in the first job
+Random forest,rf,127.433,907.439,1034.872,4.144,4.138,0.007,recorded in the first job
+Multin. NB,mnb,0.93,907.439,908.369,4.144,4.138,0.006,recorded in the first job

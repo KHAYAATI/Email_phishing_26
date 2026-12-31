@@ -5,6 +5,8 @@ data/*
 checkpoints/
 predictions/
 predictions_r1/**/*.csv.gz
+predictions_r2/**/*.csv.gz
+results_r2/tables/message_clusters.csv.gz
 predictions_v21/*.pkl
 predictions_v21/**/*.pkl
 *.pkl
@@ -19,3 +21,7 @@ venv/
 .env
 kaggle.json
 *.token
+# prediction archives: attached to the GitHub release, not committed
+# (GitHub refuses any file over 100 MB in a push)
+predictions_r1.zip
+predictions_r2.zip
